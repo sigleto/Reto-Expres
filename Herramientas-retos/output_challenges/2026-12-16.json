@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 60,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no termina en -ción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "canción"
+        },
+        {
+          "id": "b",
+          "label": "estación"
+        },
+        {
+          "id": "c",
+          "label": "feliz"
+        },
+        {
+          "id": "d",
+          "label": "decisión"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Feliz» no termina en -ción; las otras palabras sí."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres ríos desembocan en el Mediterráneo. ¿Cuál no?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ebro"
+        },
+        {
+          "id": "b",
+          "label": "Segura"
+        },
+        {
+          "id": "c",
+          "label": "Júcar"
+        },
+        {
+          "id": "d",
+          "label": "Miño"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "El Miño desemboca en el Atlántico; los otros llegan al Mediterráneo."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no equivale a un cuarto?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3/5"
+        },
+        {
+          "id": "b",
+          "label": "1/4"
+        },
+        {
+          "id": "c",
+          "label": "0,25"
+        },
+        {
+          "id": "d",
+          "label": "25 %"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "3/5 equivale a 0,6; las otras formas equivalen a 0,25."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre comida mohosa es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "No probarla para comprobar"
+        },
+        {
+          "id": "b",
+          "label": "Quitar la mancha siempre basta"
+        },
+        {
+          "id": "c",
+          "label": "Desechar pan blando mohoso"
+        },
+        {
+          "id": "d",
+          "label": "Evitar respirar esporas"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "En alimentos blandos, el moho puede extenderse más allá de lo visible."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es una constelación?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Orión"
+        },
+        {
+          "id": "b",
+          "label": "Casiopea"
+        },
+        {
+          "id": "c",
+          "label": "Júpiter"
+        },
+        {
+          "id": "d",
+          "label": "Osa Mayor"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Júpiter es un planeta; Orión, Casiopea y Osa Mayor son constelaciones."
+    }
+  ],
+  "challengeId": "2026-12-16",
+  "number": 54,
+  "title": "Reto Exprés #054"
+}

@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 60,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "alto"
+        },
+        {
+          "id": "b",
+          "label": "correr"
+        },
+        {
+          "id": "c",
+          "label": "amable"
+        },
+        {
+          "id": "d",
+          "label": "azul"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Correr» es un verbo; los otros términos pueden describir un sustantivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son estrechos. ¿Cuál es un canal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Gibraltar"
+        },
+        {
+          "id": "b",
+          "label": "Bósforo"
+        },
+        {
+          "id": "c",
+          "label": "Suez"
+        },
+        {
+          "id": "d",
+          "label": "Magallanes"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Suez es un canal artificial; los otros son estrechos naturales."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es potencia de dos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8"
+        },
+        {
+          "id": "b",
+          "label": "16"
+        },
+        {
+          "id": "c",
+          "label": "32"
+        },
+        {
+          "id": "d",
+          "label": "24"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "8, 16 y 32 son potencias de dos; 24 no lo es."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre energía es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Dejar abierto el horno ahorra energía"
+        },
+        {
+          "id": "b",
+          "label": "Tapar la olla ahorra calor"
+        },
+        {
+          "id": "c",
+          "label": "LED consume menos que incandescente"
+        },
+        {
+          "id": "d",
+          "label": "El modo espera puede consumir"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Abrir el horno deja escapar calor y suele aumentar la energía necesaria."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Violín"
+        },
+        {
+          "id": "b",
+          "label": "Flauta"
+        },
+        {
+          "id": "c",
+          "label": "Arpa"
+        },
+        {
+          "id": "d",
+          "label": "Violonchelo"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "La flauta produce sonido con aire; los otros instrumentos son de cuerda."
+    }
+  ],
+  "challengeId": "2026-12-11",
+  "number": 49,
+  "title": "Reto Exprés #049"
+}

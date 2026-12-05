@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 60,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un diminutivo en -ito?",
+      "options": [
+        {
+          "id": "a",
+          "label": "librito"
+        },
+        {
+          "id": "b",
+          "label": "perrito"
+        },
+        {
+          "id": "c",
+          "label": "librería"
+        },
+        {
+          "id": "d",
+          "label": "vasito"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Librería» no es un diminutivo en -ito; las otras palabras sí."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son afluentes del Duero. ¿Cuál desemboca en el Mediterráneo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Esla"
+        },
+        {
+          "id": "b",
+          "label": "Tormes"
+        },
+        {
+          "id": "c",
+          "label": "Pisuerga"
+        },
+        {
+          "id": "d",
+          "label": "Segura"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "El Segura desemboca en el Mediterráneo y no es afluente del Duero."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es una fracción mayor que uno?",
+      "options": [
+        {
+          "id": "a",
+          "label": "7/8"
+        },
+        {
+          "id": "b",
+          "label": "3/2"
+        },
+        {
+          "id": "c",
+          "label": "5/4"
+        },
+        {
+          "id": "d",
+          "label": "9/8"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "7/8 es menor que uno; las otras fracciones son mayores que uno."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre alérgenos es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Leer ingredientes"
+        },
+        {
+          "id": "b",
+          "label": "Quitar lo visible elimina todo riesgo"
+        },
+        {
+          "id": "c",
+          "label": "Separar utensilios"
+        },
+        {
+          "id": "d",
+          "label": "Consultar si hay dudas"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Pueden quedar trazas del alérgeno aunque se retire la parte visible."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Marte"
+        },
+        {
+          "id": "b",
+          "label": "Venus"
+        },
+        {
+          "id": "c",
+          "label": "Sirio"
+        },
+        {
+          "id": "d",
+          "label": "Neptuno"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Sirio es una estrella; Marte, Venus y Neptuno son planetas."
+    }
+  ],
+  "challengeId": "2027-01-01",
+  "number": 70,
+  "title": "Reto Exprés #070"
+}

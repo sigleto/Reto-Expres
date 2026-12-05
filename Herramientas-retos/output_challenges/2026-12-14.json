@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 60,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una interjección?",
+      "options": [
+        {
+          "id": "a",
+          "label": "luego"
+        },
+        {
+          "id": "b",
+          "label": "¡ay!"
+        },
+        {
+          "id": "c",
+          "label": "¡eh!"
+        },
+        {
+          "id": "d",
+          "label": "¡uf!"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Luego» suele ser adverbio; las otras formas pueden expresar una reacción."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son montañas. ¿Cuál es un río?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Aneto"
+        },
+        {
+          "id": "b",
+          "label": "Ebro"
+        },
+        {
+          "id": "c",
+          "label": "Mulhacén"
+        },
+        {
+          "id": "d",
+          "label": "Teide"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "El Ebro es un río; los otros nombres corresponden a montañas."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es múltiplo de nueve?",
+      "options": [
+        {
+          "id": "a",
+          "label": "18"
+        },
+        {
+          "id": "b",
+          "label": "27"
+        },
+        {
+          "id": "c",
+          "label": "40"
+        },
+        {
+          "id": "d",
+          "label": "45"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "40 no es divisible entre nueve; los otros números sí."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Qué práctica al descongelar es insegura?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Usar la nevera"
+        },
+        {
+          "id": "b",
+          "label": "Agua fría con envase cerrado"
+        },
+        {
+          "id": "c",
+          "label": "Cocinar tras usar microondas"
+        },
+        {
+          "id": "d",
+          "label": "Dejarlo toda la noche en la encimera"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "A temperatura ambiente la superficie puede calentarse mientras el interior sigue congelado."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es instrumento de navegación?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Microscopio"
+        },
+        {
+          "id": "b",
+          "label": "Brújula"
+        },
+        {
+          "id": "c",
+          "label": "Sextante"
+        },
+        {
+          "id": "d",
+          "label": "GPS"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "El microscopio amplía objetos; los otros instrumentos ayudan a orientarse."
+    }
+  ],
+  "challengeId": "2026-12-14",
+  "number": 52,
+  "title": "Reto Exprés #052"
+}

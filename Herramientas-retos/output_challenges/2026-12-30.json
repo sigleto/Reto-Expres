@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 60,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una palabra aguda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "música"
+        },
+        {
+          "id": "b",
+          "label": "café"
+        },
+        {
+          "id": "c",
+          "label": "sofá"
+        },
+        {
+          "id": "d",
+          "label": "compás"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Música» es esdrújula; café, sofá y compás son agudas."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son ríos de la península ibérica. ¿Cuál es italiano?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Duero"
+        },
+        {
+          "id": "b",
+          "label": "Po"
+        },
+        {
+          "id": "c",
+          "label": "Tajo"
+        },
+        {
+          "id": "d",
+          "label": "Guadiana"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "El Po es un río de Italia; los otros recorren la península ibérica."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no equivale a una quinta parte?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,2"
+        },
+        {
+          "id": "b",
+          "label": "1/5"
+        },
+        {
+          "id": "c",
+          "label": "1/4"
+        },
+        {
+          "id": "d",
+          "label": "20 %"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "1/4 equivale al 25 %; las otras cantidades equivalen al 20 %."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre comida cocinada es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Dividir en porciones pequeñas"
+        },
+        {
+          "id": "b",
+          "label": "Refrigerar las sobras pronto"
+        },
+        {
+          "id": "c",
+          "label": "No esperar horas"
+        },
+        {
+          "id": "d",
+          "label": "Dejarla fuera toda la noche es seguro"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Dejar comida cocinada toda la noche fuera favorece el crecimiento bacteriano."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento musical de percusión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Clarinete"
+        },
+        {
+          "id": "b",
+          "label": "Xilófono"
+        },
+        {
+          "id": "c",
+          "label": "Tambor"
+        },
+        {
+          "id": "d",
+          "label": "Pandereta"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "El clarinete es de viento; tambor, xilófono y pandereta son de percusión."
+    }
+  ],
+  "challengeId": "2026-12-30",
+  "number": 68,
+  "title": "Reto Exprés #068"
+}

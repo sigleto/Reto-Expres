@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 60,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál palabra no está en plural?",
+      "options": [
+        {
+          "id": "a",
+          "label": "perro"
+        },
+        {
+          "id": "b",
+          "label": "mesas"
+        },
+        {
+          "id": "c",
+          "label": "libros"
+        },
+        {
+          "id": "d",
+          "label": "sillas"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Perro» está en singular; las otras palabras están en plural."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres ríos llegan al Atlántico y uno al Mediterráneo. ¿Cuál sobra?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Duero"
+        },
+        {
+          "id": "b",
+          "label": "Segura"
+        },
+        {
+          "id": "c",
+          "label": "Miño"
+        },
+        {
+          "id": "d",
+          "label": "Guadiana"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "El Segura desemboca en el Mediterráneo; los otros llegan al Atlántico."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no equivale a tres cuartos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,75"
+        },
+        {
+          "id": "b",
+          "label": "3/4"
+        },
+        {
+          "id": "c",
+          "label": "7/8"
+        },
+        {
+          "id": "d",
+          "label": "75 %"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "7/8 equivale a 0,875; las otras formas equivalen a 0,75."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "Tres afirmaciones son seguras y una es falsa. ¿Cuál?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Congelar no esteriliza"
+        },
+        {
+          "id": "b",
+          "label": "El frío frena microbios"
+        },
+        {
+          "id": "c",
+          "label": "Descongelar en nevera"
+        },
+        {
+          "id": "d",
+          "label": "Arroz fuera toda la noche es seguro"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "El arroz cocido a temperatura ambiente puede desarrollar bacterias peligrosas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es una aguja de reloj analógico?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cronógrafo"
+        },
+        {
+          "id": "b",
+          "label": "Horaria"
+        },
+        {
+          "id": "c",
+          "label": "Minutero"
+        },
+        {
+          "id": "d",
+          "label": "Segundero"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Un cronógrafo mide intervalos; no es una aguja del reloj."
+    }
+  ],
+  "challengeId": "2026-12-06",
+  "number": 44,
+  "title": "Reto Exprés #044"
+}

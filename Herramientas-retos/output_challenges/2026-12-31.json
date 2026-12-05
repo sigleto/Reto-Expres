@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 60,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "cantamos"
+        },
+        {
+          "id": "b",
+          "label": "amable"
+        },
+        {
+          "id": "c",
+          "label": "saltará"
+        },
+        {
+          "id": "d",
+          "label": "vivieron"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Amable» es un adjetivo; las otras palabras son formas verbales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son ciudades españolas. ¿Cuál está en Francia?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bilbao"
+        },
+        {
+          "id": "b",
+          "label": "Málaga"
+        },
+        {
+          "id": "c",
+          "label": "Burdeos"
+        },
+        {
+          "id": "d",
+          "label": "Zaragoza"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Burdeos está en Francia; las otras tres ciudades están en España."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es divisor de 24?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2"
+        },
+        {
+          "id": "b",
+          "label": "3"
+        },
+        {
+          "id": "c",
+          "label": "8"
+        },
+        {
+          "id": "d",
+          "label": "5"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "24 no es divisible entre cinco; sí entre 2, 3 y 8."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre precios es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "El envase grande siempre cuesta menos"
+        },
+        {
+          "id": "b",
+          "label": "Comparar precio por kilo"
+        },
+        {
+          "id": "c",
+          "label": "Revisar tamaño del envase"
+        },
+        {
+          "id": "d",
+          "label": "Calcular el coste final"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "El formato grande no siempre ofrece el menor precio por unidad."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un sentido humano tradicional?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vista"
+        },
+        {
+          "id": "b",
+          "label": "Fotosíntesis"
+        },
+        {
+          "id": "c",
+          "label": "Oído"
+        },
+        {
+          "id": "d",
+          "label": "Olfato"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "La fotosíntesis es un proceso vegetal; vista, oído y olfato son sentidos."
+    }
+  ],
+  "challengeId": "2026-12-31",
+  "number": 69,
+  "title": "Reto Exprés #069"
+}

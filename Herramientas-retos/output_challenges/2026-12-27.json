@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 60,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una palabra aguda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "café"
+        },
+        {
+          "id": "b",
+          "label": "música"
+        },
+        {
+          "id": "c",
+          "label": "reloj"
+        },
+        {
+          "id": "d",
+          "label": "compás"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Música» es esdrújula; café, reloj y compás son agudas."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son ríos españoles. ¿Cuál atraviesa Londres?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Duero"
+        },
+        {
+          "id": "b",
+          "label": "Tajo"
+        },
+        {
+          "id": "c",
+          "label": "Támesis"
+        },
+        {
+          "id": "d",
+          "label": "Ebro"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "El Támesis atraviesa Londres; los otros ríos recorren España."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no equivale a la mitad?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3/6"
+        },
+        {
+          "id": "b",
+          "label": "50 %"
+        },
+        {
+          "id": "c",
+          "label": "0,5"
+        },
+        {
+          "id": "d",
+          "label": "5/8"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "5/8 equivale a 0,625; las otras opciones equivalen a 0,5."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre una compra financiada es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Una cuota pequeña asegura pagar menos"
+        },
+        {
+          "id": "b",
+          "label": "Leer el contrato"
+        },
+        {
+          "id": "c",
+          "label": "Revisar intereses"
+        },
+        {
+          "id": "d",
+          "label": "Comparar el total"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "El coste depende del total, los intereses y la duración del pago."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es una herramienta astronómica?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Telescopio"
+        },
+        {
+          "id": "b",
+          "label": "Tostadora"
+        },
+        {
+          "id": "c",
+          "label": "Planisferio"
+        },
+        {
+          "id": "d",
+          "label": "Binoculares"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "La tostadora calienta alimentos; los otros ayudan a localizar u observar el cielo."
+    }
+  ],
+  "challengeId": "2026-12-27",
+  "number": 65,
+  "title": "Reto Exprés #065"
+}

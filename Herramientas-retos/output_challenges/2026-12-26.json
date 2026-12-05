@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 60,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es esdrújula?",
+      "options": [
+        {
+          "id": "a",
+          "label": "pared"
+        },
+        {
+          "id": "b",
+          "label": "brújula"
+        },
+        {
+          "id": "c",
+          "label": "música"
+        },
+        {
+          "id": "d",
+          "label": "pájaro"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Pared» es aguda y no lleva tilde; las otras palabras son esdrújulas."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son capitales sudamericanas. ¿Cuál no es capital?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bogotá"
+        },
+        {
+          "id": "b",
+          "label": "Medellín"
+        },
+        {
+          "id": "c",
+          "label": "Quito"
+        },
+        {
+          "id": "d",
+          "label": "Lima"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Medellín no es la capital de Colombia; Bogotá ocupa ese lugar."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no equivale al diez por ciento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,1"
+        },
+        {
+          "id": "b",
+          "label": "1/10"
+        },
+        {
+          "id": "c",
+          "label": "1/4"
+        },
+        {
+          "id": "d",
+          "label": "10 %"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "1/4 equivale al 25 %; las otras cantidades equivalen al 10 %."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre alimentos abiertos es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Taparlos antes de guardar"
+        },
+        {
+          "id": "b",
+          "label": "Respetar la refrigeración"
+        },
+        {
+          "id": "c",
+          "label": "Usar recipientes limpios"
+        },
+        {
+          "id": "d",
+          "label": "Dejarlos destapados toda la noche es seguro"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Los alimentos abiertos deben protegerse y conservarse según las indicaciones."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no mide presión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Termómetro"
+        },
+        {
+          "id": "b",
+          "label": "Vacuómetro"
+        },
+        {
+          "id": "c",
+          "label": "Barómetro"
+        },
+        {
+          "id": "d",
+          "label": "Manómetro"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "El termómetro mide temperatura; los otros instrumentos miden presión."
+    }
+  ],
+  "challengeId": "2026-12-26",
+  "number": 64,
+  "title": "Reto Exprés #064"
+}

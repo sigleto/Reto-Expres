@@ -1,0 +1,4022 @@
+[
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál palabra no está en plural?",
+        "options": [
+          {
+            "id": "a",
+            "label": "perro"
+          },
+          {
+            "id": "b",
+            "label": "mesas"
+          },
+          {
+            "id": "c",
+            "label": "libros"
+          },
+          {
+            "id": "d",
+            "label": "sillas"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "«Perro» está en singular; las otras palabras están en plural."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres ríos llegan al Atlántico y uno al Mediterráneo. ¿Cuál sobra?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Duero"
+          },
+          {
+            "id": "b",
+            "label": "Segura"
+          },
+          {
+            "id": "c",
+            "label": "Miño"
+          },
+          {
+            "id": "d",
+            "label": "Guadiana"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "El Segura desemboca en el Mediterráneo; los otros llegan al Atlántico."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no equivale a tres cuartos?",
+        "options": [
+          {
+            "id": "a",
+            "label": "0,75"
+          },
+          {
+            "id": "b",
+            "label": "3/4"
+          },
+          {
+            "id": "c",
+            "label": "7/8"
+          },
+          {
+            "id": "d",
+            "label": "75 %"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "7/8 equivale a 0,875; las otras formas equivalen a 0,75."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "Tres afirmaciones son seguras y una es falsa. ¿Cuál?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Congelar no esteriliza"
+          },
+          {
+            "id": "b",
+            "label": "El frío frena microbios"
+          },
+          {
+            "id": "c",
+            "label": "Descongelar en nevera"
+          },
+          {
+            "id": "d",
+            "label": "Arroz fuera toda la noche es seguro"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "El arroz cocido a temperatura ambiente puede desarrollar bacterias peligrosas."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es una aguja de reloj analógico?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Cronógrafo"
+          },
+          {
+            "id": "b",
+            "label": "Horaria"
+          },
+          {
+            "id": "c",
+            "label": "Minutero"
+          },
+          {
+            "id": "d",
+            "label": "Segundero"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "Un cronógrafo mide intervalos; no es una aguja del reloj."
+      }
+    ],
+    "challengeId": "2026-12-06",
+    "number": 44,
+    "title": "Reto Exprés #044"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no comienza con h muda?",
+        "options": [
+          {
+            "id": "a",
+            "label": "harina"
+          },
+          {
+            "id": "b",
+            "label": "ola"
+          },
+          {
+            "id": "c",
+            "label": "humo"
+          },
+          {
+            "id": "d",
+            "label": "hiedra"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "«Ola» se escribe sin h inicial; las otras palabras sí la llevan."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres provincias españolas tienen costa. ¿Cuál es interior?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A Coruña"
+          },
+          {
+            "id": "b",
+            "label": "Cádiz"
+          },
+          {
+            "id": "c",
+            "label": "Zaragoza"
+          },
+          {
+            "id": "d",
+            "label": "Girona"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Zaragoza no tiene costa; las otras provincias sí la tienen."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es múltiplo de cuatro?",
+        "options": [
+          {
+            "id": "a",
+            "label": "8"
+          },
+          {
+            "id": "b",
+            "label": "12"
+          },
+          {
+            "id": "c",
+            "label": "20"
+          },
+          {
+            "id": "d",
+            "label": "14"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "14 no es divisible entre cuatro; los otros números sí."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre el pollo crudo es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Enjuagarlo lo vuelve seguro"
+          },
+          {
+            "id": "b",
+            "label": "Separarlo de comida lista"
+          },
+          {
+            "id": "c",
+            "label": "Lavarse las manos"
+          },
+          {
+            "id": "d",
+            "label": "Cocinarlo bien"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "Enjuagar pollo puede dispersar microbios; cocinarlo bien es más seguro."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no mide temperatura?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Termómetro"
+          },
+          {
+            "id": "b",
+            "label": "Barómetro"
+          },
+          {
+            "id": "c",
+            "label": "Pirómetro"
+          },
+          {
+            "id": "d",
+            "label": "Termopar"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "El barómetro mide presión atmosférica, no temperatura."
+      }
+    ],
+    "challengeId": "2026-12-07",
+    "number": 45,
+    "title": "Reto Exprés #045"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es un adverbio?",
+        "options": [
+          {
+            "id": "a",
+            "label": "aquí"
+          },
+          {
+            "id": "b",
+            "label": "cerca"
+          },
+          {
+            "id": "c",
+            "label": "aunque"
+          },
+          {
+            "id": "d",
+            "label": "ayer"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "«Aunque» es una conjunción; las otras palabras funcionan como adverbios."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son capitales europeas. ¿Cuál no lo es?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Madrid"
+          },
+          {
+            "id": "b",
+            "label": "Roma"
+          },
+          {
+            "id": "c",
+            "label": "Lisboa"
+          },
+          {
+            "id": "d",
+            "label": "Oporto"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "Oporto es una ciudad portuguesa; la capital de Portugal es Lisboa."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es un cuadrado perfecto?",
+        "options": [
+          {
+            "id": "a",
+            "label": "18"
+          },
+          {
+            "id": "b",
+            "label": "9"
+          },
+          {
+            "id": "c",
+            "label": "16"
+          },
+          {
+            "id": "d",
+            "label": "25"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "9, 16 y 25 son cuadrados; 18 no lo es."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre las fechas es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Caducidad señala seguridad"
+          },
+          {
+            "id": "b",
+            "label": "El olor detecta todo patógeno"
+          },
+          {
+            "id": "c",
+            "label": "Preferente indica calidad"
+          },
+          {
+            "id": "d",
+            "label": "Respetar conservación"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "Algunos microbios peligrosos no cambian olor, sabor ni aspecto."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es un satélite natural?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Luna"
+          },
+          {
+            "id": "b",
+            "label": "Fobos"
+          },
+          {
+            "id": "c",
+            "label": "Venus"
+          },
+          {
+            "id": "d",
+            "label": "Europa"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Venus es un planeta; Luna, Fobos y Europa son satélites naturales."
+      }
+    ],
+    "challengeId": "2026-12-08",
+    "number": 46,
+    "title": "Reto Exprés #046"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no está en infinitivo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "correr"
+          },
+          {
+            "id": "b",
+            "label": "saltar"
+          },
+          {
+            "id": "c",
+            "label": "dormir"
+          },
+          {
+            "id": "d",
+            "label": "cansado"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "«Cansado» es un adjetivo; los otros tres son infinitivos."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son países sudamericanos. ¿Cuál queda fuera?",
+        "options": [
+          {
+            "id": "a",
+            "label": "México"
+          },
+          {
+            "id": "b",
+            "label": "Colombia"
+          },
+          {
+            "id": "c",
+            "label": "Chile"
+          },
+          {
+            "id": "d",
+            "label": "Perú"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "México está en América del Norte; los otros países están en Sudamérica."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es un número par?",
+        "options": [
+          {
+            "id": "a",
+            "label": "12"
+          },
+          {
+            "id": "b",
+            "label": "15"
+          },
+          {
+            "id": "c",
+            "label": "24"
+          },
+          {
+            "id": "d",
+            "label": "40"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "15 es impar; los otros tres números son pares."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre las sobras es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Refrigerarlas pronto"
+          },
+          {
+            "id": "b",
+            "label": "Usar recipientes bajos"
+          },
+          {
+            "id": "c",
+            "label": "Dejar la olla seis horas fuera es seguro"
+          },
+          {
+            "id": "d",
+            "label": "Mantener la nevera fría"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Las sobras perecederas no deben quedarse horas a temperatura ambiente."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no produce luz propia?",
+        "options": [
+          {
+            "id": "a",
+            "label": "El Sol"
+          },
+          {
+            "id": "b",
+            "label": "Sirio"
+          },
+          {
+            "id": "c",
+            "label": "Una vela encendida"
+          },
+          {
+            "id": "d",
+            "label": "La Luna"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "La Luna refleja luz solar; no produce luz propia como una estrella o llama."
+      }
+    ],
+    "challengeId": "2026-12-09",
+    "number": 47,
+    "title": "Reto Exprés #047"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál lleva tilde diacrítica?",
+        "options": [
+          {
+            "id": "a",
+            "label": "tu"
+          },
+          {
+            "id": "b",
+            "label": "tú"
+          },
+          {
+            "id": "c",
+            "label": "mi"
+          },
+          {
+            "id": "d",
+            "label": "el"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "«Tú» lleva tilde diacrítica para distinguir el pronombre del posesivo."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son mares. ¿Cuál es una cordillera?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Mediterráneo"
+          },
+          {
+            "id": "b",
+            "label": "Pirineos"
+          },
+          {
+            "id": "c",
+            "label": "Báltico"
+          },
+          {
+            "id": "d",
+            "label": "Adriático"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "Los Pirineos son una cordillera; los otros nombres son mares."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no equivale a una mitad?",
+        "options": [
+          {
+            "id": "a",
+            "label": "0,5"
+          },
+          {
+            "id": "b",
+            "label": "1/2"
+          },
+          {
+            "id": "c",
+            "label": "3/5"
+          },
+          {
+            "id": "d",
+            "label": "50 %"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "3/5 equivale a 0,6; las otras opciones equivalen a 0,5."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre consumo preferente es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Orienta sobre calidad"
+          },
+          {
+            "id": "b",
+            "label": "No equivale a caducidad"
+          },
+          {
+            "id": "c",
+            "label": "Importa conservar bien"
+          },
+          {
+            "id": "d",
+            "label": "Lo ecológico garantiza más vitaminas"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "La etiqueta ecológica no garantiza por sí sola más vitaminas."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es una herramienta óptica?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Imán"
+          },
+          {
+            "id": "b",
+            "label": "Lupa"
+          },
+          {
+            "id": "c",
+            "label": "Prisma"
+          },
+          {
+            "id": "d",
+            "label": "Espejo"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "Un imán actúa sobre materiales magnéticos; los otros interactúan con la luz."
+      }
+    ],
+    "challengeId": "2026-12-10",
+    "number": 48,
+    "title": "Reto Exprés #048"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es un adjetivo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "alto"
+          },
+          {
+            "id": "b",
+            "label": "correr"
+          },
+          {
+            "id": "c",
+            "label": "amable"
+          },
+          {
+            "id": "d",
+            "label": "azul"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "«Correr» es un verbo; los otros términos pueden describir un sustantivo."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son estrechos. ¿Cuál es un canal?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Gibraltar"
+          },
+          {
+            "id": "b",
+            "label": "Bósforo"
+          },
+          {
+            "id": "c",
+            "label": "Suez"
+          },
+          {
+            "id": "d",
+            "label": "Magallanes"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Suez es un canal artificial; los otros son estrechos naturales."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es potencia de dos?",
+        "options": [
+          {
+            "id": "a",
+            "label": "8"
+          },
+          {
+            "id": "b",
+            "label": "16"
+          },
+          {
+            "id": "c",
+            "label": "32"
+          },
+          {
+            "id": "d",
+            "label": "24"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "8, 16 y 32 son potencias de dos; 24 no lo es."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre energía es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Dejar abierto el horno ahorra energía"
+          },
+          {
+            "id": "b",
+            "label": "Tapar la olla ahorra calor"
+          },
+          {
+            "id": "c",
+            "label": "LED consume menos que incandescente"
+          },
+          {
+            "id": "d",
+            "label": "El modo espera puede consumir"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "Abrir el horno deja escapar calor y suele aumentar la energía necesaria."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es un instrumento de cuerda?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Violín"
+          },
+          {
+            "id": "b",
+            "label": "Flauta"
+          },
+          {
+            "id": "c",
+            "label": "Arpa"
+          },
+          {
+            "id": "d",
+            "label": "Violonchelo"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "La flauta produce sonido con aire; los otros instrumentos son de cuerda."
+      }
+    ],
+    "challengeId": "2026-12-11",
+    "number": 49,
+    "title": "Reto Exprés #049"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál se escribe con v?",
+        "options": [
+          {
+            "id": "a",
+            "label": "viaje"
+          },
+          {
+            "id": "b",
+            "label": "verde"
+          },
+          {
+            "id": "c",
+            "label": "barco"
+          },
+          {
+            "id": "d",
+            "label": "volver"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "«Barco» se escribe con b; las otras palabras se escriben con v."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son ríos de España. ¿Cuál es británico?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ebro"
+          },
+          {
+            "id": "b",
+            "label": "Tajo"
+          },
+          {
+            "id": "c",
+            "label": "Duero"
+          },
+          {
+            "id": "d",
+            "label": "Támesis"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "El Támesis atraviesa Londres; los otros ríos están en España."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es múltiplo de cinco?",
+        "options": [
+          {
+            "id": "a",
+            "label": "42"
+          },
+          {
+            "id": "b",
+            "label": "15"
+          },
+          {
+            "id": "c",
+            "label": "25"
+          },
+          {
+            "id": "d",
+            "label": "40"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "42 no termina en cero ni en cinco; los otros sí son múltiplos de cinco."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Qué mezcla de limpieza es peligrosa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Lejía y agua según etiqueta"
+          },
+          {
+            "id": "b",
+            "label": "Lejía y vinagre"
+          },
+          {
+            "id": "c",
+            "label": "Jabón y agua"
+          },
+          {
+            "id": "d",
+            "label": "Limpiador usado solo"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "Mezclar lejía con vinagre puede liberar gases tóxicos."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es un combustible fósil?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Carbón"
+          },
+          {
+            "id": "b",
+            "label": "Petróleo"
+          },
+          {
+            "id": "c",
+            "label": "Luz solar"
+          },
+          {
+            "id": "d",
+            "label": "Gas natural"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "La luz solar es renovable, no un combustible fósil."
+      }
+    ],
+    "challengeId": "2026-12-12",
+    "number": 50,
+    "title": "Reto Exprés #050"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es sustantivo femenino plural?",
+        "options": [
+          {
+            "id": "a",
+            "label": "niñas"
+          },
+          {
+            "id": "b",
+            "label": "mesas"
+          },
+          {
+            "id": "c",
+            "label": "canciones"
+          },
+          {
+            "id": "d",
+            "label": "gato"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "«Gato» está en singular y suele ser masculino; las otras son femeninas plurales."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son islas Canarias. ¿Cuál pertenece a Baleares?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Mallorca"
+          },
+          {
+            "id": "b",
+            "label": "Tenerife"
+          },
+          {
+            "id": "c",
+            "label": "Lanzarote"
+          },
+          {
+            "id": "d",
+            "label": "La Palma"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "Mallorca pertenece a Baleares; las otras islas son canarias."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no equivale al veinte por ciento?",
+        "options": [
+          {
+            "id": "a",
+            "label": "0,2"
+          },
+          {
+            "id": "b",
+            "label": "0,25"
+          },
+          {
+            "id": "c",
+            "label": "1/5"
+          },
+          {
+            "id": "d",
+            "label": "20 %"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "0,25 equivale al 25 %; las otras opciones equivalen al 20 %."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre las pilas es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Llevarlas a un punto de recogida"
+          },
+          {
+            "id": "b",
+            "label": "No quemarlas"
+          },
+          {
+            "id": "c",
+            "label": "Tirarlas al cubo orgánico"
+          },
+          {
+            "id": "d",
+            "label": "Separarlas de otros residuos"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Las pilas deben ir a puntos de recogida adecuados, no a residuos orgánicos."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es un mamífero?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Delfín"
+          },
+          {
+            "id": "b",
+            "label": "Murciélago"
+          },
+          {
+            "id": "c",
+            "label": "Ballena"
+          },
+          {
+            "id": "d",
+            "label": "Cocodrilo"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "El cocodrilo es un reptil; delfines, murciélagos y ballenas son mamíferos."
+      }
+    ],
+    "challengeId": "2026-12-13",
+    "number": 51,
+    "title": "Reto Exprés #051"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es una interjección?",
+        "options": [
+          {
+            "id": "a",
+            "label": "luego"
+          },
+          {
+            "id": "b",
+            "label": "¡ay!"
+          },
+          {
+            "id": "c",
+            "label": "¡eh!"
+          },
+          {
+            "id": "d",
+            "label": "¡uf!"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "«Luego» suele ser adverbio; las otras formas pueden expresar una reacción."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son montañas. ¿Cuál es un río?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Aneto"
+          },
+          {
+            "id": "b",
+            "label": "Ebro"
+          },
+          {
+            "id": "c",
+            "label": "Mulhacén"
+          },
+          {
+            "id": "d",
+            "label": "Teide"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "El Ebro es un río; los otros nombres corresponden a montañas."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es múltiplo de nueve?",
+        "options": [
+          {
+            "id": "a",
+            "label": "18"
+          },
+          {
+            "id": "b",
+            "label": "27"
+          },
+          {
+            "id": "c",
+            "label": "40"
+          },
+          {
+            "id": "d",
+            "label": "45"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "40 no es divisible entre nueve; los otros números sí."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Qué práctica al descongelar es insegura?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Usar la nevera"
+          },
+          {
+            "id": "b",
+            "label": "Agua fría con envase cerrado"
+          },
+          {
+            "id": "c",
+            "label": "Cocinar tras usar microondas"
+          },
+          {
+            "id": "d",
+            "label": "Dejarlo toda la noche en la encimera"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "A temperatura ambiente la superficie puede calentarse mientras el interior sigue congelado."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es instrumento de navegación?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Microscopio"
+          },
+          {
+            "id": "b",
+            "label": "Brújula"
+          },
+          {
+            "id": "c",
+            "label": "Sextante"
+          },
+          {
+            "id": "d",
+            "label": "GPS"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "El microscopio amplía objetos; los otros instrumentos ayudan a orientarse."
+      }
+    ],
+    "challengeId": "2026-12-14",
+    "number": 52,
+    "title": "Reto Exprés #052"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no contiene un diptongo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "aire"
+          },
+          {
+            "id": "b",
+            "label": "libro"
+          },
+          {
+            "id": "c",
+            "label": "peine"
+          },
+          {
+            "id": "d",
+            "label": "causa"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "«Libro» no contiene dos vocales en una misma sílaba; las otras sí."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son capitales europeas. ¿Cuál no es capital?",
+        "options": [
+          {
+            "id": "a",
+            "label": "París"
+          },
+          {
+            "id": "b",
+            "label": "Viena"
+          },
+          {
+            "id": "c",
+            "label": "Dubrovnik"
+          },
+          {
+            "id": "d",
+            "label": "Praga"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Dubrovnik es una ciudad croata; la capital de Croacia es Zagreb."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es un número primo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "7"
+          },
+          {
+            "id": "b",
+            "label": "11"
+          },
+          {
+            "id": "c",
+            "label": "13"
+          },
+          {
+            "id": "d",
+            "label": "15"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "15 tiene divisores 3 y 5; los otros números solo tienen dos divisores."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre el moho es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Oler siempre detecta bacterias"
+          },
+          {
+            "id": "b",
+            "label": "No probar comida dudosa"
+          },
+          {
+            "id": "c",
+            "label": "Refrigerar perecederos"
+          },
+          {
+            "id": "d",
+            "label": "Desechar comida blanda mohosa"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "El olor no permite detectar todos los patógenos que pueden causar enfermedad."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es parte del aparato digestivo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Esófago"
+          },
+          {
+            "id": "b",
+            "label": "Corazón"
+          },
+          {
+            "id": "c",
+            "label": "Estómago"
+          },
+          {
+            "id": "d",
+            "label": "Intestino delgado"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "El corazón pertenece al sistema circulatorio, no al aparato digestivo."
+      }
+    ],
+    "challengeId": "2026-12-15",
+    "number": 53,
+    "title": "Reto Exprés #053"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no termina en -ción?",
+        "options": [
+          {
+            "id": "a",
+            "label": "canción"
+          },
+          {
+            "id": "b",
+            "label": "estación"
+          },
+          {
+            "id": "c",
+            "label": "feliz"
+          },
+          {
+            "id": "d",
+            "label": "decisión"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "«Feliz» no termina en -ción; las otras palabras sí."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres ríos desembocan en el Mediterráneo. ¿Cuál no?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ebro"
+          },
+          {
+            "id": "b",
+            "label": "Segura"
+          },
+          {
+            "id": "c",
+            "label": "Júcar"
+          },
+          {
+            "id": "d",
+            "label": "Miño"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "El Miño desemboca en el Atlántico; los otros llegan al Mediterráneo."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no equivale a un cuarto?",
+        "options": [
+          {
+            "id": "a",
+            "label": "3/5"
+          },
+          {
+            "id": "b",
+            "label": "1/4"
+          },
+          {
+            "id": "c",
+            "label": "0,25"
+          },
+          {
+            "id": "d",
+            "label": "25 %"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "3/5 equivale a 0,6; las otras formas equivalen a 0,25."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre comida mohosa es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "No probarla para comprobar"
+          },
+          {
+            "id": "b",
+            "label": "Quitar la mancha siempre basta"
+          },
+          {
+            "id": "c",
+            "label": "Desechar pan blando mohoso"
+          },
+          {
+            "id": "d",
+            "label": "Evitar respirar esporas"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "En alimentos blandos, el moho puede extenderse más allá de lo visible."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es una constelación?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Orión"
+          },
+          {
+            "id": "b",
+            "label": "Casiopea"
+          },
+          {
+            "id": "c",
+            "label": "Júpiter"
+          },
+          {
+            "id": "d",
+            "label": "Osa Mayor"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Júpiter es un planeta; Orión, Casiopea y Osa Mayor son constelaciones."
+      }
+    ],
+    "challengeId": "2026-12-16",
+    "number": 54,
+    "title": "Reto Exprés #054"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no está en gerundio?",
+        "options": [
+          {
+            "id": "a",
+            "label": "corriendo"
+          },
+          {
+            "id": "b",
+            "label": "jugando"
+          },
+          {
+            "id": "c",
+            "label": "leyendo"
+          },
+          {
+            "id": "d",
+            "label": "correr"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "«Correr» está en infinitivo; las otras formas son gerundios."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres países tienen costa mediterránea. ¿Cuál no?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Austria"
+          },
+          {
+            "id": "b",
+            "label": "España"
+          },
+          {
+            "id": "c",
+            "label": "Francia"
+          },
+          {
+            "id": "d",
+            "label": "Italia"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "Austria no tiene costa; los otros tres países sí tienen costa mediterránea."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es múltiplo de diez?",
+        "options": [
+          {
+            "id": "a",
+            "label": "30"
+          },
+          {
+            "id": "b",
+            "label": "125"
+          },
+          {
+            "id": "c",
+            "label": "80"
+          },
+          {
+            "id": "d",
+            "label": "120"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "125 no termina en cero; los otros números sí son múltiplos de diez."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre el microondas es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Usar recipientes aptos"
+          },
+          {
+            "id": "b",
+            "label": "Remover para repartir calor"
+          },
+          {
+            "id": "c",
+            "label": "Calienta todo de manera uniforme"
+          },
+          {
+            "id": "d",
+            "label": "Dejar reposar unos instantes"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "El microondas puede dejar zonas frías y calientes; conviene remover y reposar."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál material suele ser aislante eléctrico?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Cobre"
+          },
+          {
+            "id": "b",
+            "label": "Aluminio"
+          },
+          {
+            "id": "c",
+            "label": "Hierro"
+          },
+          {
+            "id": "d",
+            "label": "Goma"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "La goma suele ser aislante; los metales de las otras opciones conducen."
+      }
+    ],
+    "challengeId": "2026-12-17",
+    "number": 55,
+    "title": "Reto Exprés #055"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál expresión está escrita con error?",
+        "options": [
+          {
+            "id": "a",
+            "label": "de motu propio"
+          },
+          {
+            "id": "b",
+            "label": "a menudo"
+          },
+          {
+            "id": "c",
+            "label": "de repente"
+          },
+          {
+            "id": "d",
+            "label": "a ciencia cierta"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "La forma latina asentada es «motu proprio», sin «de» ni la segunda «o»."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres países limitan con España. ¿Cuál no?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Portugal"
+          },
+          {
+            "id": "b",
+            "label": "Italia"
+          },
+          {
+            "id": "c",
+            "label": "Francia"
+          },
+          {
+            "id": "d",
+            "label": "Andorra"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "España limita por tierra con Portugal, Francia y Andorra, no con Italia."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es un cuadrado perfecto?",
+        "options": [
+          {
+            "id": "a",
+            "label": "4"
+          },
+          {
+            "id": "b",
+            "label": "9"
+          },
+          {
+            "id": "c",
+            "label": "18"
+          },
+          {
+            "id": "d",
+            "label": "16"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "4, 9 y 16 son cuadrados perfectos; 18 no lo es."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre latas abombadas es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Desecharlas sin probar"
+          },
+          {
+            "id": "b",
+            "label": "No confiar solo en el olor"
+          },
+          {
+            "id": "c",
+            "label": "Seguir las indicaciones"
+          },
+          {
+            "id": "d",
+            "label": "Probarlas si parecen normales"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "Una lata abombada puede indicar contaminación; no debe probarse su contenido."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es una unidad de tiempo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Metro"
+          },
+          {
+            "id": "b",
+            "label": "Segundo"
+          },
+          {
+            "id": "c",
+            "label": "Minuto"
+          },
+          {
+            "id": "d",
+            "label": "Hora"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "El metro mide longitud; segundo, minuto y hora miden tiempo."
+      }
+    ],
+    "challengeId": "2026-12-18",
+    "number": 56,
+    "title": "Reto Exprés #056"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es un color?",
+        "options": [
+          {
+            "id": "a",
+            "label": "rojo"
+          },
+          {
+            "id": "b",
+            "label": "triángulo"
+          },
+          {
+            "id": "c",
+            "label": "azul"
+          },
+          {
+            "id": "d",
+            "label": "violeta"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "«Triángulo» nombra una figura geométrica; las otras palabras son colores."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son ciudades españolas. ¿Cuál está en Portugal?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Sevilla"
+          },
+          {
+            "id": "b",
+            "label": "Valencia"
+          },
+          {
+            "id": "c",
+            "label": "Coímbra"
+          },
+          {
+            "id": "d",
+            "label": "Granada"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Coímbra está en Portugal; las otras tres ciudades están en España."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es divisible entre tres?",
+        "options": [
+          {
+            "id": "a",
+            "label": "27"
+          },
+          {
+            "id": "b",
+            "label": "45"
+          },
+          {
+            "id": "c",
+            "label": "63"
+          },
+          {
+            "id": "d",
+            "label": "52"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "La suma de cifras de 52 no es múltiplo de tres; las otras sí."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál acción con aceite usado es incorrecta?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Verterlo por el fregadero"
+          },
+          {
+            "id": "b",
+            "label": "Dejarlo enfriar"
+          },
+          {
+            "id": "c",
+            "label": "Guardarlo en una botella"
+          },
+          {
+            "id": "d",
+            "label": "Llevarlo a recogida"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "El aceite puede atascar tuberías y debe llevarse a un punto de recogida."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál es una estrella y no un planeta?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Marte"
+          },
+          {
+            "id": "b",
+            "label": "Sirio"
+          },
+          {
+            "id": "c",
+            "label": "Júpiter"
+          },
+          {
+            "id": "d",
+            "label": "Saturno"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "Sirio es una estrella; Marte, Júpiter y Saturno son planetas."
+      }
+    ],
+    "challengeId": "2026-12-19",
+    "number": 57,
+    "title": "Reto Exprés #057"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es un pronombre personal?",
+        "options": [
+          {
+            "id": "a",
+            "label": "yo"
+          },
+          {
+            "id": "b",
+            "label": "ellas"
+          },
+          {
+            "id": "c",
+            "label": "hermoso"
+          },
+          {
+            "id": "d",
+            "label": "contigo"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "«Hermoso» es un adjetivo; las otras formas son pronombres personales."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son cordilleras. ¿Cuál es un país?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Andes"
+          },
+          {
+            "id": "b",
+            "label": "Alpes"
+          },
+          {
+            "id": "c",
+            "label": "Himalaya"
+          },
+          {
+            "id": "d",
+            "label": "Perú"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "Perú es un país; Andes, Alpes e Himalaya son cordilleras."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no equivale al 75 %?",
+        "options": [
+          {
+            "id": "a",
+            "label": "7/10"
+          },
+          {
+            "id": "b",
+            "label": "3/4"
+          },
+          {
+            "id": "c",
+            "label": "0,75"
+          },
+          {
+            "id": "d",
+            "label": "75 %"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "7/10 equivale al 70 %; las otras opciones equivalen al 75 %."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál práctica con alérgenos es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Leer cada etiqueta"
+          },
+          {
+            "id": "b",
+            "label": "Retirar el fruto seco visible basta"
+          },
+          {
+            "id": "c",
+            "label": "Separar utensilios"
+          },
+          {
+            "id": "d",
+            "label": "Preguntar al restaurante"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "Pueden quedar restos del alérgeno aunque se retire la parte visible."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es un combustible fósil?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Carbón"
+          },
+          {
+            "id": "b",
+            "label": "Gas natural"
+          },
+          {
+            "id": "c",
+            "label": "Viento"
+          },
+          {
+            "id": "d",
+            "label": "Petróleo"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "El viento es renovable; carbón, gas y petróleo son combustibles fósiles."
+      }
+    ],
+    "challengeId": "2026-12-20",
+    "number": 58,
+    "title": "Reto Exprés #058"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no está en plural?",
+        "options": [
+          {
+            "id": "a",
+            "label": "mesas"
+          },
+          {
+            "id": "b",
+            "label": "barcos"
+          },
+          {
+            "id": "c",
+            "label": "canciones"
+          },
+          {
+            "id": "d",
+            "label": "nube"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "«Nube» está en singular; las otras palabras están en plural."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son estrechos. ¿Cuál es un mar?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Adriático"
+          },
+          {
+            "id": "b",
+            "label": "Gibraltar"
+          },
+          {
+            "id": "c",
+            "label": "Bósforo"
+          },
+          {
+            "id": "d",
+            "label": "Ormuz"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "El Adriático es un mar; Gibraltar, Bósforo y Ormuz son estrechos."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es múltiplo de siete?",
+        "options": [
+          {
+            "id": "a",
+            "label": "14"
+          },
+          {
+            "id": "b",
+            "label": "32"
+          },
+          {
+            "id": "c",
+            "label": "21"
+          },
+          {
+            "id": "d",
+            "label": "35"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "32 no es divisible entre siete; los otros números sí son múltiplos."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre el refrigerador es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tapar las sobras"
+          },
+          {
+            "id": "b",
+            "label": "Separar crudo y listo"
+          },
+          {
+            "id": "c",
+            "label": "Poner carne cruda sobre comida lista"
+          },
+          {
+            "id": "d",
+            "label": "Mantenerlo frío"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "La carne cruda debe guardarse debajo para evitar goteos sobre comida lista."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no mide el tiempo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Reloj"
+          },
+          {
+            "id": "b",
+            "label": "Reloj de sol"
+          },
+          {
+            "id": "c",
+            "label": "Reloj de arena"
+          },
+          {
+            "id": "d",
+            "label": "Microscopio"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "El microscopio amplía objetos; los otros instrumentos indican el paso del tiempo."
+      }
+    ],
+    "challengeId": "2026-12-21",
+    "number": 59,
+    "title": "Reto Exprés #059"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es una preposición?",
+        "options": [
+          {
+            "id": "a",
+            "label": "lentamente"
+          },
+          {
+            "id": "b",
+            "label": "ante"
+          },
+          {
+            "id": "c",
+            "label": "bajo"
+          },
+          {
+            "id": "d",
+            "label": "desde"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "«Lentamente» es un adverbio; las otras palabras son preposiciones."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son penínsulas. ¿Cuál es una isla?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ibérica"
+          },
+          {
+            "id": "b",
+            "label": "Sicilia"
+          },
+          {
+            "id": "c",
+            "label": "Escandinava"
+          },
+          {
+            "id": "d",
+            "label": "Itálica"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "Sicilia es una isla; las otras denominaciones corresponden a penínsulas."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no equivale a un cuarto?",
+        "options": [
+          {
+            "id": "a",
+            "label": "0,25"
+          },
+          {
+            "id": "b",
+            "label": "25 %"
+          },
+          {
+            "id": "c",
+            "label": "3/8"
+          },
+          {
+            "id": "d",
+            "label": "2/8"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "3/8 equivale a 0,375; las otras cantidades equivalen a 0,25."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre sobras refrigeradas es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Guardarlas pronto"
+          },
+          {
+            "id": "b",
+            "label": "Usar recipientes bajos"
+          },
+          {
+            "id": "c",
+            "label": "Cubrirlas"
+          },
+          {
+            "id": "d",
+            "label": "Dejarlas fuera hasta la mañana es seguro"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "Las sobras no deben permanecer toda la noche a temperatura ambiente."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es un tipo de nube?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Basalto"
+          },
+          {
+            "id": "b",
+            "label": "Cirro"
+          },
+          {
+            "id": "c",
+            "label": "Cúmulo"
+          },
+          {
+            "id": "d",
+            "label": "Estrato"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "El basalto es una roca volcánica; cirro, cúmulo y estrato son nubes."
+      }
+    ],
+    "challengeId": "2026-12-22",
+    "number": 60,
+    "title": "Reto Exprés #060"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es esdrújula?",
+        "options": [
+          {
+            "id": "a",
+            "label": "música"
+          },
+          {
+            "id": "b",
+            "label": "papel"
+          },
+          {
+            "id": "c",
+            "label": "brújula"
+          },
+          {
+            "id": "d",
+            "label": "teléfono"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "«Papel» es aguda y no lleva tilde; las otras palabras son esdrújulas."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres países están en Centroamérica. ¿Cuál es sudamericano?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Guatemala"
+          },
+          {
+            "id": "b",
+            "label": "Honduras"
+          },
+          {
+            "id": "c",
+            "label": "Colombia"
+          },
+          {
+            "id": "d",
+            "label": "Costa Rica"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Colombia está en Sudamérica; los otros países están en Centroamérica."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es múltiplo de ocho?",
+        "options": [
+          {
+            "id": "a",
+            "label": "16"
+          },
+          {
+            "id": "b",
+            "label": "24"
+          },
+          {
+            "id": "c",
+            "label": "40"
+          },
+          {
+            "id": "d",
+            "label": "30"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "30 no es divisible entre ocho; los otros números sí."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre una quemadura leve es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Poner hielo directo sobre la piel"
+          },
+          {
+            "id": "b",
+            "label": "Enfriar con agua corriente"
+          },
+          {
+            "id": "c",
+            "label": "Retirar joyas no adheridas"
+          },
+          {
+            "id": "d",
+            "label": "Cubrir sin apretar"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "El hielo puede dañar la piel; se recomienda agua corriente fresca."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es uno de los sentidos tradicionales?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Oído"
+          },
+          {
+            "id": "b",
+            "label": "Digestión"
+          },
+          {
+            "id": "c",
+            "label": "Olfato"
+          },
+          {
+            "id": "d",
+            "label": "Gusto"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "La digestión es un proceso corporal, no uno de los sentidos tradicionales."
+      }
+    ],
+    "challengeId": "2026-12-23",
+    "number": 61,
+    "title": "Reto Exprés #061"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál es el adverbio?",
+        "options": [
+          {
+            "id": "a",
+            "label": "justicia"
+          },
+          {
+            "id": "b",
+            "label": "ternura"
+          },
+          {
+            "id": "c",
+            "label": "rápidamente"
+          },
+          {
+            "id": "d",
+            "label": "paciencia"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "«Rápidamente» es un adverbio; las otras palabras son sustantivos."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres provincias tienen costa atlántica. ¿Cuál es interior?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Cádiz"
+          },
+          {
+            "id": "b",
+            "label": "Huelva"
+          },
+          {
+            "id": "c",
+            "label": "A Coruña"
+          },
+          {
+            "id": "d",
+            "label": "Zaragoza"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "Zaragoza es una provincia interior; las otras tienen costa atlántica."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no equivale a un tercio?",
+        "options": [
+          {
+            "id": "a",
+            "label": "3/5"
+          },
+          {
+            "id": "b",
+            "label": "4/6"
+          },
+          {
+            "id": "c",
+            "label": "8/12"
+          },
+          {
+            "id": "d",
+            "label": "10/15"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "3/5 equivale a 0,6; las otras fracciones equivalen a dos tercios."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre monóxido de carbono es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Instalar detector"
+          },
+          {
+            "id": "b",
+            "label": "Su olor permite detectarlo"
+          },
+          {
+            "id": "c",
+            "label": "Salir si suena la alarma"
+          },
+          {
+            "id": "d",
+            "label": "Pedir ayuda desde fuera"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "El monóxido de carbono no tiene olor; un detector es importante."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es una unidad de frecuencia?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hercio"
+          },
+          {
+            "id": "b",
+            "label": "Kilohertz"
+          },
+          {
+            "id": "c",
+            "label": "Grado Celsius"
+          },
+          {
+            "id": "d",
+            "label": "Megahercio"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "El grado Celsius mide temperatura; las otras unidades expresan frecuencia."
+      }
+    ],
+    "challengeId": "2026-12-24",
+    "number": 62,
+    "title": "Reto Exprés #062"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no está en singular?",
+        "options": [
+          {
+            "id": "a",
+            "label": "flor"
+          },
+          {
+            "id": "b",
+            "label": "papel"
+          },
+          {
+            "id": "c",
+            "label": "reloj"
+          },
+          {
+            "id": "d",
+            "label": "mujeres"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "«Mujeres» está en plural; las otras tres palabras están en singular."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres países tienen costa atlántica. ¿Cuál no tiene mar?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Suiza"
+          },
+          {
+            "id": "b",
+            "label": "Portugal"
+          },
+          {
+            "id": "c",
+            "label": "Marruecos"
+          },
+          {
+            "id": "d",
+            "label": "España"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "Suiza no tiene costa; Portugal, Marruecos y España sí tienen costa atlántica."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no equivale a un tercio?",
+        "options": [
+          {
+            "id": "a",
+            "label": "2/6"
+          },
+          {
+            "id": "b",
+            "label": "2/5"
+          },
+          {
+            "id": "c",
+            "label": "3/9"
+          },
+          {
+            "id": "d",
+            "label": "4/12"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "2/5 equivale a 0,4; las otras fracciones se simplifican a un tercio."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre una quemadura leve es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Enfriar con agua corriente"
+          },
+          {
+            "id": "b",
+            "label": "Cubrir con material limpio"
+          },
+          {
+            "id": "c",
+            "label": "Aplicar hielo directamente"
+          },
+          {
+            "id": "d",
+            "label": "Retirar anillos no pegados"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "El hielo directo puede lesionar la piel; enfría con agua corriente fresca."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es una constelación?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Orión"
+          },
+          {
+            "id": "b",
+            "label": "Osa Mayor"
+          },
+          {
+            "id": "c",
+            "label": "Casiopea"
+          },
+          {
+            "id": "d",
+            "label": "Marte"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "Marte es un planeta; Orión, Casiopea y Osa Mayor son constelaciones."
+      }
+    ],
+    "challengeId": "2026-12-25",
+    "number": 63,
+    "title": "Reto Exprés #063"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es esdrújula?",
+        "options": [
+          {
+            "id": "a",
+            "label": "pared"
+          },
+          {
+            "id": "b",
+            "label": "brújula"
+          },
+          {
+            "id": "c",
+            "label": "música"
+          },
+          {
+            "id": "d",
+            "label": "pájaro"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "«Pared» es aguda y no lleva tilde; las otras palabras son esdrújulas."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son capitales sudamericanas. ¿Cuál no es capital?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bogotá"
+          },
+          {
+            "id": "b",
+            "label": "Medellín"
+          },
+          {
+            "id": "c",
+            "label": "Quito"
+          },
+          {
+            "id": "d",
+            "label": "Lima"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "Medellín no es la capital de Colombia; Bogotá ocupa ese lugar."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no equivale al diez por ciento?",
+        "options": [
+          {
+            "id": "a",
+            "label": "0,1"
+          },
+          {
+            "id": "b",
+            "label": "1/10"
+          },
+          {
+            "id": "c",
+            "label": "1/4"
+          },
+          {
+            "id": "d",
+            "label": "10 %"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "1/4 equivale al 25 %; las otras cantidades equivalen al 10 %."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre alimentos abiertos es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Taparlos antes de guardar"
+          },
+          {
+            "id": "b",
+            "label": "Respetar la refrigeración"
+          },
+          {
+            "id": "c",
+            "label": "Usar recipientes limpios"
+          },
+          {
+            "id": "d",
+            "label": "Dejarlos destapados toda la noche es seguro"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "Los alimentos abiertos deben protegerse y conservarse según las indicaciones."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no mide presión?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Termómetro"
+          },
+          {
+            "id": "b",
+            "label": "Vacuómetro"
+          },
+          {
+            "id": "c",
+            "label": "Barómetro"
+          },
+          {
+            "id": "d",
+            "label": "Manómetro"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "El termómetro mide temperatura; los otros instrumentos miden presión."
+      }
+    ],
+    "challengeId": "2026-12-26",
+    "number": 64,
+    "title": "Reto Exprés #064"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es una palabra aguda?",
+        "options": [
+          {
+            "id": "a",
+            "label": "café"
+          },
+          {
+            "id": "b",
+            "label": "música"
+          },
+          {
+            "id": "c",
+            "label": "reloj"
+          },
+          {
+            "id": "d",
+            "label": "compás"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "«Música» es esdrújula; café, reloj y compás son agudas."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son ríos españoles. ¿Cuál atraviesa Londres?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Duero"
+          },
+          {
+            "id": "b",
+            "label": "Tajo"
+          },
+          {
+            "id": "c",
+            "label": "Támesis"
+          },
+          {
+            "id": "d",
+            "label": "Ebro"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "El Támesis atraviesa Londres; los otros ríos recorren España."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no equivale a la mitad?",
+        "options": [
+          {
+            "id": "a",
+            "label": "3/6"
+          },
+          {
+            "id": "b",
+            "label": "50 %"
+          },
+          {
+            "id": "c",
+            "label": "0,5"
+          },
+          {
+            "id": "d",
+            "label": "5/8"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "5/8 equivale a 0,625; las otras opciones equivalen a 0,5."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre una compra financiada es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Una cuota pequeña asegura pagar menos"
+          },
+          {
+            "id": "b",
+            "label": "Leer el contrato"
+          },
+          {
+            "id": "c",
+            "label": "Revisar intereses"
+          },
+          {
+            "id": "d",
+            "label": "Comparar el total"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "El coste depende del total, los intereses y la duración del pago."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es una herramienta astronómica?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Telescopio"
+          },
+          {
+            "id": "b",
+            "label": "Tostadora"
+          },
+          {
+            "id": "c",
+            "label": "Planisferio"
+          },
+          {
+            "id": "d",
+            "label": "Binoculares"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "La tostadora calienta alimentos; los otros ayudan a localizar u observar el cielo."
+      }
+    ],
+    "challengeId": "2026-12-27",
+    "number": 65,
+    "title": "Reto Exprés #065"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es un nombre de animal?",
+        "options": [
+          {
+            "id": "a",
+            "label": "gato"
+          },
+          {
+            "id": "b",
+            "label": "caballo"
+          },
+          {
+            "id": "c",
+            "label": "rosal"
+          },
+          {
+            "id": "d",
+            "label": "delfín"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "El rosal es una planta; gato, caballo y delfín son animales."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres ríos desembocan en el Mediterráneo. ¿Cuál no?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ebro"
+          },
+          {
+            "id": "b",
+            "label": "Ródano"
+          },
+          {
+            "id": "c",
+            "label": "Po"
+          },
+          {
+            "id": "d",
+            "label": "Rin"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "El Rin desemboca en el mar del Norte; los otros ríos llegan al Mediterráneo."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es divisible entre cuatro?",
+        "options": [
+          {
+            "id": "a",
+            "label": "30"
+          },
+          {
+            "id": "b",
+            "label": "44"
+          },
+          {
+            "id": "c",
+            "label": "16"
+          },
+          {
+            "id": "d",
+            "label": "28"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "30 no es divisible entre cuatro; los otros números sí."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre las etiquetas es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Leer ingredientes"
+          },
+          {
+            "id": "b",
+            "label": "Preferente significa peligro inmediato"
+          },
+          {
+            "id": "c",
+            "label": "Comprobar alérgenos"
+          },
+          {
+            "id": "d",
+            "label": "Respetar conservación"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "Consumo preferente suele señalar calidad, no peligro inmediato automático."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es un vertebrado?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Águila"
+          },
+          {
+            "id": "b",
+            "label": "Tortuga"
+          },
+          {
+            "id": "c",
+            "label": "Mariposa"
+          },
+          {
+            "id": "d",
+            "label": "Salmón"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "La mariposa es invertebrada; águila, tortuga y salmón son vertebrados."
+      }
+    ],
+    "challengeId": "2026-12-28",
+    "number": 66,
+    "title": "Reto Exprés #066"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es un sustantivo femenino?",
+        "options": [
+          {
+            "id": "a",
+            "label": "ciudad"
+          },
+          {
+            "id": "b",
+            "label": "ventana"
+          },
+          {
+            "id": "c",
+            "label": "ternura"
+          },
+          {
+            "id": "d",
+            "label": "zapato"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "«Zapato» suele ser masculino; las otras palabras son sustantivos femeninos."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son capitales ibéricas. ¿Cuál está fuera de la península?",
+        "options": [
+          {
+            "id": "a",
+            "label": "París"
+          },
+          {
+            "id": "b",
+            "label": "Andorra la Vella"
+          },
+          {
+            "id": "c",
+            "label": "Madrid"
+          },
+          {
+            "id": "d",
+            "label": "Lisboa"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "París está en Francia; las otras capitales están en la península ibérica."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es múltiplo de siete?",
+        "options": [
+          {
+            "id": "a",
+            "label": "21"
+          },
+          {
+            "id": "b",
+            "label": "50"
+          },
+          {
+            "id": "c",
+            "label": "35"
+          },
+          {
+            "id": "d",
+            "label": "49"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "50 no es divisible entre siete; los otros tres números sí."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre monóxido de carbono es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Usar detector"
+          },
+          {
+            "id": "b",
+            "label": "Salir ante una alarma"
+          },
+          {
+            "id": "c",
+            "label": "Se puede oler antes de enfermar"
+          },
+          {
+            "id": "d",
+            "label": "Llamar desde el exterior"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "El monóxido de carbono no tiene olor; por eso hace falta un detector."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es una fuente renovable?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Viento"
+          },
+          {
+            "id": "b",
+            "label": "Sol"
+          },
+          {
+            "id": "c",
+            "label": "Agua en movimiento"
+          },
+          {
+            "id": "d",
+            "label": "Carbón"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "El carbón es fósil; viento, sol y agua son fuentes renovables."
+      }
+    ],
+    "challengeId": "2026-12-29",
+    "number": 67,
+    "title": "Reto Exprés #067"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es una palabra aguda?",
+        "options": [
+          {
+            "id": "a",
+            "label": "música"
+          },
+          {
+            "id": "b",
+            "label": "café"
+          },
+          {
+            "id": "c",
+            "label": "sofá"
+          },
+          {
+            "id": "d",
+            "label": "compás"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "«Música» es esdrújula; café, sofá y compás son agudas."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son ríos de la península ibérica. ¿Cuál es italiano?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Duero"
+          },
+          {
+            "id": "b",
+            "label": "Po"
+          },
+          {
+            "id": "c",
+            "label": "Tajo"
+          },
+          {
+            "id": "d",
+            "label": "Guadiana"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "El Po es un río de Italia; los otros recorren la península ibérica."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no equivale a una quinta parte?",
+        "options": [
+          {
+            "id": "a",
+            "label": "0,2"
+          },
+          {
+            "id": "b",
+            "label": "1/5"
+          },
+          {
+            "id": "c",
+            "label": "1/4"
+          },
+          {
+            "id": "d",
+            "label": "20 %"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "1/4 equivale al 25 %; las otras cantidades equivalen al 20 %."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre comida cocinada es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Dividir en porciones pequeñas"
+          },
+          {
+            "id": "b",
+            "label": "Refrigerar las sobras pronto"
+          },
+          {
+            "id": "c",
+            "label": "No esperar horas"
+          },
+          {
+            "id": "d",
+            "label": "Dejarla fuera toda la noche es seguro"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "Dejar comida cocinada toda la noche fuera favorece el crecimiento bacteriano."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es un instrumento musical de percusión?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Clarinete"
+          },
+          {
+            "id": "b",
+            "label": "Xilófono"
+          },
+          {
+            "id": "c",
+            "label": "Tambor"
+          },
+          {
+            "id": "d",
+            "label": "Pandereta"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "El clarinete es de viento; tambor, xilófono y pandereta son de percusión."
+      }
+    ],
+    "challengeId": "2026-12-30",
+    "number": 68,
+    "title": "Reto Exprés #068"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es un verbo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "cantamos"
+          },
+          {
+            "id": "b",
+            "label": "amable"
+          },
+          {
+            "id": "c",
+            "label": "saltará"
+          },
+          {
+            "id": "d",
+            "label": "vivieron"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "«Amable» es un adjetivo; las otras palabras son formas verbales."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son ciudades españolas. ¿Cuál está en Francia?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bilbao"
+          },
+          {
+            "id": "b",
+            "label": "Málaga"
+          },
+          {
+            "id": "c",
+            "label": "Burdeos"
+          },
+          {
+            "id": "d",
+            "label": "Zaragoza"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Burdeos está en Francia; las otras tres ciudades están en España."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es divisor de 24?",
+        "options": [
+          {
+            "id": "a",
+            "label": "2"
+          },
+          {
+            "id": "b",
+            "label": "3"
+          },
+          {
+            "id": "c",
+            "label": "8"
+          },
+          {
+            "id": "d",
+            "label": "5"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "24 no es divisible entre cinco; sí entre 2, 3 y 8."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre precios es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "El envase grande siempre cuesta menos"
+          },
+          {
+            "id": "b",
+            "label": "Comparar precio por kilo"
+          },
+          {
+            "id": "c",
+            "label": "Revisar tamaño del envase"
+          },
+          {
+            "id": "d",
+            "label": "Calcular el coste final"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "El formato grande no siempre ofrece el menor precio por unidad."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es un sentido humano tradicional?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Vista"
+          },
+          {
+            "id": "b",
+            "label": "Fotosíntesis"
+          },
+          {
+            "id": "c",
+            "label": "Oído"
+          },
+          {
+            "id": "d",
+            "label": "Olfato"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "La fotosíntesis es un proceso vegetal; vista, oído y olfato son sentidos."
+      }
+    ],
+    "challengeId": "2026-12-31",
+    "number": 69,
+    "title": "Reto Exprés #069"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es un diminutivo en -ito?",
+        "options": [
+          {
+            "id": "a",
+            "label": "librito"
+          },
+          {
+            "id": "b",
+            "label": "perrito"
+          },
+          {
+            "id": "c",
+            "label": "librería"
+          },
+          {
+            "id": "d",
+            "label": "vasito"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "«Librería» no es un diminutivo en -ito; las otras palabras sí."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son afluentes del Duero. ¿Cuál desemboca en el Mediterráneo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Esla"
+          },
+          {
+            "id": "b",
+            "label": "Tormes"
+          },
+          {
+            "id": "c",
+            "label": "Pisuerga"
+          },
+          {
+            "id": "d",
+            "label": "Segura"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "El Segura desemboca en el Mediterráneo y no es afluente del Duero."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es una fracción mayor que uno?",
+        "options": [
+          {
+            "id": "a",
+            "label": "7/8"
+          },
+          {
+            "id": "b",
+            "label": "3/2"
+          },
+          {
+            "id": "c",
+            "label": "5/4"
+          },
+          {
+            "id": "d",
+            "label": "9/8"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "7/8 es menor que uno; las otras fracciones son mayores que uno."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre alérgenos es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Leer ingredientes"
+          },
+          {
+            "id": "b",
+            "label": "Quitar lo visible elimina todo riesgo"
+          },
+          {
+            "id": "c",
+            "label": "Separar utensilios"
+          },
+          {
+            "id": "d",
+            "label": "Consultar si hay dudas"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "Pueden quedar trazas del alérgeno aunque se retire la parte visible."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no es un planeta del sistema solar?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Marte"
+          },
+          {
+            "id": "b",
+            "label": "Venus"
+          },
+          {
+            "id": "c",
+            "label": "Sirio"
+          },
+          {
+            "id": "d",
+            "label": "Neptuno"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Sirio es una estrella; Marte, Venus y Neptuno son planetas."
+      }
+    ],
+    "challengeId": "2027-01-01",
+    "number": 70,
+    "title": "Reto Exprés #070"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál palabra no está en plural?",
+        "options": [
+          {
+            "id": "a",
+            "label": "papeles"
+          },
+          {
+            "id": "b",
+            "label": "relojes"
+          },
+          {
+            "id": "c",
+            "label": "mujeres"
+          },
+          {
+            "id": "d",
+            "label": "flor"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "«Flor» está en singular; las otras palabras están en plural."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son capitales ibéricas. ¿Cuál está en Argentina?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Buenos Aires"
+          },
+          {
+            "id": "b",
+            "label": "Andorra la Vella"
+          },
+          {
+            "id": "c",
+            "label": "Madrid"
+          },
+          {
+            "id": "d",
+            "label": "Lisboa"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "Buenos Aires es la capital de Argentina; las otras ciudades están en Iberia."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es divisible entre cinco?",
+        "options": [
+          {
+            "id": "a",
+            "label": "25"
+          },
+          {
+            "id": "b",
+            "label": "42"
+          },
+          {
+            "id": "c",
+            "label": "95"
+          },
+          {
+            "id": "d",
+            "label": "60"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "42 no termina en cero ni en cinco; los otros números sí."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre el presupuesto es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Anotar gastos habituales"
+          },
+          {
+            "id": "b",
+            "label": "Revisar suscripciones"
+          },
+          {
+            "id": "c",
+            "label": "Ignorar cargos pequeños mejora el control"
+          },
+          {
+            "id": "d",
+            "label": "Comparar el coste total"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Los cargos pequeños recurrentes también afectan al gasto total."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no transmite sonido?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Aire"
+          },
+          {
+            "id": "b",
+            "label": "Agua"
+          },
+          {
+            "id": "c",
+            "label": "Metal"
+          },
+          {
+            "id": "d",
+            "label": "Vacío"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "El sonido necesita un medio material; no se propaga por el vacío."
+      }
+    ],
+    "challengeId": "2027-01-02",
+    "number": 71,
+    "title": "Reto Exprés #071"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es un artículo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "sobre"
+          },
+          {
+            "id": "b",
+            "label": "el"
+          },
+          {
+            "id": "c",
+            "label": "la"
+          },
+          {
+            "id": "d",
+            "label": "unas"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "«Sobre» suele ser preposición o sustantivo; las otras formas son artículos."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son países centroamericanos. ¿Cuál está en Europa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Belice"
+          },
+          {
+            "id": "b",
+            "label": "Portugal"
+          },
+          {
+            "id": "c",
+            "label": "Honduras"
+          },
+          {
+            "id": "d",
+            "label": "Costa Rica"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "Portugal está en Europa; los otros tres países están en Centroamérica."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no equivale a la mitad?",
+        "options": [
+          {
+            "id": "a",
+            "label": "0,5"
+          },
+          {
+            "id": "b",
+            "label": "50 %"
+          },
+          {
+            "id": "c",
+            "label": "2/5"
+          },
+          {
+            "id": "d",
+            "label": "4/8"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "2/5 equivale a 0,4; las otras formas equivalen a 0,5."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre limpiadores es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Leer las instrucciones"
+          },
+          {
+            "id": "b",
+            "label": "Usarlos por separado"
+          },
+          {
+            "id": "c",
+            "label": "Ventilar la habitación"
+          },
+          {
+            "id": "d",
+            "label": "Mezclar siempre mejora el resultado"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "Algunas mezclas liberan gases peligrosos; no combines limpiadores."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no ayuda a observar el cielo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Termómetro"
+          },
+          {
+            "id": "b",
+            "label": "Binoculares"
+          },
+          {
+            "id": "c",
+            "label": "Telescopio"
+          },
+          {
+            "id": "d",
+            "label": "Planisferio"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "El termómetro mide temperatura; los otros ayudan a localizar u observar astros."
+      }
+    ],
+    "challengeId": "2027-01-03",
+    "number": 72,
+    "title": "Reto Exprés #072"
+  },
+  {
+    "timeLimitSec": 60,
+    "maxMistakes": 2,
+    "rounds": [
+      {
+        "id": "r1",
+        "category": "Idioma y uso cotidiano",
+        "prompt": "¿Cuál no es un adverbio de lugar?",
+        "options": [
+          {
+            "id": "a",
+            "label": "aquí"
+          },
+          {
+            "id": "b",
+            "label": "ayer"
+          },
+          {
+            "id": "c",
+            "label": "allí"
+          },
+          {
+            "id": "d",
+            "label": "cerca"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "«Ayer» indica tiempo; aquí, allí y cerca pueden indicar lugar."
+      },
+      {
+        "id": "r2",
+        "category": "Geografía y entorno",
+        "prompt": "Tres son mares. ¿Cuál es un estrecho?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Báltico"
+          },
+          {
+            "id": "b",
+            "label": "Adriático"
+          },
+          {
+            "id": "c",
+            "label": "Gibraltar"
+          },
+          {
+            "id": "d",
+            "label": "Mediterráneo"
+          }
+        ],
+        "intruderId": "c",
+        "explanation": "Gibraltar es un estrecho que conecta el Atlántico con el Mediterráneo."
+      },
+      {
+        "id": "r3",
+        "category": "Lógica y números rápidos",
+        "prompt": "¿Cuál no es múltiplo de nueve?",
+        "options": [
+          {
+            "id": "a",
+            "label": "36"
+          },
+          {
+            "id": "b",
+            "label": "54"
+          },
+          {
+            "id": "c",
+            "label": "72"
+          },
+          {
+            "id": "d",
+            "label": "70"
+          }
+        ],
+        "intruderId": "d",
+        "explanation": "70 no es divisible entre nueve; los otros números sí."
+      },
+      {
+        "id": "r4",
+        "category": "Consumo y vida práctica",
+        "prompt": "¿Cuál afirmación sobre incendios es falsa?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Volver por objetos"
+          },
+          {
+            "id": "b",
+            "label": "Mantener salidas libres"
+          },
+          {
+            "id": "c",
+            "label": "Probar alarmas de humo"
+          },
+          {
+            "id": "d",
+            "label": "Planear una ruta de salida"
+          }
+        ],
+        "intruderId": "a",
+        "explanation": "No vuelvas a entrar en un edificio en llamas para recuperar pertenencias."
+      },
+      {
+        "id": "r5",
+        "category": "Cultura y curiosidades",
+        "prompt": "¿Cuál no mide el tiempo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Reloj de arena"
+          },
+          {
+            "id": "b",
+            "label": "Barómetro"
+          },
+          {
+            "id": "c",
+            "label": "Cronómetro"
+          },
+          {
+            "id": "d",
+            "label": "Reloj mecánico"
+          }
+        ],
+        "intruderId": "b",
+        "explanation": "El barómetro mide presión atmosférica, no tiempo."
+      }
+    ],
+    "challengeId": "2027-01-04",
+    "number": 73,
+    "title": "Reto Exprés #073"
+  }
+]

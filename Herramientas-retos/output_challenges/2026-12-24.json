@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 60,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál es el adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "justicia"
+        },
+        {
+          "id": "b",
+          "label": "ternura"
+        },
+        {
+          "id": "c",
+          "label": "rápidamente"
+        },
+        {
+          "id": "d",
+          "label": "paciencia"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Rápidamente» es un adverbio; las otras palabras son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres provincias tienen costa atlántica. ¿Cuál es interior?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cádiz"
+        },
+        {
+          "id": "b",
+          "label": "Huelva"
+        },
+        {
+          "id": "c",
+          "label": "A Coruña"
+        },
+        {
+          "id": "d",
+          "label": "Zaragoza"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Zaragoza es una provincia interior; las otras tienen costa atlántica."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no equivale a un tercio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3/5"
+        },
+        {
+          "id": "b",
+          "label": "4/6"
+        },
+        {
+          "id": "c",
+          "label": "8/12"
+        },
+        {
+          "id": "d",
+          "label": "10/15"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "3/5 equivale a 0,6; las otras fracciones equivalen a dos tercios."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre monóxido de carbono es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Instalar detector"
+        },
+        {
+          "id": "b",
+          "label": "Su olor permite detectarlo"
+        },
+        {
+          "id": "c",
+          "label": "Salir si suena la alarma"
+        },
+        {
+          "id": "d",
+          "label": "Pedir ayuda desde fuera"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "El monóxido de carbono no tiene olor; un detector es importante."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es una unidad de frecuencia?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Hercio"
+        },
+        {
+          "id": "b",
+          "label": "Kilohertz"
+        },
+        {
+          "id": "c",
+          "label": "Grado Celsius"
+        },
+        {
+          "id": "d",
+          "label": "Megahercio"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "El grado Celsius mide temperatura; las otras unidades expresan frecuencia."
+    }
+  ],
+  "challengeId": "2026-12-24",
+  "number": 62,
+  "title": "Reto Exprés #062"
+}

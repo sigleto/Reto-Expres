@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 60,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un nombre de animal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "gato"
+        },
+        {
+          "id": "b",
+          "label": "caballo"
+        },
+        {
+          "id": "c",
+          "label": "rosal"
+        },
+        {
+          "id": "d",
+          "label": "delfín"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "El rosal es una planta; gato, caballo y delfín son animales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres ríos desembocan en el Mediterráneo. ¿Cuál no?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ebro"
+        },
+        {
+          "id": "b",
+          "label": "Ródano"
+        },
+        {
+          "id": "c",
+          "label": "Po"
+        },
+        {
+          "id": "d",
+          "label": "Rin"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "El Rin desemboca en el mar del Norte; los otros ríos llegan al Mediterráneo."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es divisible entre cuatro?",
+      "options": [
+        {
+          "id": "a",
+          "label": "30"
+        },
+        {
+          "id": "b",
+          "label": "44"
+        },
+        {
+          "id": "c",
+          "label": "16"
+        },
+        {
+          "id": "d",
+          "label": "28"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "30 no es divisible entre cuatro; los otros números sí."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre las etiquetas es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Leer ingredientes"
+        },
+        {
+          "id": "b",
+          "label": "Preferente significa peligro inmediato"
+        },
+        {
+          "id": "c",
+          "label": "Comprobar alérgenos"
+        },
+        {
+          "id": "d",
+          "label": "Respetar conservación"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Consumo preferente suele señalar calidad, no peligro inmediato automático."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un vertebrado?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Águila"
+        },
+        {
+          "id": "b",
+          "label": "Tortuga"
+        },
+        {
+          "id": "c",
+          "label": "Mariposa"
+        },
+        {
+          "id": "d",
+          "label": "Salmón"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "La mariposa es invertebrada; águila, tortuga y salmón son vertebrados."
+    }
+  ],
+  "challengeId": "2026-12-28",
+  "number": 66,
+  "title": "Reto Exprés #066"
+}

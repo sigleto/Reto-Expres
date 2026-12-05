@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 60,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no comienza con h muda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "harina"
+        },
+        {
+          "id": "b",
+          "label": "ola"
+        },
+        {
+          "id": "c",
+          "label": "humo"
+        },
+        {
+          "id": "d",
+          "label": "hiedra"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Ola» se escribe sin h inicial; las otras palabras sí la llevan."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres provincias españolas tienen costa. ¿Cuál es interior?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A Coruña"
+        },
+        {
+          "id": "b",
+          "label": "Cádiz"
+        },
+        {
+          "id": "c",
+          "label": "Zaragoza"
+        },
+        {
+          "id": "d",
+          "label": "Girona"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Zaragoza no tiene costa; las otras provincias sí la tienen."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es múltiplo de cuatro?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8"
+        },
+        {
+          "id": "b",
+          "label": "12"
+        },
+        {
+          "id": "c",
+          "label": "20"
+        },
+        {
+          "id": "d",
+          "label": "14"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "14 no es divisible entre cuatro; los otros números sí."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre el pollo crudo es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Enjuagarlo lo vuelve seguro"
+        },
+        {
+          "id": "b",
+          "label": "Separarlo de comida lista"
+        },
+        {
+          "id": "c",
+          "label": "Lavarse las manos"
+        },
+        {
+          "id": "d",
+          "label": "Cocinarlo bien"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Enjuagar pollo puede dispersar microbios; cocinarlo bien es más seguro."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no mide temperatura?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Termómetro"
+        },
+        {
+          "id": "b",
+          "label": "Barómetro"
+        },
+        {
+          "id": "c",
+          "label": "Pirómetro"
+        },
+        {
+          "id": "d",
+          "label": "Termopar"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "El barómetro mide presión atmosférica, no temperatura."
+    }
+  ],
+  "challengeId": "2026-12-07",
+  "number": 45,
+  "title": "Reto Exprés #045"
+}

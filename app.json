@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Reto Exprés",
+    "slug": "reto-expres",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "retoexpres",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
