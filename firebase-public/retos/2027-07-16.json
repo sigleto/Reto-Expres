@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-16",
+  "number": 266,
+  "title": "Reto Exprés #266",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "vosotros"
+        },
+        {
+          "id": "b",
+          "label": "viajar"
+        },
+        {
+          "id": "c",
+          "label": "caminar"
+        },
+        {
+          "id": "d",
+          "label": "servir"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«vosotros» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Casablanca"
+        },
+        {
+          "id": "b",
+          "label": "Maputo"
+        },
+        {
+          "id": "c",
+          "label": "Nuakchot"
+        },
+        {
+          "id": "d",
+          "label": "Madrid"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Casablanca no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 66?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3 × 22"
+        },
+        {
+          "id": "b",
+          "label": "67 × 1"
+        },
+        {
+          "id": "c",
+          "label": "75 − 9"
+        },
+        {
+          "id": "d",
+          "label": "264 ÷ 4"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 66; «67 × 1» equivale a 67."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 153 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1530 dl"
+        },
+        {
+          "id": "b",
+          "label": "15300 ml"
+        },
+        {
+          "id": "c",
+          "label": "15300 cl"
+        },
+        {
+          "id": "d",
+          "label": "153000 ml"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "15300 ml no equivale a 153 litros; representa 15,3 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Saturno"
+        },
+        {
+          "id": "b",
+          "label": "mero"
+        },
+        {
+          "id": "c",
+          "label": "raya"
+        },
+        {
+          "id": "d",
+          "label": "tiburón"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Saturno» no es pez; las otras tres sí."
+    }
+  ]
+}

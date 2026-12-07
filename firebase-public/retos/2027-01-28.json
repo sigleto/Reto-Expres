@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-28",
+  "number": 97,
+  "title": "Reto Exprés #097",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "entonces"
+        },
+        {
+          "id": "b",
+          "label": "sobre"
+        },
+        {
+          "id": "c",
+          "label": "contra"
+        },
+        {
+          "id": "d",
+          "label": "hasta"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«entonces» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Córdoba"
+        },
+        {
+          "id": "b",
+          "label": "Ciudad de México"
+        },
+        {
+          "id": "c",
+          "label": "Monrovia"
+        },
+        {
+          "id": "d",
+          "label": "Nicosia"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Córdoba no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 128?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2 × 64"
+        },
+        {
+          "id": "b",
+          "label": "158 − 30"
+        },
+        {
+          "id": "c",
+          "label": "127 × 1"
+        },
+        {
+          "id": "d",
+          "label": "44 + 84"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 128; «127 × 1» equivale a 127."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 193 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1930 cm"
+        },
+        {
+          "id": "b",
+          "label": "0,193 km"
+        },
+        {
+          "id": "c",
+          "label": "193000 mm"
+        },
+        {
+          "id": "d",
+          "label": "19300 cm"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "1930 cm no equivale a 193 metros; representa 19,3 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un anfibio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "sapo"
+        },
+        {
+          "id": "b",
+          "label": "gallipato"
+        },
+        {
+          "id": "c",
+          "label": "rana"
+        },
+        {
+          "id": "d",
+          "label": "avestruz"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«avestruz» no es anfibio; las otras tres sí."
+    }
+  ]
+}

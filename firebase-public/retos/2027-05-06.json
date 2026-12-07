@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-06",
+  "number": 195,
+  "title": "Reto Exprés #195",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "bien"
+        },
+        {
+          "id": "b",
+          "label": "lejos"
+        },
+        {
+          "id": "c",
+          "label": "mal"
+        },
+        {
+          "id": "d",
+          "label": "le"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«le» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cuenca"
+        },
+        {
+          "id": "b",
+          "label": "Ciudad de México"
+        },
+        {
+          "id": "c",
+          "label": "Ereván"
+        },
+        {
+          "id": "d",
+          "label": "Liubliana"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Cuenca no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 71?",
+      "options": [
+        {
+          "id": "a",
+          "label": "71 × 1"
+        },
+        {
+          "id": "b",
+          "label": "74 × 1"
+        },
+        {
+          "id": "c",
+          "label": "7 + 64"
+        },
+        {
+          "id": "d",
+          "label": "11 + 60"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 71; «74 × 1» equivale a 74."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 172 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "619200 segundos"
+        },
+        {
+          "id": "b",
+          "label": "17200 minutos"
+        },
+        {
+          "id": "c",
+          "label": "10320 minutos"
+        },
+        {
+          "id": "d",
+          "label": "172 × 60 minutos"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "17200 minutos no equivale a 172 horas; representa 286,6666666666667 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un anfibio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "sapo"
+        },
+        {
+          "id": "b",
+          "label": "elefante"
+        },
+        {
+          "id": "c",
+          "label": "ajolote"
+        },
+        {
+          "id": "d",
+          "label": "salamandra"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«elefante» no es anfibio; las otras tres sí."
+    }
+  ]
+}

@@ -40,6 +40,21 @@ function isChallengeRound(value: unknown): value is ChallengeRound {
       isString(option.label),
   );
   const optionIds = value.options.map((option) => (isRecord(option) ? option.id : null));
+  const optionalFieldsAreValid =
+    (value.mechanic === undefined ||
+      value.mechanic === 'triple' ||
+      value.mechanic === 'lightning') &&
+    (value.correctOptionIds === undefined ||
+      (value.mechanic === 'triple' &&
+        Array.isArray(value.correctOptionIds) &&
+        value.correctOptionIds.length === 3 &&
+        new Set(value.correctOptionIds).size === 3 &&
+        value.correctOptionIds.every(
+          (id) =>
+            typeof id === 'string' &&
+            optionIds.includes(id) &&
+            id !== value.intruderId,
+        )));
 
   return (
     isString(value.id) &&
@@ -48,8 +63,26 @@ function isChallengeRound(value: unknown): value is ChallengeRound {
     isString(value.explanation) &&
     optionsAreValid &&
     isString(value.intruderId) &&
-    optionIds.includes(value.intruderId)
+    optionIds.includes(value.intruderId) &&
+    optionalFieldsAreValid
   );
+}
+
+function addDefaultMechanics(rounds: ChallengeRound[]): ChallengeRound[] {
+  return rounds.map((round, index) => {
+    if (round.mechanic) return round;
+    if (index === 1) {
+      return {
+        ...round,
+        mechanic: 'triple',
+        correctOptionIds: round.options
+          .filter((option) => option.id !== round.intruderId)
+          .map((option) => option.id),
+      };
+    }
+    if (index === 3) return { ...round, mechanic: 'lightning' };
+    return round;
+  });
 }
 
 function parseChallenge(value: unknown, dateId: string): DailyChallenge | null {
@@ -89,7 +122,7 @@ function parseChallenge(value: unknown, dateId: string): DailyChallenge | null {
       typeof value.timeLimitSec === 'number' ? value.timeLimitSec : defaults.timeLimitSec,
     maxMistakes:
       typeof value.maxMistakes === 'number' ? value.maxMistakes : defaults.maxMistakes,
-    rounds: value.rounds,
+    rounds: addDefaultMechanics(value.rounds),
   };
 }
 
@@ -178,8 +211,10 @@ async function cacheChallenge(challenge: DailyChallenge): Promise<void> {
 
 /**
  * La respuesta remota debe incluir challengeId y rondas con cuatro opciones,
- * intruderId válido, categoría, consigna y explicación. Los metadatos de reto
- * opcionales se completan con el reto empaquetado. Sin URL/red, usa caché y fallback.
+ * intruderId válido, categoría, consigna y explicación. Las mecánicas opcionales
+ * admiten 'triple' (con correctOptionIds) y 'lightning'; las rondas antiguas
+ * reciben mecánicas por defecto en las posiciones 2 y 4. Los metadatos opcionales
+ * se completan con el reto empaquetado. Sin URL/red, usa caché y fallback.
  * Se añade ?dateId=YYYY-MM-DD a la URL, salvo que incluya el marcador {dateId}.
  */
 export async function getChallengeForDate(
@@ -199,5 +234,9 @@ export async function getChallengeForDate(
   }
 
   const cachedChallenge = await loadCachedChallenge(dateId);
-  return cachedChallenge ?? getBundledChallengeForDate(dateId);
+  const bundledChallenge = cachedChallenge ?? getBundledChallengeForDate(dateId);
+  return {
+    ...bundledChallenge,
+    rounds: addDefaultMechanics(bundledChallenge.rounds),
+  };
 }

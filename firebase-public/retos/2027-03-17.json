@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-17",
+  "number": 145,
+  "title": "Reto Exprés #145",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "yo"
+        },
+        {
+          "id": "b",
+          "label": "ella"
+        },
+        {
+          "id": "c",
+          "label": "usted"
+        },
+        {
+          "id": "d",
+          "label": "cuchara"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«cuchara» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bogotá"
+        },
+        {
+          "id": "b",
+          "label": "Tiflis"
+        },
+        {
+          "id": "c",
+          "label": "Astaná"
+        },
+        {
+          "id": "d",
+          "label": "Cusco"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Cusco no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 50?",
+      "options": [
+        {
+          "id": "a",
+          "label": "200 ÷ 4"
+        },
+        {
+          "id": "b",
+          "label": "49 × 1"
+        },
+        {
+          "id": "c",
+          "label": "100 ÷ 2"
+        },
+        {
+          "id": "d",
+          "label": "5 × 10"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 50; «49 × 1» equivale a 49."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 67 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "6700 g"
+        },
+        {
+          "id": "b",
+          "label": "6700 dag"
+        },
+        {
+          "id": "c",
+          "label": "67000 g"
+        },
+        {
+          "id": "d",
+          "label": "670 hg"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "6700 g no equivale a 67 kilogramos; representa 6,7 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un océano?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Atlántico"
+        },
+        {
+          "id": "b",
+          "label": "laúd"
+        },
+        {
+          "id": "c",
+          "label": "Ártico"
+        },
+        {
+          "id": "d",
+          "label": "Pacífico"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«laúd» no es océano; las otras tres sí."
+    }
+  ]
+}

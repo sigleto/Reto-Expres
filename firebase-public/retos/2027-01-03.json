@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un artículo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "sobre"
+        },
+        {
+          "id": "b",
+          "label": "el"
+        },
+        {
+          "id": "c",
+          "label": "la"
+        },
+        {
+          "id": "d",
+          "label": "unas"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Sobre» suele ser preposición o sustantivo; las otras formas son artículos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son países centroamericanos. ¿Cuál está en Europa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Belice"
+        },
+        {
+          "id": "b",
+          "label": "Portugal"
+        },
+        {
+          "id": "c",
+          "label": "Honduras"
+        },
+        {
+          "id": "d",
+          "label": "Costa Rica"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Portugal está en Europa; los otros tres países están en Centroamérica."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no equivale a la mitad?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,5"
+        },
+        {
+          "id": "b",
+          "label": "50 %"
+        },
+        {
+          "id": "c",
+          "label": "2/5"
+        },
+        {
+          "id": "d",
+          "label": "4/8"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "2/5 equivale a 0,4; las otras formas equivalen a 0,5."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre limpiadores es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Leer las instrucciones"
+        },
+        {
+          "id": "b",
+          "label": "Usarlos por separado"
+        },
+        {
+          "id": "c",
+          "label": "Ventilar la habitación"
+        },
+        {
+          "id": "d",
+          "label": "Mezclar siempre mejora el resultado"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Algunas mezclas liberan gases peligrosos; no combines limpiadores."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no ayuda a observar el cielo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Termómetro"
+        },
+        {
+          "id": "b",
+          "label": "Binoculares"
+        },
+        {
+          "id": "c",
+          "label": "Telescopio"
+        },
+        {
+          "id": "d",
+          "label": "Planisferio"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "El termómetro mide temperatura; los otros ayudan a localizar u observar astros."
+    }
+  ],
+  "challengeId": "2027-01-03",
+  "number": 72,
+  "title": "Reto Exprés #072"
+}

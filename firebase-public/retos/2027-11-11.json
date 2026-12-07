@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-11-11",
+  "number": 384,
+  "title": "Reto Exprés #384",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "abajo"
+        },
+        {
+          "id": "b",
+          "label": "zapato"
+        },
+        {
+          "id": "c",
+          "label": "fuera"
+        },
+        {
+          "id": "d",
+          "label": "ahora"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«zapato» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "El Cairo"
+        },
+        {
+          "id": "b",
+          "label": "Madrid"
+        },
+        {
+          "id": "c",
+          "label": "Londres"
+        },
+        {
+          "id": "d",
+          "label": "Cali"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Cali no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 136?",
+      "options": [
+        {
+          "id": "a",
+          "label": "137 × 1"
+        },
+        {
+          "id": "b",
+          "label": "1360 ÷ 10"
+        },
+        {
+          "id": "c",
+          "label": "8 × 17"
+        },
+        {
+          "id": "d",
+          "label": "816 ÷ 6"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 136; «137 × 1» equivale a 137."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 56 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "5600 g"
+        },
+        {
+          "id": "b",
+          "label": "56000 g"
+        },
+        {
+          "id": "c",
+          "label": "560 hg"
+        },
+        {
+          "id": "d",
+          "label": "5600 dag"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "5600 g no equivale a 56 kilogramos; representa 5,6 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un mamífero?",
+      "options": [
+        {
+          "id": "a",
+          "label": "delfín"
+        },
+        {
+          "id": "b",
+          "label": "tuba"
+        },
+        {
+          "id": "c",
+          "label": "canguro"
+        },
+        {
+          "id": "d",
+          "label": "vaca"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«tuba» no es mamífero; las otras tres sí."
+    }
+  ]
+}

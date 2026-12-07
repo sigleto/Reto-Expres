@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-11-01",
+  "number": 374,
+  "title": "Reto Exprés #374",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "pero"
+        },
+        {
+          "id": "b",
+          "label": "ni"
+        },
+        {
+          "id": "c",
+          "label": "os"
+        },
+        {
+          "id": "d",
+          "label": "cuando"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«os» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Harare"
+        },
+        {
+          "id": "b",
+          "label": "Podgorica"
+        },
+        {
+          "id": "c",
+          "label": "Budapest"
+        },
+        {
+          "id": "d",
+          "label": "Montreal"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Montreal no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 34?",
+      "options": [
+        {
+          "id": "a",
+          "label": "55 − 21"
+        },
+        {
+          "id": "b",
+          "label": "102 ÷ 3"
+        },
+        {
+          "id": "c",
+          "label": "37 × 1"
+        },
+        {
+          "id": "d",
+          "label": "170 ÷ 5"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 34; «37 × 1» equivale a 37."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 69 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "248400 segundos"
+        },
+        {
+          "id": "b",
+          "label": "4140 minutos"
+        },
+        {
+          "id": "c",
+          "label": "69 × 60 minutos"
+        },
+        {
+          "id": "d",
+          "label": "6900 minutos"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "6900 minutos no equivale a 69 horas; representa 115,0 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "atún"
+        },
+        {
+          "id": "b",
+          "label": "tiburón"
+        },
+        {
+          "id": "c",
+          "label": "triángulo"
+        },
+        {
+          "id": "d",
+          "label": "pez payaso"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«triángulo» no es pez; las otras tres sí."
+    }
+  ]
+}

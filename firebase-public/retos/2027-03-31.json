@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-31",
+  "number": 159,
+  "title": "Reto Exprés #159",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "frío"
+        },
+        {
+          "id": "b",
+          "label": "útil"
+        },
+        {
+          "id": "c",
+          "label": "descubrir"
+        },
+        {
+          "id": "d",
+          "label": "bajo"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«descubrir» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Podgorica"
+        },
+        {
+          "id": "b",
+          "label": "Conakri"
+        },
+        {
+          "id": "c",
+          "label": "Oporto"
+        },
+        {
+          "id": "d",
+          "label": "Belgrado"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Oporto no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 115?",
+      "options": [
+        {
+          "id": "a",
+          "label": "5 × 23"
+        },
+        {
+          "id": "b",
+          "label": "2 + 113"
+        },
+        {
+          "id": "c",
+          "label": "117 × 1"
+        },
+        {
+          "id": "d",
+          "label": "1150 ÷ 10"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 115; «117 × 1» equivale a 117."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 62 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "62000 mm"
+        },
+        {
+          "id": "b",
+          "label": "620 cm"
+        },
+        {
+          "id": "c",
+          "label": "6200 cm"
+        },
+        {
+          "id": "d",
+          "label": "0,062 km"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "620 cm no equivale a 62 metros; representa 6,2 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Saturno"
+        },
+        {
+          "id": "b",
+          "label": "pez payaso"
+        },
+        {
+          "id": "c",
+          "label": "Mercurio"
+        },
+        {
+          "id": "d",
+          "label": "Tierra"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«pez payaso» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

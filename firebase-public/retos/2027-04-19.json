@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-04-19",
+  "number": 178,
+  "title": "Reto Exprés #178",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "contra"
+        },
+        {
+          "id": "b",
+          "label": "sencillo"
+        },
+        {
+          "id": "c",
+          "label": "bajo"
+        },
+        {
+          "id": "d",
+          "label": "ante"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«sencillo» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cusco"
+        },
+        {
+          "id": "b",
+          "label": "Ámsterdam"
+        },
+        {
+          "id": "c",
+          "label": "Niamey"
+        },
+        {
+          "id": "d",
+          "label": "Oslo"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Cusco no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 62?",
+      "options": [
+        {
+          "id": "a",
+          "label": "61 × 1"
+        },
+        {
+          "id": "b",
+          "label": "76 − 14"
+        },
+        {
+          "id": "c",
+          "label": "69 − 7"
+        },
+        {
+          "id": "d",
+          "label": "16 + 46"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 62; «61 × 1» equivale a 61."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 167 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "16700 dag"
+        },
+        {
+          "id": "b",
+          "label": "167000 g"
+        },
+        {
+          "id": "c",
+          "label": "16700 g"
+        },
+        {
+          "id": "d",
+          "label": "1670 hg"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "16700 g no equivale a 167 kilogramos; representa 16,7 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "salmón"
+        },
+        {
+          "id": "b",
+          "label": "bacalao"
+        },
+        {
+          "id": "c",
+          "label": "América"
+        },
+        {
+          "id": "d",
+          "label": "tiburón"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«América» no es pez; las otras tres sí."
+    }
+  ]
+}

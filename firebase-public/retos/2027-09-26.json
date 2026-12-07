@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-09-26",
+  "number": 338,
+  "title": "Reto Exprés #338",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ciudad"
+        },
+        {
+          "id": "b",
+          "label": "papel"
+        },
+        {
+          "id": "c",
+          "label": "sino"
+        },
+        {
+          "id": "d",
+          "label": "camisa"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«sino» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Dakar"
+        },
+        {
+          "id": "b",
+          "label": "Ámsterdam"
+        },
+        {
+          "id": "c",
+          "label": "Yokohama"
+        },
+        {
+          "id": "d",
+          "label": "Tirana"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Yokohama no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 162?",
+      "options": [
+        {
+          "id": "a",
+          "label": "165 × 1"
+        },
+        {
+          "id": "b",
+          "label": "52 + 110"
+        },
+        {
+          "id": "c",
+          "label": "810 ÷ 5"
+        },
+        {
+          "id": "d",
+          "label": "1620 ÷ 10"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 162; «165 × 1» equivale a 165."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 124 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,124 km"
+        },
+        {
+          "id": "b",
+          "label": "124000 mm"
+        },
+        {
+          "id": "c",
+          "label": "12400 cm"
+        },
+        {
+          "id": "d",
+          "label": "1240 cm"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "1240 cm no equivale a 124 metros; representa 12,4 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "trucha"
+        },
+        {
+          "id": "b",
+          "label": "saxofón"
+        },
+        {
+          "id": "c",
+          "label": "tuba"
+        },
+        {
+          "id": "d",
+          "label": "clarinete"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«trucha» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

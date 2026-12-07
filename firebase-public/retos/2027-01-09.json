@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-09",
+  "number": 78,
+  "title": "Reto Exprés #078",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "les"
+        },
+        {
+          "id": "b",
+          "label": "botella"
+        },
+        {
+          "id": "c",
+          "label": "cocina"
+        },
+        {
+          "id": "d",
+          "label": "ventana"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«les» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Marsella"
+        },
+        {
+          "id": "b",
+          "label": "Argel"
+        },
+        {
+          "id": "c",
+          "label": "Andorra la Vella"
+        },
+        {
+          "id": "d",
+          "label": "Bissau"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Marsella no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 92?",
+      "options": [
+        {
+          "id": "a",
+          "label": "368 ÷ 4"
+        },
+        {
+          "id": "b",
+          "label": "460 ÷ 5"
+        },
+        {
+          "id": "c",
+          "label": "89 × 1"
+        },
+        {
+          "id": "d",
+          "label": "276 ÷ 3"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 92; «89 × 1» equivale a 89."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 141 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "14100 dag"
+        },
+        {
+          "id": "b",
+          "label": "14100 g"
+        },
+        {
+          "id": "c",
+          "label": "1410 hg"
+        },
+        {
+          "id": "d",
+          "label": "141000 g"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "14100 g no equivale a 141 kilogramos; representa 14,1 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un anfibio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "rana"
+        },
+        {
+          "id": "b",
+          "label": "tritón"
+        },
+        {
+          "id": "c",
+          "label": "salamandra"
+        },
+        {
+          "id": "d",
+          "label": "trombón"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«trombón» no es anfibio; las otras tres sí."
+    }
+  ]
+}

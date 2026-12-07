@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-09",
+  "number": 137,
+  "title": "Reto Exprés #137",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "pronto"
+        },
+        {
+          "id": "b",
+          "label": "difícil"
+        },
+        {
+          "id": "c",
+          "label": "cercano"
+        },
+        {
+          "id": "d",
+          "label": "perfecto"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«pronto» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Maputo"
+        },
+        {
+          "id": "b",
+          "label": "Antananarivo"
+        },
+        {
+          "id": "c",
+          "label": "Skopie"
+        },
+        {
+          "id": "d",
+          "label": "Bombay"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Bombay no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 88?",
+      "options": [
+        {
+          "id": "a",
+          "label": "528 ÷ 6"
+        },
+        {
+          "id": "b",
+          "label": "109 − 21"
+        },
+        {
+          "id": "c",
+          "label": "2 × 44"
+        },
+        {
+          "id": "d",
+          "label": "85 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 88; «85 × 1» equivale a 85."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 49 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "490 dl"
+        },
+        {
+          "id": "b",
+          "label": "4900 cl"
+        },
+        {
+          "id": "c",
+          "label": "49000 ml"
+        },
+        {
+          "id": "d",
+          "label": "4900 ml"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "4900 ml no equivale a 49 litros; representa 4,9 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de percusión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "xilófono"
+        },
+        {
+          "id": "b",
+          "label": "Atlántico"
+        },
+        {
+          "id": "c",
+          "label": "timbal"
+        },
+        {
+          "id": "d",
+          "label": "castañuelas"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Atlántico» no es instrumento de percusión; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-18",
+  "number": 207,
+  "title": "Reto Exprés #207",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "en"
+        },
+        {
+          "id": "b",
+          "label": "de"
+        },
+        {
+          "id": "c",
+          "label": "ustedes"
+        },
+        {
+          "id": "d",
+          "label": "bajo"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«ustedes» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Abu Dabi"
+        },
+        {
+          "id": "b",
+          "label": "Melbourne"
+        },
+        {
+          "id": "c",
+          "label": "Kigali"
+        },
+        {
+          "id": "d",
+          "label": "Kabul"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Melbourne no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 65?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2 + 63"
+        },
+        {
+          "id": "b",
+          "label": "390 ÷ 6"
+        },
+        {
+          "id": "c",
+          "label": "67 × 1"
+        },
+        {
+          "id": "d",
+          "label": "5 × 13"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 65; «67 × 1» equivale a 67."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 119 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1190 cm"
+        },
+        {
+          "id": "b",
+          "label": "11900 cm"
+        },
+        {
+          "id": "c",
+          "label": "119000 mm"
+        },
+        {
+          "id": "d",
+          "label": "0,119 km"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "1190 cm no equivale a 119 metros; representa 11,9 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Urano"
+        },
+        {
+          "id": "b",
+          "label": "Saturno"
+        },
+        {
+          "id": "c",
+          "label": "Tierra"
+        },
+        {
+          "id": "d",
+          "label": "Ártico"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Ártico» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

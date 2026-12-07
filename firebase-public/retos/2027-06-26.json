@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-26",
+  "number": 246,
+  "title": "Reto Exprés #246",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "os"
+        },
+        {
+          "id": "b",
+          "label": "vosotras"
+        },
+        {
+          "id": "c",
+          "label": "mediante"
+        },
+        {
+          "id": "d",
+          "label": "ella"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«mediante» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mascate"
+        },
+        {
+          "id": "b",
+          "label": "Zúrich"
+        },
+        {
+          "id": "c",
+          "label": "Berlín"
+        },
+        {
+          "id": "d",
+          "label": "París"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Zúrich no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 152?",
+      "options": [
+        {
+          "id": "a",
+          "label": "608 ÷ 4"
+        },
+        {
+          "id": "b",
+          "label": "158 − 6"
+        },
+        {
+          "id": "c",
+          "label": "2 × 76"
+        },
+        {
+          "id": "d",
+          "label": "153 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 152; «153 × 1» equivale a 153."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 128 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1280 hg"
+        },
+        {
+          "id": "b",
+          "label": "12800 g"
+        },
+        {
+          "id": "c",
+          "label": "12800 dag"
+        },
+        {
+          "id": "d",
+          "label": "128000 g"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "12800 g no equivale a 128 kilogramos; representa 12,8 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mandolina"
+        },
+        {
+          "id": "b",
+          "label": "rana"
+        },
+        {
+          "id": "c",
+          "label": "ukelele"
+        },
+        {
+          "id": "d",
+          "label": "guitarra"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«rana» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

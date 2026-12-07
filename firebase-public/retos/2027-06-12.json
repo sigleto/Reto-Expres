@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-12",
+  "number": 232,
+  "title": "Reto Exprés #232",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "nuevo"
+        },
+        {
+          "id": "b",
+          "label": "famoso"
+        },
+        {
+          "id": "c",
+          "label": "distinto"
+        },
+        {
+          "id": "d",
+          "label": "a"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«a» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Podgorica"
+        },
+        {
+          "id": "b",
+          "label": "Buenos Aires"
+        },
+        {
+          "id": "c",
+          "label": "Cuenca"
+        },
+        {
+          "id": "d",
+          "label": "Rabat"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Cuenca no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 29?",
+      "options": [
+        {
+          "id": "a",
+          "label": "12 + 17"
+        },
+        {
+          "id": "b",
+          "label": "4 + 25"
+        },
+        {
+          "id": "c",
+          "label": "27 × 1"
+        },
+        {
+          "id": "d",
+          "label": "145 ÷ 5"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 29; «27 × 1» equivale a 27."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 32 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "32000 mm"
+        },
+        {
+          "id": "b",
+          "label": "3200 cm"
+        },
+        {
+          "id": "c",
+          "label": "320 cm"
+        },
+        {
+          "id": "d",
+          "label": "0,032 km"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "320 cm no equivale a 32 metros; representa 3,2 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mero"
+        },
+        {
+          "id": "b",
+          "label": "tiburón"
+        },
+        {
+          "id": "c",
+          "label": "mandolina"
+        },
+        {
+          "id": "d",
+          "label": "salmón"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«mandolina» no es pez; las otras tres sí."
+    }
+  ]
+}

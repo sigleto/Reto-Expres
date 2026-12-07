@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-05",
+  "number": 133,
+  "title": "Reto Exprés #133",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "jugar"
+        },
+        {
+          "id": "b",
+          "label": "aceptar"
+        },
+        {
+          "id": "c",
+          "label": "decidir"
+        },
+        {
+          "id": "d",
+          "label": "valiente"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«valiente» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Maputo"
+        },
+        {
+          "id": "b",
+          "label": "Liubliana"
+        },
+        {
+          "id": "c",
+          "label": "Belmopán"
+        },
+        {
+          "id": "d",
+          "label": "Samarcanda"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Samarcanda no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 153?",
+      "options": [
+        {
+          "id": "a",
+          "label": "175 − 22"
+        },
+        {
+          "id": "b",
+          "label": "32 + 121"
+        },
+        {
+          "id": "c",
+          "label": "151 × 1"
+        },
+        {
+          "id": "d",
+          "label": "3 × 51"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 153; «151 × 1» equivale a 151."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 120 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "12000 cl"
+        },
+        {
+          "id": "b",
+          "label": "120000 ml"
+        },
+        {
+          "id": "c",
+          "label": "1200 dl"
+        },
+        {
+          "id": "d",
+          "label": "12000 ml"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "12000 ml no equivale a 120 litros; representa 12,0 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Venus"
+        },
+        {
+          "id": "b",
+          "label": "aluminio"
+        },
+        {
+          "id": "c",
+          "label": "níquel"
+        },
+        {
+          "id": "d",
+          "label": "hierro"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Venus» no es metal; las otras tres sí."
+    }
+  ]
+}

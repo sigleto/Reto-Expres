@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-02-24",
+  "number": 124,
+  "title": "Reto Exprés #124",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "elegir"
+        },
+        {
+          "id": "b",
+          "label": "producir"
+        },
+        {
+          "id": "c",
+          "label": "añadir"
+        },
+        {
+          "id": "d",
+          "label": "frío"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«frío» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Malabo"
+        },
+        {
+          "id": "b",
+          "label": "Chennai"
+        },
+        {
+          "id": "c",
+          "label": "Monrovia"
+        },
+        {
+          "id": "d",
+          "label": "Lomé"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Chennai no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 57?",
+      "options": [
+        {
+          "id": "a",
+          "label": "56 × 1"
+        },
+        {
+          "id": "b",
+          "label": "72 − 15"
+        },
+        {
+          "id": "c",
+          "label": "18 + 39"
+        },
+        {
+          "id": "d",
+          "label": "3 × 19"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 57; «56 × 1» equivale a 56."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 196 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "705600 segundos"
+        },
+        {
+          "id": "b",
+          "label": "11760 minutos"
+        },
+        {
+          "id": "c",
+          "label": "19600 minutos"
+        },
+        {
+          "id": "d",
+          "label": "196 × 60 minutos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "19600 minutos no equivale a 196 horas; representa 326,6666666666667 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "zinc"
+        },
+        {
+          "id": "b",
+          "label": "plomo"
+        },
+        {
+          "id": "c",
+          "label": "estaño"
+        },
+        {
+          "id": "d",
+          "label": "iguana"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«iguana» no es metal; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-13",
+  "number": 355,
+  "title": "Reto Exprés #355",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "le"
+        },
+        {
+          "id": "b",
+          "label": "él"
+        },
+        {
+          "id": "c",
+          "label": "nunca"
+        },
+        {
+          "id": "d",
+          "label": "ella"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«nunca» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ámsterdam"
+        },
+        {
+          "id": "b",
+          "label": "Busan"
+        },
+        {
+          "id": "c",
+          "label": "Bagdad"
+        },
+        {
+          "id": "d",
+          "label": "Tiflis"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Busan no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 138?",
+      "options": [
+        {
+          "id": "a",
+          "label": "141 × 1"
+        },
+        {
+          "id": "b",
+          "label": "3 + 135"
+        },
+        {
+          "id": "c",
+          "label": "153 − 15"
+        },
+        {
+          "id": "d",
+          "label": "828 ÷ 6"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 138; «141 × 1» equivale a 141."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 136 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1360 dl"
+        },
+        {
+          "id": "b",
+          "label": "13600 cl"
+        },
+        {
+          "id": "c",
+          "label": "136000 ml"
+        },
+        {
+          "id": "d",
+          "label": "13600 ml"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "13600 ml no equivale a 136 litros; representa 13,6 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "níquel"
+        },
+        {
+          "id": "b",
+          "label": "titanio"
+        },
+        {
+          "id": "c",
+          "label": "clarinete"
+        },
+        {
+          "id": "d",
+          "label": "zinc"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«clarinete» no es metal; las otras tres sí."
+    }
+  ]
+}

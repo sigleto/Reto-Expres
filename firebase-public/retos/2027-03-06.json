@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-06",
+  "number": 134,
+  "title": "Reto Exprés #134",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "pagar"
+        },
+        {
+          "id": "b",
+          "label": "montaña"
+        },
+        {
+          "id": "c",
+          "label": "hacer"
+        },
+        {
+          "id": "d",
+          "label": "hablar"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«montaña» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A"
+        },
+        {
+          "id": "b",
+          "label": "La Paz"
+        },
+        {
+          "id": "c",
+          "label": "Oslo"
+        },
+        {
+          "id": "d",
+          "label": "Chisináu"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "A no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 160?",
+      "options": [
+        {
+          "id": "a",
+          "label": "169 − 9"
+        },
+        {
+          "id": "b",
+          "label": "45 + 115"
+        },
+        {
+          "id": "c",
+          "label": "180 − 20"
+        },
+        {
+          "id": "d",
+          "label": "162 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 160; «162 × 1» equivale a 162."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 121 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "121000 ml"
+        },
+        {
+          "id": "b",
+          "label": "12100 cl"
+        },
+        {
+          "id": "c",
+          "label": "12100 ml"
+        },
+        {
+          "id": "d",
+          "label": "1210 dl"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "12100 ml no equivale a 121 litros; representa 12,1 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "raya"
+        },
+        {
+          "id": "b",
+          "label": "oro"
+        },
+        {
+          "id": "c",
+          "label": "atún"
+        },
+        {
+          "id": "d",
+          "label": "tiburón"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«oro» no es pez; las otras tres sí."
+    }
+  ]
+}

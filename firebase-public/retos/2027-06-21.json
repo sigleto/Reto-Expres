@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-21",
+  "number": 241,
+  "title": "Reto Exprés #241",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "luminoso"
+        },
+        {
+          "id": "b",
+          "label": "todavía"
+        },
+        {
+          "id": "c",
+          "label": "despacio"
+        },
+        {
+          "id": "d",
+          "label": "debajo"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«luminoso» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Lima"
+        },
+        {
+          "id": "b",
+          "label": "Tirana"
+        },
+        {
+          "id": "c",
+          "label": "Bakú"
+        },
+        {
+          "id": "d",
+          "label": "Valencia"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Valencia no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 114?",
+      "options": [
+        {
+          "id": "a",
+          "label": "113 × 1"
+        },
+        {
+          "id": "b",
+          "label": "128 − 14"
+        },
+        {
+          "id": "c",
+          "label": "120 − 6"
+        },
+        {
+          "id": "d",
+          "label": "123 − 9"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 114; «113 × 1» equivale a 113."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 154 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1540 cm"
+        },
+        {
+          "id": "b",
+          "label": "15400 cm"
+        },
+        {
+          "id": "c",
+          "label": "154000 mm"
+        },
+        {
+          "id": "d",
+          "label": "0,154 km"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "1540 cm no equivale a 154 metros; representa 15,4 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "triángulo"
+        },
+        {
+          "id": "b",
+          "label": "Oceanía"
+        },
+        {
+          "id": "c",
+          "label": "Antártida"
+        },
+        {
+          "id": "d",
+          "label": "América"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«triángulo» no es continente; las otras tres sí."
+    }
+  ]
+}

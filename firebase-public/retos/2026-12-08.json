@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "aquí"
+        },
+        {
+          "id": "b",
+          "label": "cerca"
+        },
+        {
+          "id": "c",
+          "label": "aunque"
+        },
+        {
+          "id": "d",
+          "label": "ayer"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Aunque» es una conjunción; las otras palabras funcionan como adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son capitales europeas. ¿Cuál no lo es?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Madrid"
+        },
+        {
+          "id": "b",
+          "label": "Roma"
+        },
+        {
+          "id": "c",
+          "label": "Lisboa"
+        },
+        {
+          "id": "d",
+          "label": "Oporto"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Oporto es una ciudad portuguesa; la capital de Portugal es Lisboa."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es un cuadrado perfecto?",
+      "options": [
+        {
+          "id": "a",
+          "label": "18"
+        },
+        {
+          "id": "b",
+          "label": "9"
+        },
+        {
+          "id": "c",
+          "label": "16"
+        },
+        {
+          "id": "d",
+          "label": "25"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "9, 16 y 25 son cuadrados; 18 no lo es."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre las fechas es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Caducidad señala seguridad"
+        },
+        {
+          "id": "b",
+          "label": "El olor detecta todo patógeno"
+        },
+        {
+          "id": "c",
+          "label": "Preferente indica calidad"
+        },
+        {
+          "id": "d",
+          "label": "Respetar conservación"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Algunos microbios peligrosos no cambian olor, sabor ni aspecto."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un satélite natural?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Luna"
+        },
+        {
+          "id": "b",
+          "label": "Fobos"
+        },
+        {
+          "id": "c",
+          "label": "Venus"
+        },
+        {
+          "id": "d",
+          "label": "Europa"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Venus es un planeta; Luna, Fobos y Europa son satélites naturales."
+    }
+  ],
+  "challengeId": "2026-12-08",
+  "number": 46,
+  "title": "Reto Exprés #046"
+}

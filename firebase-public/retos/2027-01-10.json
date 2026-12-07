@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-10",
+  "number": 79,
+  "title": "Reto Exprés #079",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tú"
+        },
+        {
+          "id": "b",
+          "label": "nosotros"
+        },
+        {
+          "id": "c",
+          "label": "contra"
+        },
+        {
+          "id": "d",
+          "label": "él"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«contra» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ereván"
+        },
+        {
+          "id": "b",
+          "label": "Bogotá"
+        },
+        {
+          "id": "c",
+          "label": "Antananarivo"
+        },
+        {
+          "id": "d",
+          "label": "Osh"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Osh no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 156?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1248 ÷ 8"
+        },
+        {
+          "id": "b",
+          "label": "159 × 1"
+        },
+        {
+          "id": "c",
+          "label": "1560 ÷ 10"
+        },
+        {
+          "id": "d",
+          "label": "6 × 26"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 156; «159 × 1» equivale a 159."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 102 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "10200 cm"
+        },
+        {
+          "id": "b",
+          "label": "0,102 km"
+        },
+        {
+          "id": "c",
+          "label": "1020 cm"
+        },
+        {
+          "id": "d",
+          "label": "102000 mm"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "1020 cm no equivale a 102 metros; representa 10,2 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tambor"
+        },
+        {
+          "id": "b",
+          "label": "laúd"
+        },
+        {
+          "id": "c",
+          "label": "contrabajo"
+        },
+        {
+          "id": "d",
+          "label": "violín"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«tambor» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

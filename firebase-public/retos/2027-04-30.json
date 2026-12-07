@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-04-30",
+  "number": 189,
+  "title": "Reto Exprés #189",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tarde"
+        },
+        {
+          "id": "b",
+          "label": "apenas"
+        },
+        {
+          "id": "c",
+          "label": "bien"
+        },
+        {
+          "id": "d",
+          "label": "proteger"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«proteger» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Trípoli"
+        },
+        {
+          "id": "b",
+          "label": "Libreville"
+        },
+        {
+          "id": "c",
+          "label": "Conakri"
+        },
+        {
+          "id": "d",
+          "label": "Karachi"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Karachi no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 39?",
+      "options": [
+        {
+          "id": "a",
+          "label": "390 ÷ 10"
+        },
+        {
+          "id": "b",
+          "label": "36 × 1"
+        },
+        {
+          "id": "c",
+          "label": "9 + 30"
+        },
+        {
+          "id": "d",
+          "label": "15 + 24"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 39; «36 × 1» equivale a 36."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 140 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1400 hg"
+        },
+        {
+          "id": "b",
+          "label": "140000 g"
+        },
+        {
+          "id": "c",
+          "label": "14000 g"
+        },
+        {
+          "id": "d",
+          "label": "14000 dag"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "14000 g no equivale a 140 kilogramos; representa 14,0 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un océano?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Antártico"
+        },
+        {
+          "id": "b",
+          "label": "Atlántico"
+        },
+        {
+          "id": "c",
+          "label": "Ártico"
+        },
+        {
+          "id": "d",
+          "label": "flamenco"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«flamenco» no es océano; las otras tres sí."
+    }
+  ]
+}

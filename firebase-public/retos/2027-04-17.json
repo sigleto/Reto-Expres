@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-04-17",
+  "number": 176,
+  "title": "Reto Exprés #176",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "producir"
+        },
+        {
+          "id": "b",
+          "label": "correr"
+        },
+        {
+          "id": "c",
+          "label": "sobre"
+        },
+        {
+          "id": "d",
+          "label": "cuidar"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«sobre» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Copenhague"
+        },
+        {
+          "id": "b",
+          "label": "Malabo"
+        },
+        {
+          "id": "c",
+          "label": "Coruña"
+        },
+        {
+          "id": "d",
+          "label": "Abu Dabi"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Coruña no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 143?",
+      "options": [
+        {
+          "id": "a",
+          "label": "153 − 10"
+        },
+        {
+          "id": "b",
+          "label": "63 + 80"
+        },
+        {
+          "id": "c",
+          "label": "145 × 1"
+        },
+        {
+          "id": "d",
+          "label": "11 × 13"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 143; «145 × 1» equivale a 145."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 26 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "26000 ml"
+        },
+        {
+          "id": "b",
+          "label": "2600 cl"
+        },
+        {
+          "id": "c",
+          "label": "2600 ml"
+        },
+        {
+          "id": "d",
+          "label": "260 dl"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "2600 ml no equivale a 26 litros; representa 2,6 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un reptil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "violonchelo"
+        },
+        {
+          "id": "b",
+          "label": "varano"
+        },
+        {
+          "id": "c",
+          "label": "caimán"
+        },
+        {
+          "id": "d",
+          "label": "culebra"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«violonchelo» no es reptil; las otras tres sí."
+    }
+  ]
+}

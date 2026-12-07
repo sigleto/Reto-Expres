@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-09",
+  "number": 198,
+  "title": "Reto Exprés #198",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "encima"
+        },
+        {
+          "id": "b",
+          "label": "pronto"
+        },
+        {
+          "id": "c",
+          "label": "lejos"
+        },
+        {
+          "id": "d",
+          "label": "para"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«para» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ammán"
+        },
+        {
+          "id": "b",
+          "label": "Vancouver"
+        },
+        {
+          "id": "c",
+          "label": "Sarajevo"
+        },
+        {
+          "id": "d",
+          "label": "Nom Penh"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Vancouver no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 30?",
+      "options": [
+        {
+          "id": "a",
+          "label": "32 × 1"
+        },
+        {
+          "id": "b",
+          "label": "53 − 23"
+        },
+        {
+          "id": "c",
+          "label": "150 ÷ 5"
+        },
+        {
+          "id": "d",
+          "label": "35 − 5"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 30; «32 × 1» equivale a 32."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 85 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8500 cl"
+        },
+        {
+          "id": "b",
+          "label": "85000 ml"
+        },
+        {
+          "id": "c",
+          "label": "850 dl"
+        },
+        {
+          "id": "d",
+          "label": "8500 ml"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "8500 ml no equivale a 85 litros; representa 8,5 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "trombón"
+        },
+        {
+          "id": "b",
+          "label": "pez payaso"
+        },
+        {
+          "id": "c",
+          "label": "raya"
+        },
+        {
+          "id": "d",
+          "label": "bacalao"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«trombón» no es pez; las otras tres sí."
+    }
+  ]
+}

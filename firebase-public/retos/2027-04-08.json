@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-04-08",
+  "number": 167,
+  "title": "Reto Exprés #167",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "hacia"
+        },
+        {
+          "id": "b",
+          "label": "tras"
+        },
+        {
+          "id": "c",
+          "label": "durante"
+        },
+        {
+          "id": "d",
+          "label": "vosotras"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«vosotras» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Helsinki"
+        },
+        {
+          "id": "b",
+          "label": "Zúrich"
+        },
+        {
+          "id": "c",
+          "label": "Teherán"
+        },
+        {
+          "id": "d",
+          "label": "Bakú"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Zúrich no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 70?",
+      "options": [
+        {
+          "id": "a",
+          "label": "91 − 21"
+        },
+        {
+          "id": "b",
+          "label": "73 × 1"
+        },
+        {
+          "id": "c",
+          "label": "280 ÷ 4"
+        },
+        {
+          "id": "d",
+          "label": "7 × 10"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 70; «73 × 1» equivale a 73."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 194 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1940 hg"
+        },
+        {
+          "id": "b",
+          "label": "19400 g"
+        },
+        {
+          "id": "c",
+          "label": "19400 dag"
+        },
+        {
+          "id": "d",
+          "label": "194000 g"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "19400 g no equivale a 194 kilogramos; representa 19,4 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Júpiter"
+        },
+        {
+          "id": "b",
+          "label": "Neptuno"
+        },
+        {
+          "id": "c",
+          "label": "Venus"
+        },
+        {
+          "id": "d",
+          "label": "estaño"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«estaño» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

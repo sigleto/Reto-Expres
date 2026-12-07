@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-11-06",
+  "number": 379,
+  "title": "Reto Exprés #379",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "bajo"
+        },
+        {
+          "id": "b",
+          "label": "sobre"
+        },
+        {
+          "id": "c",
+          "label": "ante"
+        },
+        {
+          "id": "d",
+          "label": "tren"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«tren» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kuwait City"
+        },
+        {
+          "id": "b",
+          "label": "Nicosia"
+        },
+        {
+          "id": "c",
+          "label": "Quito"
+        },
+        {
+          "id": "d",
+          "label": "Meca"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Meca no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 30?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2 × 15"
+        },
+        {
+          "id": "b",
+          "label": "31 × 1"
+        },
+        {
+          "id": "c",
+          "label": "240 ÷ 8"
+        },
+        {
+          "id": "d",
+          "label": "13 + 17"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 30; «31 × 1» equivale a 31."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 199 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "19900 cl"
+        },
+        {
+          "id": "b",
+          "label": "199000 ml"
+        },
+        {
+          "id": "c",
+          "label": "19900 ml"
+        },
+        {
+          "id": "d",
+          "label": "1990 dl"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "19900 ml no equivale a 199 litros; representa 19,9 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de percusión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "viola"
+        },
+        {
+          "id": "b",
+          "label": "castañuelas"
+        },
+        {
+          "id": "c",
+          "label": "caja"
+        },
+        {
+          "id": "d",
+          "label": "pandereta"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«viola» no es instrumento de percusión; las otras tres sí."
+    }
+  ]
+}

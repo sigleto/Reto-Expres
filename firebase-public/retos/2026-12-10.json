@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál lleva tilde diacrítica?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tu"
+        },
+        {
+          "id": "b",
+          "label": "tú"
+        },
+        {
+          "id": "c",
+          "label": "mi"
+        },
+        {
+          "id": "d",
+          "label": "el"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Tú» lleva tilde diacrítica para distinguir el pronombre del posesivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son mares. ¿Cuál es una cordillera?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mediterráneo"
+        },
+        {
+          "id": "b",
+          "label": "Pirineos"
+        },
+        {
+          "id": "c",
+          "label": "Báltico"
+        },
+        {
+          "id": "d",
+          "label": "Adriático"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Los Pirineos son una cordillera; los otros nombres son mares."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no equivale a una mitad?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,5"
+        },
+        {
+          "id": "b",
+          "label": "1/2"
+        },
+        {
+          "id": "c",
+          "label": "3/5"
+        },
+        {
+          "id": "d",
+          "label": "50 %"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "3/5 equivale a 0,6; las otras opciones equivalen a 0,5."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre consumo preferente es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Orienta sobre calidad"
+        },
+        {
+          "id": "b",
+          "label": "No equivale a caducidad"
+        },
+        {
+          "id": "c",
+          "label": "Importa conservar bien"
+        },
+        {
+          "id": "d",
+          "label": "Lo ecológico garantiza más vitaminas"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "La etiqueta ecológica no garantiza por sí sola más vitaminas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es una herramienta óptica?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Imán"
+        },
+        {
+          "id": "b",
+          "label": "Lupa"
+        },
+        {
+          "id": "c",
+          "label": "Prisma"
+        },
+        {
+          "id": "d",
+          "label": "Espejo"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Un imán actúa sobre materiales magnéticos; los otros interactúan con la luz."
+    }
+  ],
+  "challengeId": "2026-12-10",
+  "number": 48,
+  "title": "Reto Exprés #048"
+}

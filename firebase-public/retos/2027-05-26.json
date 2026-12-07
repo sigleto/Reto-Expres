@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-26",
+  "number": 215,
+  "title": "Reto Exprés #215",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "a"
+        },
+        {
+          "id": "b",
+          "label": "durante"
+        },
+        {
+          "id": "c",
+          "label": "apenas"
+        },
+        {
+          "id": "d",
+          "label": "sin"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«apenas» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Biskek"
+        },
+        {
+          "id": "b",
+          "label": "Dublín"
+        },
+        {
+          "id": "c",
+          "label": "Luanda"
+        },
+        {
+          "id": "d",
+          "label": "Meca"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Meca no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 64?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3 + 61"
+        },
+        {
+          "id": "b",
+          "label": "8 × 8"
+        },
+        {
+          "id": "c",
+          "label": "128 ÷ 2"
+        },
+        {
+          "id": "d",
+          "label": "66 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 64; «66 × 1» equivale a 66."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 81 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8100 ml"
+        },
+        {
+          "id": "b",
+          "label": "810 dl"
+        },
+        {
+          "id": "c",
+          "label": "81000 ml"
+        },
+        {
+          "id": "d",
+          "label": "8100 cl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "8100 ml no equivale a 81 litros; representa 8,1 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "laúd"
+        },
+        {
+          "id": "b",
+          "label": "mandolina"
+        },
+        {
+          "id": "c",
+          "label": "viola"
+        },
+        {
+          "id": "d",
+          "label": "raya"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«raya» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

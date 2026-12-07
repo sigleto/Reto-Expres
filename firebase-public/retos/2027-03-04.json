@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-04",
+  "number": 132,
+  "title": "Reto Exprés #132",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tener"
+        },
+        {
+          "id": "b",
+          "label": "cantar"
+        },
+        {
+          "id": "c",
+          "label": "producir"
+        },
+        {
+          "id": "d",
+          "label": "estrella"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«estrella» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bucarest"
+        },
+        {
+          "id": "b",
+          "label": "Belmopán"
+        },
+        {
+          "id": "c",
+          "label": "Berlín"
+        },
+        {
+          "id": "d",
+          "label": "Nueva York"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Nueva York no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 32?",
+      "options": [
+        {
+          "id": "a",
+          "label": "160 ÷ 5"
+        },
+        {
+          "id": "b",
+          "label": "8 × 4"
+        },
+        {
+          "id": "c",
+          "label": "33 × 1"
+        },
+        {
+          "id": "d",
+          "label": "1 + 31"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 32; «33 × 1» equivale a 33."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 176 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "17600 dag"
+        },
+        {
+          "id": "b",
+          "label": "176000 g"
+        },
+        {
+          "id": "c",
+          "label": "1760 hg"
+        },
+        {
+          "id": "d",
+          "label": "17600 g"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "17600 g no equivale a 176 kilogramos; representa 17,6 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un mamífero?",
+      "options": [
+        {
+          "id": "a",
+          "label": "cabra"
+        },
+        {
+          "id": "b",
+          "label": "canguro"
+        },
+        {
+          "id": "c",
+          "label": "oveja"
+        },
+        {
+          "id": "d",
+          "label": "avestruz"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«avestruz» no es mamífero; las otras tres sí."
+    }
+  ]
+}

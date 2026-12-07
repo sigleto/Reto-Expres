@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es sustantivo femenino plural?",
+      "options": [
+        {
+          "id": "a",
+          "label": "niñas"
+        },
+        {
+          "id": "b",
+          "label": "mesas"
+        },
+        {
+          "id": "c",
+          "label": "canciones"
+        },
+        {
+          "id": "d",
+          "label": "gato"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Gato» está en singular y suele ser masculino; las otras son femeninas plurales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son islas Canarias. ¿Cuál pertenece a Baleares?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mallorca"
+        },
+        {
+          "id": "b",
+          "label": "Tenerife"
+        },
+        {
+          "id": "c",
+          "label": "Lanzarote"
+        },
+        {
+          "id": "d",
+          "label": "La Palma"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Mallorca pertenece a Baleares; las otras islas son canarias."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no equivale al veinte por ciento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,2"
+        },
+        {
+          "id": "b",
+          "label": "0,25"
+        },
+        {
+          "id": "c",
+          "label": "1/5"
+        },
+        {
+          "id": "d",
+          "label": "20 %"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "0,25 equivale al 25 %; las otras opciones equivalen al 20 %."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre las pilas es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Llevarlas a un punto de recogida"
+        },
+        {
+          "id": "b",
+          "label": "No quemarlas"
+        },
+        {
+          "id": "c",
+          "label": "Tirarlas al cubo orgánico"
+        },
+        {
+          "id": "d",
+          "label": "Separarlas de otros residuos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las pilas deben ir a puntos de recogida adecuados, no a residuos orgánicos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un mamífero?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Delfín"
+        },
+        {
+          "id": "b",
+          "label": "Murciélago"
+        },
+        {
+          "id": "c",
+          "label": "Ballena"
+        },
+        {
+          "id": "d",
+          "label": "Cocodrilo"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "El cocodrilo es un reptil; delfines, murciélagos y ballenas son mamíferos."
+    }
+  ],
+  "challengeId": "2026-12-13",
+  "number": 51,
+  "title": "Reto Exprés #051"
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-22",
+  "number": 364,
+  "title": "Reto Exprés #364",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "porque"
+        },
+        {
+          "id": "b",
+          "label": "antes"
+        },
+        {
+          "id": "c",
+          "label": "todavía"
+        },
+        {
+          "id": "d",
+          "label": "luego"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«porque» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ciudad de Guatemala"
+        },
+        {
+          "id": "b",
+          "label": "Nom Penh"
+        },
+        {
+          "id": "c",
+          "label": "Lagos"
+        },
+        {
+          "id": "d",
+          "label": "Madrid"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Lagos no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 172?",
+      "options": [
+        {
+          "id": "a",
+          "label": "4 × 43"
+        },
+        {
+          "id": "b",
+          "label": "179 − 7"
+        },
+        {
+          "id": "c",
+          "label": "200 − 28"
+        },
+        {
+          "id": "d",
+          "label": "169 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 172; «169 × 1» equivale a 169."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 140 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "140000 ml"
+        },
+        {
+          "id": "b",
+          "label": "14000 ml"
+        },
+        {
+          "id": "c",
+          "label": "1400 dl"
+        },
+        {
+          "id": "d",
+          "label": "14000 cl"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "14000 ml no equivale a 140 litros; representa 14,0 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "banjo"
+        },
+        {
+          "id": "b",
+          "label": "contrabajo"
+        },
+        {
+          "id": "c",
+          "label": "laúd"
+        },
+        {
+          "id": "d",
+          "label": "plomo"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«plomo» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

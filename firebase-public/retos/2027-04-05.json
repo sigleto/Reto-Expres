@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-04-05",
+  "number": 164,
+  "title": "Reto Exprés #164",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tren"
+        },
+        {
+          "id": "b",
+          "label": "balcón"
+        },
+        {
+          "id": "c",
+          "label": "bicicleta"
+        },
+        {
+          "id": "d",
+          "label": "vosotras"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«vosotras» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Basora"
+        },
+        {
+          "id": "b",
+          "label": "Nueva Delhi"
+        },
+        {
+          "id": "c",
+          "label": "Timbu"
+        },
+        {
+          "id": "d",
+          "label": "Kabul"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Basora no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 67?",
+      "options": [
+        {
+          "id": "a",
+          "label": "536 ÷ 8"
+        },
+        {
+          "id": "b",
+          "label": "134 ÷ 2"
+        },
+        {
+          "id": "c",
+          "label": "64 × 1"
+        },
+        {
+          "id": "d",
+          "label": "87 − 20"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 67; «64 × 1» equivale a 64."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 68 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "6800 minutos"
+        },
+        {
+          "id": "b",
+          "label": "4080 minutos"
+        },
+        {
+          "id": "c",
+          "label": "244800 segundos"
+        },
+        {
+          "id": "d",
+          "label": "68 × 60 minutos"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "6800 minutos no equivale a 68 horas; representa 113,33333333333333 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "flauta"
+        },
+        {
+          "id": "b",
+          "label": "violonchelo"
+        },
+        {
+          "id": "c",
+          "label": "guitarra"
+        },
+        {
+          "id": "d",
+          "label": "violín"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«flauta» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

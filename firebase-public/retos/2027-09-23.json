@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-09-23",
+  "number": 335,
+  "title": "Reto Exprés #335",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "en"
+        },
+        {
+          "id": "b",
+          "label": "ante"
+        },
+        {
+          "id": "c",
+          "label": "conocer"
+        },
+        {
+          "id": "d",
+          "label": "contra"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«conocer» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ulán Bator"
+        },
+        {
+          "id": "b",
+          "label": "Basilea"
+        },
+        {
+          "id": "c",
+          "label": "Liubliana"
+        },
+        {
+          "id": "d",
+          "label": "Belmopán"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Basilea no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 146?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2 × 73"
+        },
+        {
+          "id": "b",
+          "label": "160 − 14"
+        },
+        {
+          "id": "c",
+          "label": "154 − 8"
+        },
+        {
+          "id": "d",
+          "label": "149 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 146; «149 × 1» equivale a 149."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 160 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "16000 g"
+        },
+        {
+          "id": "b",
+          "label": "160000 g"
+        },
+        {
+          "id": "c",
+          "label": "16000 dag"
+        },
+        {
+          "id": "d",
+          "label": "1600 hg"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "16000 g no equivale a 160 kilogramos; representa 16,0 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "lagarto"
+        },
+        {
+          "id": "b",
+          "label": "Asia"
+        },
+        {
+          "id": "c",
+          "label": "América"
+        },
+        {
+          "id": "d",
+          "label": "Antártida"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«lagarto» no es continente; las otras tres sí."
+    }
+  ]
+}

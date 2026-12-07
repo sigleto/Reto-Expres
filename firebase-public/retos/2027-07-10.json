@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-10",
+  "number": 260,
+  "title": "Reto Exprés #260",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "nos"
+        },
+        {
+          "id": "b",
+          "label": "aunque"
+        },
+        {
+          "id": "c",
+          "label": "les"
+        },
+        {
+          "id": "d",
+          "label": "os"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«aunque» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Asjabad"
+        },
+        {
+          "id": "b",
+          "label": "Kigali"
+        },
+        {
+          "id": "c",
+          "label": "Arequipa"
+        },
+        {
+          "id": "d",
+          "label": "Freetown"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Arequipa no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 123?",
+      "options": [
+        {
+          "id": "a",
+          "label": "120 × 1"
+        },
+        {
+          "id": "b",
+          "label": "139 − 16"
+        },
+        {
+          "id": "c",
+          "label": "738 ÷ 6"
+        },
+        {
+          "id": "d",
+          "label": "3 × 41"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 123; «120 × 1» equivale a 120."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 33 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "33000 ml"
+        },
+        {
+          "id": "b",
+          "label": "3300 ml"
+        },
+        {
+          "id": "c",
+          "label": "330 dl"
+        },
+        {
+          "id": "d",
+          "label": "3300 cl"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "3300 ml no equivale a 33 litros; representa 3,3 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tierra"
+        },
+        {
+          "id": "b",
+          "label": "violonchelo"
+        },
+        {
+          "id": "c",
+          "label": "guitarra"
+        },
+        {
+          "id": "d",
+          "label": "banjo"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Tierra» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

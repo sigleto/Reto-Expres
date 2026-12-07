@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-11-02",
+  "number": 375,
+  "title": "Reto Exprés #375",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mediante"
+        },
+        {
+          "id": "b",
+          "label": "en"
+        },
+        {
+          "id": "c",
+          "label": "para"
+        },
+        {
+          "id": "d",
+          "label": "porque"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«porque» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Antananarivo"
+        },
+        {
+          "id": "b",
+          "label": "Quito"
+        },
+        {
+          "id": "c",
+          "label": "Abu Dabi"
+        },
+        {
+          "id": "d",
+          "label": "Chennai"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Chennai no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 138?",
+      "options": [
+        {
+          "id": "a",
+          "label": "6 × 23"
+        },
+        {
+          "id": "b",
+          "label": "42 + 96"
+        },
+        {
+          "id": "c",
+          "label": "144 − 6"
+        },
+        {
+          "id": "d",
+          "label": "141 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 138; «141 × 1» equivale a 141."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 131 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "13100 cl"
+        },
+        {
+          "id": "b",
+          "label": "13100 ml"
+        },
+        {
+          "id": "c",
+          "label": "1310 dl"
+        },
+        {
+          "id": "d",
+          "label": "131000 ml"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "13100 ml no equivale a 131 litros; representa 13,1 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "fagot"
+        },
+        {
+          "id": "b",
+          "label": "clarinete"
+        },
+        {
+          "id": "c",
+          "label": "golondrina"
+        },
+        {
+          "id": "d",
+          "label": "trombón"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«golondrina» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

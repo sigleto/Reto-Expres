@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-14",
+  "number": 142,
+  "title": "Reto Exprés #142",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "apenas"
+        },
+        {
+          "id": "b",
+          "label": "debajo"
+        },
+        {
+          "id": "c",
+          "label": "despacio"
+        },
+        {
+          "id": "d",
+          "label": "pero"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«pero» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Londres"
+        },
+        {
+          "id": "b",
+          "label": "Daca"
+        },
+        {
+          "id": "c",
+          "label": "Libreville"
+        },
+        {
+          "id": "d",
+          "label": "Odesa"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Odesa no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 40?",
+      "options": [
+        {
+          "id": "a",
+          "label": "42 × 1"
+        },
+        {
+          "id": "b",
+          "label": "10 × 4"
+        },
+        {
+          "id": "c",
+          "label": "18 + 22"
+        },
+        {
+          "id": "d",
+          "label": "200 ÷ 5"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 40; «42 × 1» equivale a 42."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 24 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2400 cl"
+        },
+        {
+          "id": "b",
+          "label": "2400 ml"
+        },
+        {
+          "id": "c",
+          "label": "24000 ml"
+        },
+        {
+          "id": "d",
+          "label": "240 dl"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "2400 ml no equivale a 24 litros; representa 2,4 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un mamífero?",
+      "options": [
+        {
+          "id": "a",
+          "label": "oso"
+        },
+        {
+          "id": "b",
+          "label": "marimba"
+        },
+        {
+          "id": "c",
+          "label": "ciervo"
+        },
+        {
+          "id": "d",
+          "label": "elefante"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«marimba» no es mamífero; las otras tres sí."
+    }
+  ]
+}

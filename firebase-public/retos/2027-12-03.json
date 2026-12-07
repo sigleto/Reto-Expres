@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-03",
+  "number": 406,
+  "title": "Reto Exprés #406",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "de"
+        },
+        {
+          "id": "b",
+          "label": "a"
+        },
+        {
+          "id": "c",
+          "label": "pequeño"
+        },
+        {
+          "id": "d",
+          "label": "tras"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«pequeño» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kiev"
+        },
+        {
+          "id": "b",
+          "label": "Ciudad de Guatemala"
+        },
+        {
+          "id": "c",
+          "label": "Tiflis"
+        },
+        {
+          "id": "d",
+          "label": "Oporto"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Oporto no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 165?",
+      "options": [
+        {
+          "id": "a",
+          "label": "5 × 33"
+        },
+        {
+          "id": "b",
+          "label": "330 ÷ 2"
+        },
+        {
+          "id": "c",
+          "label": "77 + 88"
+        },
+        {
+          "id": "d",
+          "label": "167 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 165; «167 × 1» equivale a 167."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 59 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "590 dl"
+        },
+        {
+          "id": "b",
+          "label": "5900 ml"
+        },
+        {
+          "id": "c",
+          "label": "59000 ml"
+        },
+        {
+          "id": "d",
+          "label": "5900 cl"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "5900 ml no equivale a 59 litros; representa 5,9 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un reptil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "caimán"
+        },
+        {
+          "id": "b",
+          "label": "serpiente"
+        },
+        {
+          "id": "c",
+          "label": "ciervo"
+        },
+        {
+          "id": "d",
+          "label": "gecko"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«ciervo» no es reptil; las otras tres sí."
+    }
+  ]
+}

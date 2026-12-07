@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-25",
+  "number": 214,
+  "title": "Reto Exprés #214",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "te"
+        },
+        {
+          "id": "b",
+          "label": "cuchara"
+        },
+        {
+          "id": "c",
+          "label": "familia"
+        },
+        {
+          "id": "d",
+          "label": "ciudad"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«te» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Malé"
+        },
+        {
+          "id": "b",
+          "label": "Dushanbé"
+        },
+        {
+          "id": "c",
+          "label": "Quito"
+        },
+        {
+          "id": "d",
+          "label": "Mombasa"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Mombasa no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 84?",
+      "options": [
+        {
+          "id": "a",
+          "label": "21 + 63"
+        },
+        {
+          "id": "b",
+          "label": "2 × 42"
+        },
+        {
+          "id": "c",
+          "label": "109 − 25"
+        },
+        {
+          "id": "d",
+          "label": "82 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 84; «82 × 1» equivale a 82."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 151 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "151000 g"
+        },
+        {
+          "id": "b",
+          "label": "15100 dag"
+        },
+        {
+          "id": "c",
+          "label": "15100 g"
+        },
+        {
+          "id": "d",
+          "label": "1510 hg"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "15100 g no equivale a 151 kilogramos; representa 15,1 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un reptil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "cocodrilo"
+        },
+        {
+          "id": "b",
+          "label": "culebra"
+        },
+        {
+          "id": "c",
+          "label": "plata"
+        },
+        {
+          "id": "d",
+          "label": "caimán"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«plata» no es reptil; las otras tres sí."
+    }
+  ]
+}

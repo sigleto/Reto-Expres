@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-27",
+  "number": 155,
+  "title": "Reto Exprés #155",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "montaña"
+        },
+        {
+          "id": "b",
+          "label": "canción"
+        },
+        {
+          "id": "c",
+          "label": "luego"
+        },
+        {
+          "id": "d",
+          "label": "zapato"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«luego» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sarajevo"
+        },
+        {
+          "id": "b",
+          "label": "San Salvador"
+        },
+        {
+          "id": "c",
+          "label": "Reikiavik"
+        },
+        {
+          "id": "d",
+          "label": "Zanzíbar"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Zanzíbar no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 51?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3 × 17"
+        },
+        {
+          "id": "b",
+          "label": "52 × 1"
+        },
+        {
+          "id": "c",
+          "label": "80 − 29"
+        },
+        {
+          "id": "d",
+          "label": "23 + 28"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 51; «52 × 1» equivale a 52."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 148 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "148000 g"
+        },
+        {
+          "id": "b",
+          "label": "14800 dag"
+        },
+        {
+          "id": "c",
+          "label": "1480 hg"
+        },
+        {
+          "id": "d",
+          "label": "14800 g"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "14800 g no equivale a 148 kilogramos; representa 14,8 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "fagot"
+        },
+        {
+          "id": "b",
+          "label": "Antártida"
+        },
+        {
+          "id": "c",
+          "label": "oboe"
+        },
+        {
+          "id": "d",
+          "label": "armónica"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Antártida» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

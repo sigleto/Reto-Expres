@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-04-04",
+  "number": 163,
+  "title": "Reto Exprés #163",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "desde"
+        },
+        {
+          "id": "b",
+          "label": "mediante"
+        },
+        {
+          "id": "c",
+          "label": "vosotros"
+        },
+        {
+          "id": "d",
+          "label": "hacia"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«vosotros» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kigali"
+        },
+        {
+          "id": "b",
+          "label": "Rabat"
+        },
+        {
+          "id": "c",
+          "label": "Georgetown"
+        },
+        {
+          "id": "d",
+          "label": "Tel Aviv"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Tel Aviv no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 14?",
+      "options": [
+        {
+          "id": "a",
+          "label": "27 − 13"
+        },
+        {
+          "id": "b",
+          "label": "12 × 1"
+        },
+        {
+          "id": "c",
+          "label": "33 − 19"
+        },
+        {
+          "id": "d",
+          "label": "6 + 8"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 14; «12 × 1» equivale a 12."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 130 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "130 × 60 minutos"
+        },
+        {
+          "id": "b",
+          "label": "7800 minutos"
+        },
+        {
+          "id": "c",
+          "label": "13000 minutos"
+        },
+        {
+          "id": "d",
+          "label": "468000 segundos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "13000 minutos no equivale a 130 horas; representa 216,66666666666666 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tierra"
+        },
+        {
+          "id": "b",
+          "label": "América"
+        },
+        {
+          "id": "c",
+          "label": "Urano"
+        },
+        {
+          "id": "d",
+          "label": "Neptuno"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«América» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

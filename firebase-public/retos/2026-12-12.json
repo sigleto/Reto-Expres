@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál se escribe con v?",
+      "options": [
+        {
+          "id": "a",
+          "label": "viaje"
+        },
+        {
+          "id": "b",
+          "label": "verde"
+        },
+        {
+          "id": "c",
+          "label": "barco"
+        },
+        {
+          "id": "d",
+          "label": "volver"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Barco» se escribe con b; las otras palabras se escriben con v."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son ríos de España. ¿Cuál es británico?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ebro"
+        },
+        {
+          "id": "b",
+          "label": "Tajo"
+        },
+        {
+          "id": "c",
+          "label": "Duero"
+        },
+        {
+          "id": "d",
+          "label": "Támesis"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "El Támesis atraviesa Londres; los otros ríos están en España."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es múltiplo de cinco?",
+      "options": [
+        {
+          "id": "a",
+          "label": "42"
+        },
+        {
+          "id": "b",
+          "label": "15"
+        },
+        {
+          "id": "c",
+          "label": "25"
+        },
+        {
+          "id": "d",
+          "label": "40"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "42 no termina en cero ni en cinco; los otros sí son múltiplos de cinco."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Qué mezcla de limpieza es peligrosa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Lejía y agua según etiqueta"
+        },
+        {
+          "id": "b",
+          "label": "Lejía y vinagre"
+        },
+        {
+          "id": "c",
+          "label": "Jabón y agua"
+        },
+        {
+          "id": "d",
+          "label": "Limpiador usado solo"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Mezclar lejía con vinagre puede liberar gases tóxicos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un combustible fósil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Carbón"
+        },
+        {
+          "id": "b",
+          "label": "Petróleo"
+        },
+        {
+          "id": "c",
+          "label": "Luz solar"
+        },
+        {
+          "id": "d",
+          "label": "Gas natural"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "La luz solar es renovable, no un combustible fósil."
+    }
+  ],
+  "challengeId": "2026-12-12",
+  "number": 50,
+  "title": "Reto Exprés #050"
+}

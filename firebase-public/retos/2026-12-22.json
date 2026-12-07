@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "lentamente"
+        },
+        {
+          "id": "b",
+          "label": "ante"
+        },
+        {
+          "id": "c",
+          "label": "bajo"
+        },
+        {
+          "id": "d",
+          "label": "desde"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Lentamente» es un adverbio; las otras palabras son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son penínsulas. ¿Cuál es una isla?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ibérica"
+        },
+        {
+          "id": "b",
+          "label": "Sicilia"
+        },
+        {
+          "id": "c",
+          "label": "Escandinava"
+        },
+        {
+          "id": "d",
+          "label": "Itálica"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Sicilia es una isla; las otras denominaciones corresponden a penínsulas."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no equivale a un cuarto?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,25"
+        },
+        {
+          "id": "b",
+          "label": "25 %"
+        },
+        {
+          "id": "c",
+          "label": "3/8"
+        },
+        {
+          "id": "d",
+          "label": "2/8"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "3/8 equivale a 0,375; las otras cantidades equivalen a 0,25."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre sobras refrigeradas es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Guardarlas pronto"
+        },
+        {
+          "id": "b",
+          "label": "Usar recipientes bajos"
+        },
+        {
+          "id": "c",
+          "label": "Cubrirlas"
+        },
+        {
+          "id": "d",
+          "label": "Dejarlas fuera hasta la mañana es seguro"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las sobras no deben permanecer toda la noche a temperatura ambiente."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un tipo de nube?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Basalto"
+        },
+        {
+          "id": "b",
+          "label": "Cirro"
+        },
+        {
+          "id": "c",
+          "label": "Cúmulo"
+        },
+        {
+          "id": "d",
+          "label": "Estrato"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "El basalto es una roca volcánica; cirro, cúmulo y estrato son nubes."
+    }
+  ],
+  "challengeId": "2026-12-22",
+  "number": 60,
+  "title": "Reto Exprés #060"
+}

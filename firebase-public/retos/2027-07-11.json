@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-11",
+  "number": 261,
+  "title": "Reto Exprés #261",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tren"
+        },
+        {
+          "id": "b",
+          "label": "avión"
+        },
+        {
+          "id": "c",
+          "label": "ante"
+        },
+        {
+          "id": "d",
+          "label": "zapato"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«ante» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Viena"
+        },
+        {
+          "id": "b",
+          "label": "Biskek"
+        },
+        {
+          "id": "c",
+          "label": "Ammán"
+        },
+        {
+          "id": "d",
+          "label": "Leópolis"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Leópolis no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 86?",
+      "options": [
+        {
+          "id": "a",
+          "label": "83 × 1"
+        },
+        {
+          "id": "b",
+          "label": "2 × 43"
+        },
+        {
+          "id": "c",
+          "label": "103 − 17"
+        },
+        {
+          "id": "d",
+          "label": "21 + 65"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 86; «83 × 1» equivale a 83."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 76 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "7600 dag"
+        },
+        {
+          "id": "b",
+          "label": "76000 g"
+        },
+        {
+          "id": "c",
+          "label": "760 hg"
+        },
+        {
+          "id": "d",
+          "label": "7600 g"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "7600 g no equivale a 76 kilogramos; representa 7,6 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "arpa"
+        },
+        {
+          "id": "b",
+          "label": "contrabajo"
+        },
+        {
+          "id": "c",
+          "label": "violonchelo"
+        },
+        {
+          "id": "d",
+          "label": "Atlántico"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Atlántico» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

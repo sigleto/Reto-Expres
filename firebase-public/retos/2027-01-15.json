@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-15",
+  "number": 84,
+  "title": "Reto Exprés #084",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "útil"
+        },
+        {
+          "id": "b",
+          "label": "mañana"
+        },
+        {
+          "id": "c",
+          "label": "azul"
+        },
+        {
+          "id": "d",
+          "label": "necesario"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«mañana» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kioto"
+        },
+        {
+          "id": "b",
+          "label": "Kampala"
+        },
+        {
+          "id": "c",
+          "label": "Copenhague"
+        },
+        {
+          "id": "d",
+          "label": "Yibuti"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Kioto no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 27?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8 + 19"
+        },
+        {
+          "id": "b",
+          "label": "270 ÷ 10"
+        },
+        {
+          "id": "c",
+          "label": "9 × 3"
+        },
+        {
+          "id": "d",
+          "label": "28 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 27; «28 × 1» equivale a 28."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 3 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "10800 segundos"
+        },
+        {
+          "id": "b",
+          "label": "300 minutos"
+        },
+        {
+          "id": "c",
+          "label": "3 × 60 minutos"
+        },
+        {
+          "id": "d",
+          "label": "180 minutos"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "300 minutos no equivale a 3 horas; representa 5,0 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "golondrina"
+        },
+        {
+          "id": "b",
+          "label": "violonchelo"
+        },
+        {
+          "id": "c",
+          "label": "paloma"
+        },
+        {
+          "id": "d",
+          "label": "avestruz"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«violonchelo» no es ave; las otras tres sí."
+    }
+  ]
+}

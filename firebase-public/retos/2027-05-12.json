@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-12",
+  "number": 201,
+  "title": "Reto Exprés #201",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "bajo"
+        },
+        {
+          "id": "b",
+          "label": "lo"
+        },
+        {
+          "id": "c",
+          "label": "ante"
+        },
+        {
+          "id": "d",
+          "label": "sin"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«lo» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Zúrich"
+        },
+        {
+          "id": "b",
+          "label": "Skopie"
+        },
+        {
+          "id": "c",
+          "label": "Minsk"
+        },
+        {
+          "id": "d",
+          "label": "Berna"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Zúrich no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 100?",
+      "options": [
+        {
+          "id": "a",
+          "label": "600 ÷ 6"
+        },
+        {
+          "id": "b",
+          "label": "104 − 4"
+        },
+        {
+          "id": "c",
+          "label": "103 × 1"
+        },
+        {
+          "id": "d",
+          "label": "4 × 25"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 100; «103 × 1» equivale a 103."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 71 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "71 × 60 minutos"
+        },
+        {
+          "id": "b",
+          "label": "255600 segundos"
+        },
+        {
+          "id": "c",
+          "label": "4260 minutos"
+        },
+        {
+          "id": "d",
+          "label": "7100 minutos"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "7100 minutos no equivale a 71 horas; representa 118,33333333333333 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Oceanía"
+        },
+        {
+          "id": "b",
+          "label": "gecko"
+        },
+        {
+          "id": "c",
+          "label": "Europa"
+        },
+        {
+          "id": "d",
+          "label": "América"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«gecko» no es continente; las otras tres sí."
+    }
+  ]
+}

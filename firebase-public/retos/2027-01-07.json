@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-07",
+  "number": 76,
+  "title": "Reto Exprés #076",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "avión"
+        },
+        {
+          "id": "b",
+          "label": "ventana"
+        },
+        {
+          "id": "c",
+          "label": "familia"
+        },
+        {
+          "id": "d",
+          "label": "cuidar"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«cuidar» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Seúl"
+        },
+        {
+          "id": "b",
+          "label": "Berna"
+        },
+        {
+          "id": "c",
+          "label": "Pattaya"
+        },
+        {
+          "id": "d",
+          "label": "Abu Dabi"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Pattaya no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 75?",
+      "options": [
+        {
+          "id": "a",
+          "label": "225 ÷ 3"
+        },
+        {
+          "id": "b",
+          "label": "150 ÷ 2"
+        },
+        {
+          "id": "c",
+          "label": "5 × 15"
+        },
+        {
+          "id": "d",
+          "label": "74 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 75; «74 × 1» equivale a 74."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 7 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "7 × 60 minutos"
+        },
+        {
+          "id": "b",
+          "label": "700 minutos"
+        },
+        {
+          "id": "c",
+          "label": "25200 segundos"
+        },
+        {
+          "id": "d",
+          "label": "420 minutos"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "700 minutos no equivale a 7 horas; representa 11,666666666666666 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mero"
+        },
+        {
+          "id": "b",
+          "label": "América"
+        },
+        {
+          "id": "c",
+          "label": "Oceanía"
+        },
+        {
+          "id": "d",
+          "label": "Antártida"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«mero» no es continente; las otras tres sí."
+    }
+  ]
+}

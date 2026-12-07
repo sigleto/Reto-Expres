@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-22",
+  "number": 150,
+  "title": "Reto Exprés #150",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "rápido"
+        },
+        {
+          "id": "b",
+          "label": "moderno"
+        },
+        {
+          "id": "c",
+          "label": "sencillo"
+        },
+        {
+          "id": "d",
+          "label": "jardín"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«jardín» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Belgrado"
+        },
+        {
+          "id": "b",
+          "label": "Katmandú"
+        },
+        {
+          "id": "c",
+          "label": "A"
+        },
+        {
+          "id": "d",
+          "label": "Luxemburgo"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "A no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 66?",
+      "options": [
+        {
+          "id": "a",
+          "label": "69 × 1"
+        },
+        {
+          "id": "b",
+          "label": "6 × 11"
+        },
+        {
+          "id": "c",
+          "label": "396 ÷ 6"
+        },
+        {
+          "id": "d",
+          "label": "3 × 22"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 66; «69 × 1» equivale a 69."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 179 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1790 cm"
+        },
+        {
+          "id": "b",
+          "label": "17900 cm"
+        },
+        {
+          "id": "c",
+          "label": "179000 mm"
+        },
+        {
+          "id": "d",
+          "label": "0,179 km"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "1790 cm no equivale a 179 metros; representa 17,9 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un mamífero?",
+      "options": [
+        {
+          "id": "a",
+          "label": "zorro"
+        },
+        {
+          "id": "b",
+          "label": "Antártico"
+        },
+        {
+          "id": "c",
+          "label": "vaca"
+        },
+        {
+          "id": "d",
+          "label": "lobo"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Antártico» no es mamífero; las otras tres sí."
+    }
+  ]
+}

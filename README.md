@@ -15,10 +15,14 @@ npm run start
 ## Funcionalidades
 
 - Inicio con el reto diario, rachas y estado de finalización.
-- Partida de cinco rondas con límite de tiempo, dos fallos permitidos y feedback
-  breve por respuesta.
-- Resumen con puntuación, patrón visual y opción para compartir.
+- Partida oficial de cinco rondas con límite fijo de 90 segundos, feedback breve
+  y rondas especiales: selección de tres opciones y ronda relámpago con puntos extra.
+- Resumen con puntuación, patrón visual, revancha de rondas falladas e invitación
+  a un duelo amistoso mediante compartir y enlaces profundos.
+- Práctica de retos anteriores usando la carga remota y la caché existentes; estas
+  partidas no cambian la racha ni las estadísticas oficiales.
 - Historial de hasta 30 resultados recientes y estadísticas de racha.
+- Medallas locales por partida impecable, rapidez y racha.
 - El progreso se guarda localmente y cada reto diario solo puede completarse una vez.
 - `src/services/challengeService.ts` obtiene el reto remoto con timeout, cachea respuestas
   válidas y recurre a la caché o a retos empaquetados si el servidor no está disponible.
@@ -35,7 +39,7 @@ extensión para futuras acciones post-partida, sin acoplarlas al motor.
 - `src/data/sampleChallenges.ts`: retos #041–#043 y selección determinista offline.
 - `src/game/engine.ts`: evaluación, fin de partida, puntuación, racha y protección
   contra repetir un reto oficial ya registrado.
-- `src/storage/progressStorage.ts`: persistencia local del progreso.
+- `src/storage/progressStorage.ts`: persistencia local del progreso y las medallas.
 - `src/utils/shareFormatter.ts`: texto de resultado compartible, sin spoilers.
 - `src/utils/date.ts`: presentación de fechas.
 - `src/services/challengeService.ts`: carga remota, caché y fallback de retos.
@@ -43,3 +47,11 @@ extensión para futuras acciones post-partida, sin acoplarlas al motor.
 - `app/play.tsx`: partida y guardado del resultado.
 - `app/summary.tsx`: resultado y compartir.
 - `app/history.tsx`: historial y estadísticas.
+- `app/duel.tsx`: invitación por enlace y comparación manual de puntuación/tiempo.
+
+Las mecánicas de triple selección y relámpago se aplican por defecto a las rondas
+2 y 4 de los JSON actuales. En próximos retos se pueden configurar por ronda con
+`mechanic: "triple"` y `correctOptionIds` (tres IDs válidos), o con
+`mechanic: "lightning"`. No hace falta regenerar los JSON existentes. El duelo no
+usa servidor: el enlace lleva la fecha, la puntuación y el tiempo de quien invita;
+cada persona juega localmente y compara los resultados.

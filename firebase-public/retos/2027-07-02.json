@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-02",
+  "number": 252,
+  "title": "Reto Exprés #252",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "aunque"
+        },
+        {
+          "id": "b",
+          "label": "ni"
+        },
+        {
+          "id": "c",
+          "label": "entre"
+        },
+        {
+          "id": "d",
+          "label": "porque"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«entre» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Singapur"
+        },
+        {
+          "id": "b",
+          "label": "Timbu"
+        },
+        {
+          "id": "c",
+          "label": "Bujará"
+        },
+        {
+          "id": "d",
+          "label": "Harare"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Bujará no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 60?",
+      "options": [
+        {
+          "id": "a",
+          "label": "29 + 31"
+        },
+        {
+          "id": "b",
+          "label": "9 + 51"
+        },
+        {
+          "id": "c",
+          "label": "61 × 1"
+        },
+        {
+          "id": "d",
+          "label": "74 − 14"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 60; «61 × 1» equivale a 61."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 157 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "15700 dag"
+        },
+        {
+          "id": "b",
+          "label": "1570 hg"
+        },
+        {
+          "id": "c",
+          "label": "15700 g"
+        },
+        {
+          "id": "d",
+          "label": "157000 g"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "15700 g no equivale a 157 kilogramos; representa 15,7 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "violonchelo"
+        },
+        {
+          "id": "b",
+          "label": "guitarra"
+        },
+        {
+          "id": "c",
+          "label": "arpa"
+        },
+        {
+          "id": "d",
+          "label": "Antártida"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Antártida» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

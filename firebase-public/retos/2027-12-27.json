@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-27",
+  "number": 430,
+  "title": "Reto Exprés #430",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "importante"
+        },
+        {
+          "id": "b",
+          "label": "sin"
+        },
+        {
+          "id": "c",
+          "label": "según"
+        },
+        {
+          "id": "d",
+          "label": "hasta"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«importante» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Argel"
+        },
+        {
+          "id": "b",
+          "label": "Doha"
+        },
+        {
+          "id": "c",
+          "label": "Tel Aviv"
+        },
+        {
+          "id": "d",
+          "label": "Riad"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Tel Aviv no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 41?",
+      "options": [
+        {
+          "id": "a",
+          "label": "38 × 1"
+        },
+        {
+          "id": "b",
+          "label": "328 ÷ 8"
+        },
+        {
+          "id": "c",
+          "label": "68 − 27"
+        },
+        {
+          "id": "d",
+          "label": "123 ÷ 3"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 41; «38 × 1» equivale a 38."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 153 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "153 × 60 minutos"
+        },
+        {
+          "id": "b",
+          "label": "15300 minutos"
+        },
+        {
+          "id": "c",
+          "label": "9180 minutos"
+        },
+        {
+          "id": "d",
+          "label": "550800 segundos"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "15300 minutos no equivale a 153 horas; representa 255,0 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de percusión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "pandereta"
+        },
+        {
+          "id": "b",
+          "label": "castañuelas"
+        },
+        {
+          "id": "c",
+          "label": "cobre"
+        },
+        {
+          "id": "d",
+          "label": "tambor"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«cobre» no es instrumento de percusión; las otras tres sí."
+    }
+  ]
+}

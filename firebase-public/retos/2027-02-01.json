@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-02-01",
+  "number": 101,
+  "title": "Reto Exprés #101",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "avión"
+        },
+        {
+          "id": "b",
+          "label": "sin"
+        },
+        {
+          "id": "c",
+          "label": "por"
+        },
+        {
+          "id": "d",
+          "label": "a"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«avión» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Brazzaville"
+        },
+        {
+          "id": "b",
+          "label": "Marsella"
+        },
+        {
+          "id": "c",
+          "label": "Oslo"
+        },
+        {
+          "id": "d",
+          "label": "Praga"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Marsella no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 72?",
+      "options": [
+        {
+          "id": "a",
+          "label": "74 − 2"
+        },
+        {
+          "id": "b",
+          "label": "76 − 4"
+        },
+        {
+          "id": "c",
+          "label": "216 ÷ 3"
+        },
+        {
+          "id": "d",
+          "label": "70 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 72; «70 × 1» equivale a 70."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 84 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8400 cl"
+        },
+        {
+          "id": "b",
+          "label": "84000 ml"
+        },
+        {
+          "id": "c",
+          "label": "840 dl"
+        },
+        {
+          "id": "d",
+          "label": "8400 ml"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "8400 ml no equivale a 84 litros; representa 8,4 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "oro"
+        },
+        {
+          "id": "b",
+          "label": "zinc"
+        },
+        {
+          "id": "c",
+          "label": "Neptuno"
+        },
+        {
+          "id": "d",
+          "label": "estaño"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Neptuno» no es metal; las otras tres sí."
+    }
+  ]
+}

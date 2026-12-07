@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-24",
+  "number": 152,
+  "title": "Reto Exprés #152",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "os"
+        },
+        {
+          "id": "b",
+          "label": "porque"
+        },
+        {
+          "id": "c",
+          "label": "ustedes"
+        },
+        {
+          "id": "d",
+          "label": "vosotros"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«porque» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Singapur"
+        },
+        {
+          "id": "b",
+          "label": "Timbu"
+        },
+        {
+          "id": "c",
+          "label": "São Paulo"
+        },
+        {
+          "id": "d",
+          "label": "Bagdad"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "São Paulo no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 171?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1710 ÷ 10"
+        },
+        {
+          "id": "b",
+          "label": "38 + 133"
+        },
+        {
+          "id": "c",
+          "label": "1368 ÷ 8"
+        },
+        {
+          "id": "d",
+          "label": "170 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 171; «170 × 1» equivale a 170."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 145 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "145000 mm"
+        },
+        {
+          "id": "b",
+          "label": "1450 cm"
+        },
+        {
+          "id": "c",
+          "label": "14500 cm"
+        },
+        {
+          "id": "d",
+          "label": "0,145 km"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "1450 cm no equivale a 145 metros; representa 14,5 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Urano"
+        },
+        {
+          "id": "b",
+          "label": "sardina"
+        },
+        {
+          "id": "c",
+          "label": "Venus"
+        },
+        {
+          "id": "d",
+          "label": "Tierra"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«sardina» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

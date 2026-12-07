@@ -9,8 +9,8 @@ export type EndGameConditions = {
   roundsCompleted: number;
   totalRounds: number;
   remainingSec: number;
-  mistakesCount: number;
-  maxMistakes: number;
+  mistakesCount?: number;
+  maxMistakes?: number;
 };
 
 export type ScoreInput = {
@@ -18,6 +18,7 @@ export type ScoreInput = {
   remainingSec: number;
   roundsCompleted: number;
   totalRounds: number;
+  lightningBonuses?: number;
 };
 
 export type StreakState = Pick<
@@ -27,10 +28,30 @@ export type StreakState = Pick<
 
 export function evaluateAnswer(
   round: ChallengeRound,
-  selectedOptionId: string | null,
+  selectedOptionId: string | string[] | null,
 ): RoundOutcome {
   if (selectedOptionId === null) {
     return 'skipped';
+  }
+
+  if (round.mechanic === 'triple') {
+    if (!Array.isArray(selectedOptionId) || selectedOptionId.length !== 3) {
+      return 'fail';
+    }
+
+    const validIds = round.correctOptionIds ??
+      round.options.filter((option) => option.id !== round.intruderId).map((option) => option.id);
+    if (selectedOptionId.some((id) => !round.options.some((option) => option.id === id))) {
+      throw new RangeError('Una opción seleccionada no pertenece a la ronda.');
+    }
+    return validIds.every((id) => selectedOptionId.includes(id)) &&
+      selectedOptionId.every((id) => validIds.includes(id))
+      ? 'ok'
+      : 'fail';
+  }
+
+  if (Array.isArray(selectedOptionId)) {
+    throw new RangeError('Esta ronda solo admite una opción.');
   }
 
   if (!round.options.some((option) => option.id === selectedOptionId)) {
@@ -44,14 +65,8 @@ export function shouldEndGame({
   roundsCompleted,
   totalRounds,
   remainingSec,
-  mistakesCount,
-  maxMistakes,
 }: EndGameConditions): boolean {
-  return (
-    roundsCompleted >= totalRounds ||
-    remainingSec <= 0 ||
-    mistakesCount >= maxMistakes
-  );
+  return roundsCompleted >= totalRounds || remainingSec <= 0;
 }
 
 export function calculateScore({
@@ -59,12 +74,13 @@ export function calculateScore({
   remainingSec,
   roundsCompleted,
   totalRounds,
+  lightningBonuses = 0,
 }: ScoreInput): number {
   const points = correctCount * 100;
   const speedBonus =
     roundsCompleted >= totalRounds ? Math.max(0, remainingSec) * 10 : 0;
 
-  return points + speedBonus;
+  return points + speedBonus + lightningBonuses * 100;
 }
 
 function isIsoDate(value: string): boolean {
@@ -123,6 +139,16 @@ export function recordDayResult(
   }
 
   const streak = calculateNewStreak(state, challengeId);
+  const unlockedMedals = new Set(state.unlockedMedals ?? []);
+  if (result.mistakesCount === 0 && result.correctCount === result.totalRounds) {
+    unlockedMedals.add('perfect');
+  }
+  if (result.timeUsedSec <= 45 && result.correctCount === result.totalRounds) {
+    unlockedMedals.add('speed');
+  }
+  if (streak.currentStreak >= 7) {
+    unlockedMedals.add('streak-7');
+  }
 
   return {
     ...state,
@@ -132,5 +158,6 @@ export function recordDayResult(
       ...state.resultsByDate,
       [challengeId]: result,
     },
+    unlockedMedals: Array.from(unlockedMedals),
   };
 }

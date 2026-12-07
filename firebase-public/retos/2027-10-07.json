@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-07",
+  "number": 349,
+  "title": "Reto Exprés #349",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "contra"
+        },
+        {
+          "id": "b",
+          "label": "ciudad"
+        },
+        {
+          "id": "c",
+          "label": "botella"
+        },
+        {
+          "id": "d",
+          "label": "cabello"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«contra» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Milán"
+        },
+        {
+          "id": "b",
+          "label": "Minsk"
+        },
+        {
+          "id": "c",
+          "label": "Taskent"
+        },
+        {
+          "id": "d",
+          "label": "Ulán Bator"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Milán no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 62?",
+      "options": [
+        {
+          "id": "a",
+          "label": "60 × 1"
+        },
+        {
+          "id": "b",
+          "label": "15 + 47"
+        },
+        {
+          "id": "c",
+          "label": "620 ÷ 10"
+        },
+        {
+          "id": "d",
+          "label": "186 ÷ 3"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 62; «60 × 1» equivale a 60."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 83 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,083 km"
+        },
+        {
+          "id": "b",
+          "label": "83000 mm"
+        },
+        {
+          "id": "c",
+          "label": "8300 cm"
+        },
+        {
+          "id": "d",
+          "label": "830 cm"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "830 cm no equivale a 83 metros; representa 8,3 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un anfibio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "sapo"
+        },
+        {
+          "id": "b",
+          "label": "salamandra"
+        },
+        {
+          "id": "c",
+          "label": "tritón"
+        },
+        {
+          "id": "d",
+          "label": "caimán"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«caimán» no es anfibio; las otras tres sí."
+    }
+  ]
+}

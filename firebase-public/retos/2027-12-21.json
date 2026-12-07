@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-21",
+  "number": 424,
+  "title": "Reto Exprés #424",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "desde"
+        },
+        {
+          "id": "b",
+          "label": "tras"
+        },
+        {
+          "id": "c",
+          "label": "sin"
+        },
+        {
+          "id": "d",
+          "label": "flexible"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«flexible» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "La Paz"
+        },
+        {
+          "id": "b",
+          "label": "Tirana"
+        },
+        {
+          "id": "c",
+          "label": "Zúrich"
+        },
+        {
+          "id": "d",
+          "label": "Ciudad de México"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Zúrich no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 60?",
+      "options": [
+        {
+          "id": "a",
+          "label": "22 + 38"
+        },
+        {
+          "id": "b",
+          "label": "12 × 5"
+        },
+        {
+          "id": "c",
+          "label": "2 × 30"
+        },
+        {
+          "id": "d",
+          "label": "61 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 60; «61 × 1» equivale a 61."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 89 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "320400 segundos"
+        },
+        {
+          "id": "b",
+          "label": "5340 minutos"
+        },
+        {
+          "id": "c",
+          "label": "8900 minutos"
+        },
+        {
+          "id": "d",
+          "label": "89 × 60 minutos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "8900 minutos no equivale a 89 horas; representa 148,33333333333334 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "banjo"
+        },
+        {
+          "id": "b",
+          "label": "viola"
+        },
+        {
+          "id": "c",
+          "label": "guitarra"
+        },
+        {
+          "id": "d",
+          "label": "paloma"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«paloma» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

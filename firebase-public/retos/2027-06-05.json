@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-05",
+  "number": 225,
+  "title": "Reto Exprés #225",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "lo"
+        },
+        {
+          "id": "b",
+          "label": "camino"
+        },
+        {
+          "id": "c",
+          "label": "ella"
+        },
+        {
+          "id": "d",
+          "label": "les"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«camino» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Liubliana"
+        },
+        {
+          "id": "b",
+          "label": "Maputo"
+        },
+        {
+          "id": "c",
+          "label": "El Cairo"
+        },
+        {
+          "id": "d",
+          "label": "Hamburgo"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Hamburgo no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 148?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1480 ÷ 10"
+        },
+        {
+          "id": "b",
+          "label": "65 + 83"
+        },
+        {
+          "id": "c",
+          "label": "150 × 1"
+        },
+        {
+          "id": "d",
+          "label": "2 × 74"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 148; «150 × 1» equivale a 150."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 200 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "200 × 60 minutos"
+        },
+        {
+          "id": "b",
+          "label": "12000 minutos"
+        },
+        {
+          "id": "c",
+          "label": "20000 minutos"
+        },
+        {
+          "id": "d",
+          "label": "720000 segundos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "20000 minutos no equivale a 200 horas; representa 333,3333333333333 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "canario"
+        },
+        {
+          "id": "b",
+          "label": "camaleón"
+        },
+        {
+          "id": "c",
+          "label": "flamenco"
+        },
+        {
+          "id": "d",
+          "label": "paloma"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«camaleón» no es ave; las otras tres sí."
+    }
+  ]
+}

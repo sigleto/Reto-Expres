@@ -23,3 +23,17 @@ export function formatShareText(
     pattern,
   ].join('\n');
 }
+
+export function formatDuelInvitation(
+  challenge: Pick<DailyChallenge, 'number'>,
+  result: Pick<DayResult, 'score' | 'timeUsedSec'>,
+  challengeId: string,
+  duelUrl: string,
+): string {
+  return [
+    `¿Te atreves con el Reto Exprés #${String(challenge.number).padStart(3, '0')} del ${challengeId}?`,
+    `Mi resultado: ${result.score} puntos en ${result.timeUsedSec}s.`,
+    'Juega el mismo reto y compara tu puntuación y tiempo conmigo:',
+    duelUrl,
+  ].join('\n');
+}

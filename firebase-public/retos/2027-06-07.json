@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-07",
+  "number": 227,
+  "title": "Reto Exprés #227",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "o"
+        },
+        {
+          "id": "b",
+          "label": "cuando"
+        },
+        {
+          "id": "c",
+          "label": "pero"
+        },
+        {
+          "id": "d",
+          "label": "pensar"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«pensar» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Podgorica"
+        },
+        {
+          "id": "b",
+          "label": "Chiang Mai"
+        },
+        {
+          "id": "c",
+          "label": "Bakú"
+        },
+        {
+          "id": "d",
+          "label": "Roma"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Chiang Mai no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 93?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3 × 31"
+        },
+        {
+          "id": "b",
+          "label": "39 + 54"
+        },
+        {
+          "id": "c",
+          "label": "95 × 1"
+        },
+        {
+          "id": "d",
+          "label": "116 − 23"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 93; «95 × 1» equivale a 95."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 28 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1680 minutos"
+        },
+        {
+          "id": "b",
+          "label": "2800 minutos"
+        },
+        {
+          "id": "c",
+          "label": "100800 segundos"
+        },
+        {
+          "id": "d",
+          "label": "28 × 60 minutos"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "2800 minutos no equivale a 28 horas; representa 46,666666666666664 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "trombón"
+        },
+        {
+          "id": "b",
+          "label": "Atlántico"
+        },
+        {
+          "id": "c",
+          "label": "oboe"
+        },
+        {
+          "id": "d",
+          "label": "saxofón"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Atlántico» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

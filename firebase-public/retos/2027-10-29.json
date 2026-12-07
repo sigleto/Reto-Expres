@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-29",
+  "number": 371,
+  "title": "Reto Exprés #371",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ligero"
+        },
+        {
+          "id": "b",
+          "label": "nosotras"
+        },
+        {
+          "id": "c",
+          "label": "necesario"
+        },
+        {
+          "id": "d",
+          "label": "firme"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«nosotras» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ereván"
+        },
+        {
+          "id": "b",
+          "label": "Pristina"
+        },
+        {
+          "id": "c",
+          "label": "Wellington"
+        },
+        {
+          "id": "d",
+          "label": "Chittagong"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Chittagong no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 65?",
+      "options": [
+        {
+          "id": "a",
+          "label": "91 − 26"
+        },
+        {
+          "id": "b",
+          "label": "24 + 41"
+        },
+        {
+          "id": "c",
+          "label": "16 + 49"
+        },
+        {
+          "id": "d",
+          "label": "62 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 65; «62 × 1» equivale a 62."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 119 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "119000 ml"
+        },
+        {
+          "id": "b",
+          "label": "11900 cl"
+        },
+        {
+          "id": "c",
+          "label": "11900 ml"
+        },
+        {
+          "id": "d",
+          "label": "1190 dl"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "11900 ml no equivale a 119 litros; representa 11,9 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un reptil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "lagarto"
+        },
+        {
+          "id": "b",
+          "label": "iguana"
+        },
+        {
+          "id": "c",
+          "label": "gecko"
+        },
+        {
+          "id": "d",
+          "label": "marimba"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«marimba» no es reptil; las otras tres sí."
+    }
+  ]
+}

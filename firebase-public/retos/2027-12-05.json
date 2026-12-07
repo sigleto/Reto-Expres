@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-05",
+  "number": 408,
+  "title": "Reto Exprés #408",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "menos"
+        },
+        {
+          "id": "b",
+          "label": "cuchara"
+        },
+        {
+          "id": "c",
+          "label": "encima"
+        },
+        {
+          "id": "d",
+          "label": "pronto"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«cuchara» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Niamey"
+        },
+        {
+          "id": "b",
+          "label": "Meca"
+        },
+        {
+          "id": "c",
+          "label": "Ciudad de México"
+        },
+        {
+          "id": "d",
+          "label": "Ereván"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Meca no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 127?",
+      "options": [
+        {
+          "id": "a",
+          "label": "130 − 3"
+        },
+        {
+          "id": "b",
+          "label": "154 − 27"
+        },
+        {
+          "id": "c",
+          "label": "127 × 1"
+        },
+        {
+          "id": "d",
+          "label": "129 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 127; «129 × 1» equivale a 129."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 78 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "78000 g"
+        },
+        {
+          "id": "b",
+          "label": "7800 g"
+        },
+        {
+          "id": "c",
+          "label": "7800 dag"
+        },
+        {
+          "id": "d",
+          "label": "780 hg"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "7800 g no equivale a 78 kilogramos; representa 7,8 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un mamífero?",
+      "options": [
+        {
+          "id": "a",
+          "label": "cabra"
+        },
+        {
+          "id": "b",
+          "label": "oso"
+        },
+        {
+          "id": "c",
+          "label": "murciélago"
+        },
+        {
+          "id": "d",
+          "label": "aluminio"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«aluminio» no es mamífero; las otras tres sí."
+    }
+  ]
+}

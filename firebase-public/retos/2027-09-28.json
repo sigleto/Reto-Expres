@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-09-28",
+  "number": 340,
+  "title": "Reto Exprés #340",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "venir"
+        },
+        {
+          "id": "b",
+          "label": "difícil"
+        },
+        {
+          "id": "c",
+          "label": "cercano"
+        },
+        {
+          "id": "d",
+          "label": "distinto"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«venir» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Harare"
+        },
+        {
+          "id": "b",
+          "label": "Zagreb"
+        },
+        {
+          "id": "c",
+          "label": "Sídney"
+        },
+        {
+          "id": "d",
+          "label": "Sarajevo"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Sídney no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 98?",
+      "options": [
+        {
+          "id": "a",
+          "label": "99 × 1"
+        },
+        {
+          "id": "b",
+          "label": "392 ÷ 4"
+        },
+        {
+          "id": "c",
+          "label": "33 + 65"
+        },
+        {
+          "id": "d",
+          "label": "125 − 27"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 98; «99 × 1» equivale a 99."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 59 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "590 cm"
+        },
+        {
+          "id": "b",
+          "label": "5900 cm"
+        },
+        {
+          "id": "c",
+          "label": "59000 mm"
+        },
+        {
+          "id": "d",
+          "label": "0,059 km"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "590 cm no equivale a 59 metros; representa 5,9 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Antártida"
+        },
+        {
+          "id": "b",
+          "label": "gorrión"
+        },
+        {
+          "id": "c",
+          "label": "loro"
+        },
+        {
+          "id": "d",
+          "label": "pingüino"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Antártida» no es ave; las otras tres sí."
+    }
+  ]
+}

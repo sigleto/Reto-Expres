@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-22",
+  "number": 211,
+  "title": "Reto Exprés #211",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "pero"
+        },
+        {
+          "id": "b",
+          "label": "pues"
+        },
+        {
+          "id": "c",
+          "label": "menos"
+        },
+        {
+          "id": "d",
+          "label": "ni"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«menos» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "San Salvador"
+        },
+        {
+          "id": "b",
+          "label": "Ammán"
+        },
+        {
+          "id": "c",
+          "label": "Chittagong"
+        },
+        {
+          "id": "d",
+          "label": "Sofía"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Chittagong no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 157?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1570 ÷ 10"
+        },
+        {
+          "id": "b",
+          "label": "942 ÷ 6"
+        },
+        {
+          "id": "c",
+          "label": "157 × 1"
+        },
+        {
+          "id": "d",
+          "label": "156 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 157; «156 × 1» equivale a 156."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 13 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,013 km"
+        },
+        {
+          "id": "b",
+          "label": "130 cm"
+        },
+        {
+          "id": "c",
+          "label": "1300 cm"
+        },
+        {
+          "id": "d",
+          "label": "13000 mm"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "130 cm no equivale a 13 metros; representa 1,3 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un océano?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ártico"
+        },
+        {
+          "id": "b",
+          "label": "Marte"
+        },
+        {
+          "id": "c",
+          "label": "Antártico"
+        },
+        {
+          "id": "d",
+          "label": "Pacífico"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Marte» no es océano; las otras tres sí."
+    }
+  ]
+}

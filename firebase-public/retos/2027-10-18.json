@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-18",
+  "number": 360,
+  "title": "Reto Exprés #360",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "cuando"
+        },
+        {
+          "id": "b",
+          "label": "lo"
+        },
+        {
+          "id": "c",
+          "label": "os"
+        },
+        {
+          "id": "d",
+          "label": "vosotros"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«cuando» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "La Paz"
+        },
+        {
+          "id": "b",
+          "label": "Peshawar"
+        },
+        {
+          "id": "c",
+          "label": "Nuakchot"
+        },
+        {
+          "id": "d",
+          "label": "Monrovia"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Peshawar no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 27?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3 × 9"
+        },
+        {
+          "id": "b",
+          "label": "4 + 23"
+        },
+        {
+          "id": "c",
+          "label": "30 − 3"
+        },
+        {
+          "id": "d",
+          "label": "30 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 27; «30 × 1» equivale a 30."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 91 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "910 cm"
+        },
+        {
+          "id": "b",
+          "label": "9100 cm"
+        },
+        {
+          "id": "c",
+          "label": "91000 mm"
+        },
+        {
+          "id": "d",
+          "label": "0,091 km"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "910 cm no equivale a 91 metros; representa 9,1 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un mamífero?",
+      "options": [
+        {
+          "id": "a",
+          "label": "oveja"
+        },
+        {
+          "id": "b",
+          "label": "delfín"
+        },
+        {
+          "id": "c",
+          "label": "titanio"
+        },
+        {
+          "id": "d",
+          "label": "lobo"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«titanio» no es mamífero; las otras tres sí."
+    }
+  ]
+}

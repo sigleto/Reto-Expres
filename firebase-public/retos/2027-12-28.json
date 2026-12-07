@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-28",
+  "number": 431,
+  "title": "Reto Exprés #431",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mañana"
+        },
+        {
+          "id": "b",
+          "label": "por"
+        },
+        {
+          "id": "c",
+          "label": "sin"
+        },
+        {
+          "id": "d",
+          "label": "sobre"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«mañana» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Barcelona"
+        },
+        {
+          "id": "b",
+          "label": "Wellington"
+        },
+        {
+          "id": "c",
+          "label": "Jartum"
+        },
+        {
+          "id": "d",
+          "label": "Berna"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Barcelona no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 80?",
+      "options": [
+        {
+          "id": "a",
+          "label": "400 ÷ 5"
+        },
+        {
+          "id": "b",
+          "label": "39 + 41"
+        },
+        {
+          "id": "c",
+          "label": "77 × 1"
+        },
+        {
+          "id": "d",
+          "label": "240 ÷ 3"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 80; «77 × 1» equivale a 77."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 53 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "5300 minutos"
+        },
+        {
+          "id": "b",
+          "label": "3180 minutos"
+        },
+        {
+          "id": "c",
+          "label": "53 × 60 minutos"
+        },
+        {
+          "id": "d",
+          "label": "190800 segundos"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "5300 minutos no equivale a 53 horas; representa 88,33333333333333 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mero"
+        },
+        {
+          "id": "b",
+          "label": "trompeta"
+        },
+        {
+          "id": "c",
+          "label": "trucha"
+        },
+        {
+          "id": "d",
+          "label": "pez payaso"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«trompeta» no es pez; las otras tres sí."
+    }
+  ]
+}

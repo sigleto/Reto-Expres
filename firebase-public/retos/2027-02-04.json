@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-02-04",
+  "number": 104,
+  "title": "Reto Exprés #104",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "en"
+        },
+        {
+          "id": "b",
+          "label": "contra"
+        },
+        {
+          "id": "c",
+          "label": "quizá"
+        },
+        {
+          "id": "d",
+          "label": "entre"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«quizá» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Managua"
+        },
+        {
+          "id": "b",
+          "label": "Katmandú"
+        },
+        {
+          "id": "c",
+          "label": "Yakarta"
+        },
+        {
+          "id": "d",
+          "label": "Bursa"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Bursa no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 21?",
+      "options": [
+        {
+          "id": "a",
+          "label": "84 ÷ 4"
+        },
+        {
+          "id": "b",
+          "label": "168 ÷ 8"
+        },
+        {
+          "id": "c",
+          "label": "22 × 1"
+        },
+        {
+          "id": "d",
+          "label": "3 + 18"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 21; «22 × 1» equivale a 22."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 40 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,04 km"
+        },
+        {
+          "id": "b",
+          "label": "4000 cm"
+        },
+        {
+          "id": "c",
+          "label": "40000 mm"
+        },
+        {
+          "id": "d",
+          "label": "400 cm"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "400 cm no equivale a 40 metros; representa 4,0 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "cobre"
+        },
+        {
+          "id": "b",
+          "label": "bacalao"
+        },
+        {
+          "id": "c",
+          "label": "plata"
+        },
+        {
+          "id": "d",
+          "label": "zinc"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«bacalao» no es metal; las otras tres sí."
+    }
+  ]
+}

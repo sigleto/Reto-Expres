@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-09-20",
+  "number": 332,
+  "title": "Reto Exprés #332",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "fácil"
+        },
+        {
+          "id": "b",
+          "label": "abeja"
+        },
+        {
+          "id": "c",
+          "label": "delicado"
+        },
+        {
+          "id": "d",
+          "label": "claro"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«abeja» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Praga"
+        },
+        {
+          "id": "b",
+          "label": "París"
+        },
+        {
+          "id": "c",
+          "label": "Casablanca"
+        },
+        {
+          "id": "d",
+          "label": "Viena"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Casablanca no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 128?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8 × 16"
+        },
+        {
+          "id": "b",
+          "label": "126 × 1"
+        },
+        {
+          "id": "c",
+          "label": "4 × 32"
+        },
+        {
+          "id": "d",
+          "label": "4 + 124"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 128; «126 × 1» equivale a 126."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 176 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "633600 segundos"
+        },
+        {
+          "id": "b",
+          "label": "17600 minutos"
+        },
+        {
+          "id": "c",
+          "label": "176 × 60 minutos"
+        },
+        {
+          "id": "d",
+          "label": "10560 minutos"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "17600 minutos no equivale a 176 horas; representa 293,3333333333333 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "violín"
+        },
+        {
+          "id": "b",
+          "label": "laúd"
+        },
+        {
+          "id": "c",
+          "label": "Oceanía"
+        },
+        {
+          "id": "d",
+          "label": "banjo"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Oceanía» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

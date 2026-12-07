@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-02-27",
+  "number": 127,
+  "title": "Reto Exprés #127",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "y"
+        },
+        {
+          "id": "b",
+          "label": "pero"
+        },
+        {
+          "id": "c",
+          "label": "pues"
+        },
+        {
+          "id": "d",
+          "label": "bien"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«bien» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Chittagong"
+        },
+        {
+          "id": "b",
+          "label": "Bakú"
+        },
+        {
+          "id": "c",
+          "label": "Bruselas"
+        },
+        {
+          "id": "d",
+          "label": "Vilna"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Chittagong no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 81?",
+      "options": [
+        {
+          "id": "a",
+          "label": "78 × 1"
+        },
+        {
+          "id": "b",
+          "label": "85 − 4"
+        },
+        {
+          "id": "c",
+          "label": "23 + 58"
+        },
+        {
+          "id": "d",
+          "label": "110 − 29"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 81; «78 × 1» equivale a 78."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 165 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1650 cm"
+        },
+        {
+          "id": "b",
+          "label": "0,165 km"
+        },
+        {
+          "id": "c",
+          "label": "165000 mm"
+        },
+        {
+          "id": "d",
+          "label": "16500 cm"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "1650 cm no equivale a 165 metros; representa 16,5 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "lagarto"
+        },
+        {
+          "id": "b",
+          "label": "pez payaso"
+        },
+        {
+          "id": "c",
+          "label": "sardina"
+        },
+        {
+          "id": "d",
+          "label": "trucha"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«lagarto» no es pez; las otras tres sí."
+    }
+  ]
+}

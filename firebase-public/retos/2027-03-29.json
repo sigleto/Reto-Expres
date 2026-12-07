@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-29",
+  "number": 157,
+  "title": "Reto Exprés #157",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "camino"
+        },
+        {
+          "id": "b",
+          "label": "vosotras"
+        },
+        {
+          "id": "c",
+          "label": "nos"
+        },
+        {
+          "id": "d",
+          "label": "me"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«camino» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Abu Dabi"
+        },
+        {
+          "id": "b",
+          "label": "Tokio"
+        },
+        {
+          "id": "c",
+          "label": "Bangkok"
+        },
+        {
+          "id": "d",
+          "label": "Erbil"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Erbil no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 76?",
+      "options": [
+        {
+          "id": "a",
+          "label": "97 − 21"
+        },
+        {
+          "id": "b",
+          "label": "77 × 1"
+        },
+        {
+          "id": "c",
+          "label": "92 − 16"
+        },
+        {
+          "id": "d",
+          "label": "2 × 38"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 76; «77 × 1» equivale a 77."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 177 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1770 cm"
+        },
+        {
+          "id": "b",
+          "label": "0,177 km"
+        },
+        {
+          "id": "c",
+          "label": "17700 cm"
+        },
+        {
+          "id": "d",
+          "label": "177000 mm"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "1770 cm no equivale a 177 metros; representa 17,7 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Antártida"
+        },
+        {
+          "id": "b",
+          "label": "Europa"
+        },
+        {
+          "id": "c",
+          "label": "perro"
+        },
+        {
+          "id": "d",
+          "label": "Asia"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«perro» no es continente; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-21",
+  "number": 271,
+  "title": "Reto Exprés #271",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "de"
+        },
+        {
+          "id": "b",
+          "label": "con"
+        },
+        {
+          "id": "c",
+          "label": "cabello"
+        },
+        {
+          "id": "d",
+          "label": "hasta"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«cabello» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Córdoba"
+        },
+        {
+          "id": "b",
+          "label": "Islamabad"
+        },
+        {
+          "id": "c",
+          "label": "Tegucigalpa"
+        },
+        {
+          "id": "d",
+          "label": "Bratislava"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Córdoba no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 180?",
+      "options": [
+        {
+          "id": "a",
+          "label": "206 − 26"
+        },
+        {
+          "id": "b",
+          "label": "47 + 133"
+        },
+        {
+          "id": "c",
+          "label": "1800 ÷ 10"
+        },
+        {
+          "id": "d",
+          "label": "183 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 180; «183 × 1» equivale a 183."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 79 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "790 cm"
+        },
+        {
+          "id": "b",
+          "label": "0,079 km"
+        },
+        {
+          "id": "c",
+          "label": "7900 cm"
+        },
+        {
+          "id": "d",
+          "label": "79000 mm"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "790 cm no equivale a 79 metros; representa 7,9 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un océano?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pacífico"
+        },
+        {
+          "id": "b",
+          "label": "serpiente"
+        },
+        {
+          "id": "c",
+          "label": "Índico"
+        },
+        {
+          "id": "d",
+          "label": "Antártico"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«serpiente» no es océano; las otras tres sí."
+    }
+  ]
+}

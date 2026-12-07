@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-25",
+  "number": 367,
+  "title": "Reto Exprés #367",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "pues"
+        },
+        {
+          "id": "b",
+          "label": "a"
+        },
+        {
+          "id": "c",
+          "label": "sino"
+        },
+        {
+          "id": "d",
+          "label": "cuando"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«a» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mónaco"
+        },
+        {
+          "id": "b",
+          "label": "Vilna"
+        },
+        {
+          "id": "c",
+          "label": "Incheon"
+        },
+        {
+          "id": "d",
+          "label": "Katmandú"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Incheon no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 138?",
+      "options": [
+        {
+          "id": "a",
+          "label": "552 ÷ 4"
+        },
+        {
+          "id": "b",
+          "label": "139 × 1"
+        },
+        {
+          "id": "c",
+          "label": "21 + 117"
+        },
+        {
+          "id": "d",
+          "label": "48 + 90"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 138; «139 × 1» equivale a 139."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 123 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "12300 minutos"
+        },
+        {
+          "id": "b",
+          "label": "123 × 60 minutos"
+        },
+        {
+          "id": "c",
+          "label": "442800 segundos"
+        },
+        {
+          "id": "d",
+          "label": "7380 minutos"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "12300 minutos no equivale a 123 horas; representa 205,0 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Antártida"
+        },
+        {
+          "id": "b",
+          "label": "Neptuno"
+        },
+        {
+          "id": "c",
+          "label": "Tierra"
+        },
+        {
+          "id": "d",
+          "label": "Mercurio"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Antártida» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

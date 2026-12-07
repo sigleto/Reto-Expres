@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-12",
+  "number": 140,
+  "title": "Reto Exprés #140",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tener"
+        },
+        {
+          "id": "b",
+          "label": "jardín"
+        },
+        {
+          "id": "c",
+          "label": "buscar"
+        },
+        {
+          "id": "d",
+          "label": "caminar"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«jardín» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Georgetown"
+        },
+        {
+          "id": "b",
+          "label": "Gjirokastra"
+        },
+        {
+          "id": "c",
+          "label": "Reikiavik"
+        },
+        {
+          "id": "d",
+          "label": "Lusaka"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Gjirokastra no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 163?",
+      "options": [
+        {
+          "id": "a",
+          "label": "163 × 1"
+        },
+        {
+          "id": "b",
+          "label": "1304 ÷ 8"
+        },
+        {
+          "id": "c",
+          "label": "166 × 1"
+        },
+        {
+          "id": "d",
+          "label": "192 − 29"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 163; «166 × 1» equivale a 166."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 191 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,191 km"
+        },
+        {
+          "id": "b",
+          "label": "191000 mm"
+        },
+        {
+          "id": "c",
+          "label": "1910 cm"
+        },
+        {
+          "id": "d",
+          "label": "19100 cm"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "1910 cm no equivale a 191 metros; representa 19,1 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "golondrina"
+        },
+        {
+          "id": "b",
+          "label": "gato"
+        },
+        {
+          "id": "c",
+          "label": "flamenco"
+        },
+        {
+          "id": "d",
+          "label": "avestruz"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«gato» no es ave; las otras tres sí."
+    }
+  ]
+}

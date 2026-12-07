@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-30",
+  "number": 433,
+  "title": "Reto Exprés #433",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "como"
+        },
+        {
+          "id": "b",
+          "label": "teléfono"
+        },
+        {
+          "id": "c",
+          "label": "canción"
+        },
+        {
+          "id": "d",
+          "label": "familia"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«como» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vigo"
+        },
+        {
+          "id": "b",
+          "label": "Helsinki"
+        },
+        {
+          "id": "c",
+          "label": "Bucarest"
+        },
+        {
+          "id": "d",
+          "label": "Belgrado"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Vigo no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 115?",
+      "options": [
+        {
+          "id": "a",
+          "label": "136 − 21"
+        },
+        {
+          "id": "b",
+          "label": "460 ÷ 4"
+        },
+        {
+          "id": "c",
+          "label": "143 − 28"
+        },
+        {
+          "id": "d",
+          "label": "114 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 115; «114 × 1» equivale a 114."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 8 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8000 ml"
+        },
+        {
+          "id": "b",
+          "label": "80 dl"
+        },
+        {
+          "id": "c",
+          "label": "800 cl"
+        },
+        {
+          "id": "d",
+          "label": "800 ml"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "800 ml no equivale a 8 litros; representa 0,8 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un anfibio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "sapo"
+        },
+        {
+          "id": "b",
+          "label": "salamandra"
+        },
+        {
+          "id": "c",
+          "label": "gallipato"
+        },
+        {
+          "id": "d",
+          "label": "loro"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«loro» no es anfibio; las otras tres sí."
+    }
+  ]
+}

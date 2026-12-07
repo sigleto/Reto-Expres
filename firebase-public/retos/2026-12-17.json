@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no está en gerundio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "corriendo"
+        },
+        {
+          "id": "b",
+          "label": "jugando"
+        },
+        {
+          "id": "c",
+          "label": "leyendo"
+        },
+        {
+          "id": "d",
+          "label": "correr"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Correr» está en infinitivo; las otras formas son gerundios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres países tienen costa mediterránea. ¿Cuál no?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Austria"
+        },
+        {
+          "id": "b",
+          "label": "España"
+        },
+        {
+          "id": "c",
+          "label": "Francia"
+        },
+        {
+          "id": "d",
+          "label": "Italia"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Austria no tiene costa; los otros tres países sí tienen costa mediterránea."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es múltiplo de diez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "30"
+        },
+        {
+          "id": "b",
+          "label": "125"
+        },
+        {
+          "id": "c",
+          "label": "80"
+        },
+        {
+          "id": "d",
+          "label": "120"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "125 no termina en cero; los otros números sí son múltiplos de diez."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre el microondas es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Usar recipientes aptos"
+        },
+        {
+          "id": "b",
+          "label": "Remover para repartir calor"
+        },
+        {
+          "id": "c",
+          "label": "Calienta todo de manera uniforme"
+        },
+        {
+          "id": "d",
+          "label": "Dejar reposar unos instantes"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "El microondas puede dejar zonas frías y calientes; conviene remover y reposar."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál material suele ser aislante eléctrico?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cobre"
+        },
+        {
+          "id": "b",
+          "label": "Aluminio"
+        },
+        {
+          "id": "c",
+          "label": "Hierro"
+        },
+        {
+          "id": "d",
+          "label": "Goma"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "La goma suele ser aislante; los metales de las otras opciones conducen."
+    }
+  ],
+  "challengeId": "2026-12-17",
+  "number": 55,
+  "title": "Reto Exprés #055"
+}

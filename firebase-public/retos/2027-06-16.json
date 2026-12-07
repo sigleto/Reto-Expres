@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-16",
+  "number": 236,
+  "title": "Reto Exprés #236",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "botella"
+        },
+        {
+          "id": "b",
+          "label": "porque"
+        },
+        {
+          "id": "c",
+          "label": "balcón"
+        },
+        {
+          "id": "d",
+          "label": "camino"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«porque» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Singapur"
+        },
+        {
+          "id": "b",
+          "label": "Bakú"
+        },
+        {
+          "id": "c",
+          "label": "Leópolis"
+        },
+        {
+          "id": "d",
+          "label": "Yibuti"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Leópolis no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 129?",
+      "options": [
+        {
+          "id": "a",
+          "label": "127 × 1"
+        },
+        {
+          "id": "b",
+          "label": "387 ÷ 3"
+        },
+        {
+          "id": "c",
+          "label": "35 + 94"
+        },
+        {
+          "id": "d",
+          "label": "3 × 43"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 129; «127 × 1» equivale a 127."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 5 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "50 cm"
+        },
+        {
+          "id": "b",
+          "label": "500 cm"
+        },
+        {
+          "id": "c",
+          "label": "5000 mm"
+        },
+        {
+          "id": "d",
+          "label": "0,005 km"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "50 cm no equivale a 5 metros; representa 0,5 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "sardina"
+        },
+        {
+          "id": "b",
+          "label": "atún"
+        },
+        {
+          "id": "c",
+          "label": "plomo"
+        },
+        {
+          "id": "d",
+          "label": "raya"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«plomo» no es pez; las otras tres sí."
+    }
+  ]
+}

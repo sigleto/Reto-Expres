@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-31",
+  "number": 434,
+  "title": "Reto Exprés #434",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ellas"
+        },
+        {
+          "id": "b",
+          "label": "generoso"
+        },
+        {
+          "id": "c",
+          "label": "famoso"
+        },
+        {
+          "id": "d",
+          "label": "húmedo"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«ellas» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Rabat"
+        },
+        {
+          "id": "b",
+          "label": "Antananarivo"
+        },
+        {
+          "id": "c",
+          "label": "Freetown"
+        },
+        {
+          "id": "d",
+          "label": "Osaka"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Osaka no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 167?",
+      "options": [
+        {
+          "id": "a",
+          "label": "189 − 22"
+        },
+        {
+          "id": "b",
+          "label": "2 + 165"
+        },
+        {
+          "id": "c",
+          "label": "501 ÷ 3"
+        },
+        {
+          "id": "d",
+          "label": "170 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 167; «170 × 1» equivale a 170."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 137 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "137000 ml"
+        },
+        {
+          "id": "b",
+          "label": "13700 ml"
+        },
+        {
+          "id": "c",
+          "label": "1370 dl"
+        },
+        {
+          "id": "d",
+          "label": "13700 cl"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "13700 ml no equivale a 137 litros; representa 13,7 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "triángulo"
+        },
+        {
+          "id": "b",
+          "label": "fagot"
+        },
+        {
+          "id": "c",
+          "label": "clarinete"
+        },
+        {
+          "id": "d",
+          "label": "flauta"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«triángulo» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

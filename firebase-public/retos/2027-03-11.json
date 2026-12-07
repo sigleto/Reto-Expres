@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-11",
+  "number": 139,
+  "title": "Reto Exprés #139",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "y"
+        },
+        {
+          "id": "b",
+          "label": "nosotras"
+        },
+        {
+          "id": "c",
+          "label": "pues"
+        },
+        {
+          "id": "d",
+          "label": "cuando"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«nosotras» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Reikiavik"
+        },
+        {
+          "id": "b",
+          "label": "Marsella"
+        },
+        {
+          "id": "c",
+          "label": "Bakú"
+        },
+        {
+          "id": "d",
+          "label": "Taskent"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Marsella no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 71?",
+      "options": [
+        {
+          "id": "a",
+          "label": "71 × 1"
+        },
+        {
+          "id": "b",
+          "label": "426 ÷ 6"
+        },
+        {
+          "id": "c",
+          "label": "568 ÷ 8"
+        },
+        {
+          "id": "d",
+          "label": "70 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 71; «70 × 1» equivale a 70."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 156 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1560 hg"
+        },
+        {
+          "id": "b",
+          "label": "156000 g"
+        },
+        {
+          "id": "c",
+          "label": "15600 g"
+        },
+        {
+          "id": "d",
+          "label": "15600 dag"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "15600 g no equivale a 156 kilogramos; representa 15,6 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Júpiter"
+        },
+        {
+          "id": "b",
+          "label": "caballito de mar"
+        },
+        {
+          "id": "c",
+          "label": "trucha"
+        },
+        {
+          "id": "d",
+          "label": "tiburón"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Júpiter» no es pez; las otras tres sí."
+    }
+  ]
+}

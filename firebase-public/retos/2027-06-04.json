@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-04",
+  "number": 224,
+  "title": "Reto Exprés #224",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "amable"
+        },
+        {
+          "id": "b",
+          "label": "vosotras"
+        },
+        {
+          "id": "c",
+          "label": "luminoso"
+        },
+        {
+          "id": "d",
+          "label": "paciente"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«vosotras» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Estocolmo"
+        },
+        {
+          "id": "b",
+          "label": "Bangalore"
+        },
+        {
+          "id": "c",
+          "label": "Libreville"
+        },
+        {
+          "id": "d",
+          "label": "Nicosia"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Bangalore no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 158?",
+      "options": [
+        {
+          "id": "a",
+          "label": "161 × 1"
+        },
+        {
+          "id": "b",
+          "label": "20 + 138"
+        },
+        {
+          "id": "c",
+          "label": "75 + 83"
+        },
+        {
+          "id": "d",
+          "label": "2 × 79"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 158; «161 × 1» equivale a 161."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 148 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1480 cm"
+        },
+        {
+          "id": "b",
+          "label": "14800 cm"
+        },
+        {
+          "id": "c",
+          "label": "0,148 km"
+        },
+        {
+          "id": "d",
+          "label": "148000 mm"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "1480 cm no equivale a 148 metros; representa 14,8 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "arpa"
+        },
+        {
+          "id": "b",
+          "label": "violín"
+        },
+        {
+          "id": "c",
+          "label": "ukelele"
+        },
+        {
+          "id": "d",
+          "label": "Ártico"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Ártico» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

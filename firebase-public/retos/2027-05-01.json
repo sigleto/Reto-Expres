@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-01",
+  "number": 190,
+  "title": "Reto Exprés #190",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "cuidar"
+        },
+        {
+          "id": "b",
+          "label": "pedir"
+        },
+        {
+          "id": "c",
+          "label": "perder"
+        },
+        {
+          "id": "d",
+          "label": "durante"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«durante» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Conakri"
+        },
+        {
+          "id": "b",
+          "label": "Bilbao"
+        },
+        {
+          "id": "c",
+          "label": "Helsinki"
+        },
+        {
+          "id": "d",
+          "label": "Ottawa"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Bilbao no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 129?",
+      "options": [
+        {
+          "id": "a",
+          "label": "157 − 28"
+        },
+        {
+          "id": "b",
+          "label": "132 × 1"
+        },
+        {
+          "id": "c",
+          "label": "3 × 43"
+        },
+        {
+          "id": "d",
+          "label": "140 − 11"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 129; «132 × 1» equivale a 132."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 64 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "6400 g"
+        },
+        {
+          "id": "b",
+          "label": "640 hg"
+        },
+        {
+          "id": "c",
+          "label": "6400 dag"
+        },
+        {
+          "id": "d",
+          "label": "64000 g"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "6400 g no equivale a 64 kilogramos; representa 6,4 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "plomo"
+        },
+        {
+          "id": "b",
+          "label": "zinc"
+        },
+        {
+          "id": "c",
+          "label": "gorrión"
+        },
+        {
+          "id": "d",
+          "label": "oro"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«gorrión» no es metal; las otras tres sí."
+    }
+  ]
+}

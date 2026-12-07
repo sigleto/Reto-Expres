@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo femenino?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ciudad"
+        },
+        {
+          "id": "b",
+          "label": "ventana"
+        },
+        {
+          "id": "c",
+          "label": "ternura"
+        },
+        {
+          "id": "d",
+          "label": "zapato"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Zapato» suele ser masculino; las otras palabras son sustantivos femeninos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son capitales ibéricas. ¿Cuál está fuera de la península?",
+      "options": [
+        {
+          "id": "a",
+          "label": "París"
+        },
+        {
+          "id": "b",
+          "label": "Andorra la Vella"
+        },
+        {
+          "id": "c",
+          "label": "Madrid"
+        },
+        {
+          "id": "d",
+          "label": "Lisboa"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "París está en Francia; las otras capitales están en la península ibérica."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es múltiplo de siete?",
+      "options": [
+        {
+          "id": "a",
+          "label": "21"
+        },
+        {
+          "id": "b",
+          "label": "50"
+        },
+        {
+          "id": "c",
+          "label": "35"
+        },
+        {
+          "id": "d",
+          "label": "49"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "50 no es divisible entre siete; los otros tres números sí."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre monóxido de carbono es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Usar detector"
+        },
+        {
+          "id": "b",
+          "label": "Salir ante una alarma"
+        },
+        {
+          "id": "c",
+          "label": "Se puede oler antes de enfermar"
+        },
+        {
+          "id": "d",
+          "label": "Llamar desde el exterior"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "El monóxido de carbono no tiene olor; por eso hace falta un detector."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es una fuente renovable?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Viento"
+        },
+        {
+          "id": "b",
+          "label": "Sol"
+        },
+        {
+          "id": "c",
+          "label": "Agua en movimiento"
+        },
+        {
+          "id": "d",
+          "label": "Carbón"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "El carbón es fósil; viento, sol y agua son fuentes renovables."
+    }
+  ],
+  "challengeId": "2026-12-29",
+  "number": 67,
+  "title": "Reto Exprés #067"
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-17",
+  "number": 298,
+  "title": "Reto Exprés #298",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "abeja"
+        },
+        {
+          "id": "b",
+          "label": "papel"
+        },
+        {
+          "id": "c",
+          "label": "cuando"
+        },
+        {
+          "id": "d",
+          "label": "canción"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«cuando» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ulán Bator"
+        },
+        {
+          "id": "b",
+          "label": "Cádiz"
+        },
+        {
+          "id": "c",
+          "label": "La Valeta"
+        },
+        {
+          "id": "d",
+          "label": "Kinshasa"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Cádiz no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 101?",
+      "options": [
+        {
+          "id": "a",
+          "label": "119 − 18"
+        },
+        {
+          "id": "b",
+          "label": "101 × 1"
+        },
+        {
+          "id": "c",
+          "label": "24 + 77"
+        },
+        {
+          "id": "d",
+          "label": "103 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 101; «103 × 1» equivale a 103."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 111 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "111000 mm"
+        },
+        {
+          "id": "b",
+          "label": "0,111 km"
+        },
+        {
+          "id": "c",
+          "label": "1110 cm"
+        },
+        {
+          "id": "d",
+          "label": "11100 cm"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "1110 cm no equivale a 111 metros; representa 11,1 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "trompeta"
+        },
+        {
+          "id": "b",
+          "label": "caja"
+        },
+        {
+          "id": "c",
+          "label": "tuba"
+        },
+        {
+          "id": "d",
+          "label": "trombón"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«caja» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

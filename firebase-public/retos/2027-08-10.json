@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-10",
+  "number": 291,
+  "title": "Reto Exprés #291",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "sino"
+        },
+        {
+          "id": "b",
+          "label": "vivir"
+        },
+        {
+          "id": "c",
+          "label": "esperar"
+        },
+        {
+          "id": "d",
+          "label": "pedir"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«sino» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kuala Lumpur"
+        },
+        {
+          "id": "b",
+          "label": "Bratislava"
+        },
+        {
+          "id": "c",
+          "label": "Chiang Mai"
+        },
+        {
+          "id": "d",
+          "label": "Brazzaville"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Chiang Mai no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 115?",
+      "options": [
+        {
+          "id": "a",
+          "label": "920 ÷ 8"
+        },
+        {
+          "id": "b",
+          "label": "128 − 13"
+        },
+        {
+          "id": "c",
+          "label": "5 × 23"
+        },
+        {
+          "id": "d",
+          "label": "113 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 115; «113 × 1» equivale a 113."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 84 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "5040 minutos"
+        },
+        {
+          "id": "b",
+          "label": "302400 segundos"
+        },
+        {
+          "id": "c",
+          "label": "8400 minutos"
+        },
+        {
+          "id": "d",
+          "label": "84 × 60 minutos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "8400 minutos no equivale a 84 horas; representa 140,0 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de percusión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "timbal"
+        },
+        {
+          "id": "b",
+          "label": "atún"
+        },
+        {
+          "id": "c",
+          "label": "xilófono"
+        },
+        {
+          "id": "d",
+          "label": "caja"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«atún» no es instrumento de percusión; las otras tres sí."
+    }
+  ]
+}

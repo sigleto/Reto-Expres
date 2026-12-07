@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-24",
+  "number": 305,
+  "title": "Reto Exprés #305",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "quizá"
+        },
+        {
+          "id": "b",
+          "label": "sino"
+        },
+        {
+          "id": "c",
+          "label": "pero"
+        },
+        {
+          "id": "d",
+          "label": "o"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«quizá» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Roma"
+        },
+        {
+          "id": "b",
+          "label": "Karachi"
+        },
+        {
+          "id": "c",
+          "label": "Yibuti"
+        },
+        {
+          "id": "d",
+          "label": "Londres"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Karachi no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 163?",
+      "options": [
+        {
+          "id": "a",
+          "label": "171 − 8"
+        },
+        {
+          "id": "b",
+          "label": "1304 ÷ 8"
+        },
+        {
+          "id": "c",
+          "label": "160 × 1"
+        },
+        {
+          "id": "d",
+          "label": "58 + 105"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 163; «160 × 1» equivale a 160."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 21 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2100 g"
+        },
+        {
+          "id": "b",
+          "label": "2100 dag"
+        },
+        {
+          "id": "c",
+          "label": "21000 g"
+        },
+        {
+          "id": "d",
+          "label": "210 hg"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "2100 g no equivale a 21 kilogramos; representa 2,1 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un mamífero?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ballena"
+        },
+        {
+          "id": "b",
+          "label": "tigre"
+        },
+        {
+          "id": "c",
+          "label": "armónica"
+        },
+        {
+          "id": "d",
+          "label": "canguro"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«armónica» no es mamífero; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-19",
+  "number": 147,
+  "title": "Reto Exprés #147",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "en"
+        },
+        {
+          "id": "b",
+          "label": "de"
+        },
+        {
+          "id": "c",
+          "label": "hasta"
+        },
+        {
+          "id": "d",
+          "label": "sencillo"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«sencillo» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mónaco"
+        },
+        {
+          "id": "b",
+          "label": "Ciudad de México"
+        },
+        {
+          "id": "c",
+          "label": "Guayaquil"
+        },
+        {
+          "id": "d",
+          "label": "Kiev"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Guayaquil no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 16?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8 × 2"
+        },
+        {
+          "id": "b",
+          "label": "6 + 10"
+        },
+        {
+          "id": "c",
+          "label": "2 + 14"
+        },
+        {
+          "id": "d",
+          "label": "18 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 16; «18 × 1» equivale a 18."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 163 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "16300 ml"
+        },
+        {
+          "id": "b",
+          "label": "1630 dl"
+        },
+        {
+          "id": "c",
+          "label": "163000 ml"
+        },
+        {
+          "id": "d",
+          "label": "16300 cl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "16300 ml no equivale a 163 litros; representa 16,3 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un anfibio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Venus"
+        },
+        {
+          "id": "b",
+          "label": "salamandra"
+        },
+        {
+          "id": "c",
+          "label": "tritón"
+        },
+        {
+          "id": "d",
+          "label": "gallipato"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Venus» no es anfibio; las otras tres sí."
+    }
+  ]
+}

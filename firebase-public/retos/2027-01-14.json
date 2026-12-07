@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-14",
+  "number": 83,
+  "title": "Reto Exprés #083",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "nunca"
+        },
+        {
+          "id": "b",
+          "label": "claro"
+        },
+        {
+          "id": "c",
+          "label": "paciente"
+        },
+        {
+          "id": "d",
+          "label": "capaz"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«nunca» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ereván"
+        },
+        {
+          "id": "b",
+          "label": "Reikiavik"
+        },
+        {
+          "id": "c",
+          "label": "Chennai"
+        },
+        {
+          "id": "d",
+          "label": "Singapur"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Chennai no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 100?",
+      "options": [
+        {
+          "id": "a",
+          "label": "111 − 11"
+        },
+        {
+          "id": "b",
+          "label": "35 + 65"
+        },
+        {
+          "id": "c",
+          "label": "119 − 19"
+        },
+        {
+          "id": "d",
+          "label": "102 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 100; «102 × 1» equivale a 102."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 64 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "230400 segundos"
+        },
+        {
+          "id": "b",
+          "label": "64 × 60 minutos"
+        },
+        {
+          "id": "c",
+          "label": "6400 minutos"
+        },
+        {
+          "id": "d",
+          "label": "3840 minutos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "6400 minutos no equivale a 64 horas; representa 106,66666666666667 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "cisne"
+        },
+        {
+          "id": "b",
+          "label": "gaviota"
+        },
+        {
+          "id": "c",
+          "label": "pato"
+        },
+        {
+          "id": "d",
+          "label": "violonchelo"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«violonchelo» no es ave; las otras tres sí."
+    }
+  ]
+}

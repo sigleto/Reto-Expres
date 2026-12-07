@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-19",
+  "number": 422,
+  "title": "Reto Exprés #422",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "canción"
+        },
+        {
+          "id": "b",
+          "label": "os"
+        },
+        {
+          "id": "c",
+          "label": "montaña"
+        },
+        {
+          "id": "d",
+          "label": "avión"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«os» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Podgorica"
+        },
+        {
+          "id": "b",
+          "label": "Bissau"
+        },
+        {
+          "id": "c",
+          "label": "Mombasa"
+        },
+        {
+          "id": "d",
+          "label": "Bruselas"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Mombasa no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 52?",
+      "options": [
+        {
+          "id": "a",
+          "label": "4 × 13"
+        },
+        {
+          "id": "b",
+          "label": "8 + 44"
+        },
+        {
+          "id": "c",
+          "label": "9 + 43"
+        },
+        {
+          "id": "d",
+          "label": "53 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 52; «53 × 1» equivale a 53."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 83 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8300 cl"
+        },
+        {
+          "id": "b",
+          "label": "830 dl"
+        },
+        {
+          "id": "c",
+          "label": "83000 ml"
+        },
+        {
+          "id": "d",
+          "label": "8300 ml"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "8300 ml no equivale a 83 litros; representa 8,3 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tierra"
+        },
+        {
+          "id": "b",
+          "label": "Venus"
+        },
+        {
+          "id": "c",
+          "label": "atún"
+        },
+        {
+          "id": "d",
+          "label": "Urano"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«atún» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

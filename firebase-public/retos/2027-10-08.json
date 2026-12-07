@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-08",
+  "number": 350,
+  "title": "Reto Exprés #350",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ellas"
+        },
+        {
+          "id": "b",
+          "label": "desde"
+        },
+        {
+          "id": "c",
+          "label": "de"
+        },
+        {
+          "id": "d",
+          "label": "por"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«ellas» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vilna"
+        },
+        {
+          "id": "b",
+          "label": "Beirut"
+        },
+        {
+          "id": "c",
+          "label": "Leópolis"
+        },
+        {
+          "id": "d",
+          "label": "Santiago"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Leópolis no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 116?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2 × 58"
+        },
+        {
+          "id": "b",
+          "label": "118 × 1"
+        },
+        {
+          "id": "c",
+          "label": "4 × 29"
+        },
+        {
+          "id": "d",
+          "label": "1160 ÷ 10"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 116; «118 × 1» equivale a 118."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 193 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "19300 dag"
+        },
+        {
+          "id": "b",
+          "label": "19300 g"
+        },
+        {
+          "id": "c",
+          "label": "1930 hg"
+        },
+        {
+          "id": "d",
+          "label": "193000 g"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "19300 g no equivale a 193 kilogramos; representa 19,3 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "golondrina"
+        },
+        {
+          "id": "b",
+          "label": "pato"
+        },
+        {
+          "id": "c",
+          "label": "contrabajo"
+        },
+        {
+          "id": "d",
+          "label": "pelícano"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«contrabajo» no es ave; las otras tres sí."
+    }
+  ]
+}

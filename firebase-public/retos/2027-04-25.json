@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-04-25",
+  "number": 184,
+  "title": "Reto Exprés #184",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "os"
+        },
+        {
+          "id": "b",
+          "label": "tú"
+        },
+        {
+          "id": "c",
+          "label": "cuando"
+        },
+        {
+          "id": "d",
+          "label": "nosotras"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«cuando» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "El Cairo"
+        },
+        {
+          "id": "b",
+          "label": "Brazzaville"
+        },
+        {
+          "id": "c",
+          "label": "Liubliana"
+        },
+        {
+          "id": "d",
+          "label": "Odesa"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Odesa no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 103?",
+      "options": [
+        {
+          "id": "a",
+          "label": "103 × 1"
+        },
+        {
+          "id": "b",
+          "label": "121 − 18"
+        },
+        {
+          "id": "c",
+          "label": "104 × 1"
+        },
+        {
+          "id": "d",
+          "label": "12 + 91"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 103; «104 × 1» equivale a 104."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 37 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "37000 ml"
+        },
+        {
+          "id": "b",
+          "label": "3700 ml"
+        },
+        {
+          "id": "c",
+          "label": "370 dl"
+        },
+        {
+          "id": "d",
+          "label": "3700 cl"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "3700 ml no equivale a 37 litros; representa 3,7 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un anfibio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ajolote"
+        },
+        {
+          "id": "b",
+          "label": "salamandra"
+        },
+        {
+          "id": "c",
+          "label": "Antártida"
+        },
+        {
+          "id": "d",
+          "label": "gallipato"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Antártida» no es anfibio; las otras tres sí."
+    }
+  ]
+}

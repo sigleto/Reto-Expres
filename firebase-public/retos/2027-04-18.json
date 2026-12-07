@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-04-18",
+  "number": 177,
+  "title": "Reto Exprés #177",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "cuando"
+        },
+        {
+          "id": "b",
+          "label": "y"
+        },
+        {
+          "id": "c",
+          "label": "familia"
+        },
+        {
+          "id": "d",
+          "label": "mientras"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«familia» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ciudad de Guatemala"
+        },
+        {
+          "id": "b",
+          "label": "Praga"
+        },
+        {
+          "id": "c",
+          "label": "San Salvador"
+        },
+        {
+          "id": "d",
+          "label": "Gjirokastra"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Gjirokastra no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 99?",
+      "options": [
+        {
+          "id": "a",
+          "label": "21 + 78"
+        },
+        {
+          "id": "b",
+          "label": "120 − 21"
+        },
+        {
+          "id": "c",
+          "label": "118 − 19"
+        },
+        {
+          "id": "d",
+          "label": "98 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 99; «98 × 1» equivale a 98."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 141 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "14100 ml"
+        },
+        {
+          "id": "b",
+          "label": "141000 ml"
+        },
+        {
+          "id": "c",
+          "label": "14100 cl"
+        },
+        {
+          "id": "d",
+          "label": "1410 dl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "14100 ml no equivale a 141 litros; representa 14,1 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tierra"
+        },
+        {
+          "id": "b",
+          "label": "Neptuno"
+        },
+        {
+          "id": "c",
+          "label": "Júpiter"
+        },
+        {
+          "id": "d",
+          "label": "águila"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«águila» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

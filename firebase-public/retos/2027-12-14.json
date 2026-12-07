@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-14",
+  "number": 417,
+  "title": "Reto Exprés #417",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "balcón"
+        },
+        {
+          "id": "b",
+          "label": "entre"
+        },
+        {
+          "id": "c",
+          "label": "montaña"
+        },
+        {
+          "id": "d",
+          "label": "botella"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«entre» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Conakri"
+        },
+        {
+          "id": "b",
+          "label": "Monrovia"
+        },
+        {
+          "id": "c",
+          "label": "Nápoles"
+        },
+        {
+          "id": "d",
+          "label": "Viena"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Nápoles no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 22?",
+      "options": [
+        {
+          "id": "a",
+          "label": "44 ÷ 2"
+        },
+        {
+          "id": "b",
+          "label": "88 ÷ 4"
+        },
+        {
+          "id": "c",
+          "label": "2 × 11"
+        },
+        {
+          "id": "d",
+          "label": "20 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 22; «20 × 1» equivale a 20."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 17 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1700 ml"
+        },
+        {
+          "id": "b",
+          "label": "17000 ml"
+        },
+        {
+          "id": "c",
+          "label": "1700 cl"
+        },
+        {
+          "id": "d",
+          "label": "170 dl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "1700 ml no equivale a 17 litros; representa 1,7 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pacífico"
+        },
+        {
+          "id": "b",
+          "label": "plomo"
+        },
+        {
+          "id": "c",
+          "label": "cobre"
+        },
+        {
+          "id": "d",
+          "label": "aluminio"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Pacífico» no es metal; las otras tres sí."
+    }
+  ]
+}

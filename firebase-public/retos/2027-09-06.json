@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-09-06",
+  "number": 318,
+  "title": "Reto Exprés #318",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "entre"
+        },
+        {
+          "id": "b",
+          "label": "mediante"
+        },
+        {
+          "id": "c",
+          "label": "llegar"
+        },
+        {
+          "id": "d",
+          "label": "contra"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«llegar» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Malabo"
+        },
+        {
+          "id": "b",
+          "label": "Moscú"
+        },
+        {
+          "id": "c",
+          "label": "Montreal"
+        },
+        {
+          "id": "d",
+          "label": "Yuba"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Montreal no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 150?",
+      "options": [
+        {
+          "id": "a",
+          "label": "6 × 25"
+        },
+        {
+          "id": "b",
+          "label": "153 × 1"
+        },
+        {
+          "id": "c",
+          "label": "600 ÷ 4"
+        },
+        {
+          "id": "d",
+          "label": "1200 ÷ 8"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 150; «153 × 1» equivale a 153."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 75 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "750 dl"
+        },
+        {
+          "id": "b",
+          "label": "7500 cl"
+        },
+        {
+          "id": "c",
+          "label": "75000 ml"
+        },
+        {
+          "id": "d",
+          "label": "7500 ml"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "7500 ml no equivale a 75 litros; representa 7,5 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "raya"
+        },
+        {
+          "id": "b",
+          "label": "atún"
+        },
+        {
+          "id": "c",
+          "label": "estaño"
+        },
+        {
+          "id": "d",
+          "label": "trucha"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«estaño» no es pez; las otras tres sí."
+    }
+  ]
+}

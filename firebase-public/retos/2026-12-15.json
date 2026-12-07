@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no contiene un diptongo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "aire"
+        },
+        {
+          "id": "b",
+          "label": "libro"
+        },
+        {
+          "id": "c",
+          "label": "peine"
+        },
+        {
+          "id": "d",
+          "label": "causa"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Libro» no contiene dos vocales en una misma sílaba; las otras sí."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son capitales europeas. ¿Cuál no es capital?",
+      "options": [
+        {
+          "id": "a",
+          "label": "París"
+        },
+        {
+          "id": "b",
+          "label": "Viena"
+        },
+        {
+          "id": "c",
+          "label": "Dubrovnik"
+        },
+        {
+          "id": "d",
+          "label": "Praga"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Dubrovnik es una ciudad croata; la capital de Croacia es Zagreb."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es un número primo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "7"
+        },
+        {
+          "id": "b",
+          "label": "11"
+        },
+        {
+          "id": "c",
+          "label": "13"
+        },
+        {
+          "id": "d",
+          "label": "15"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "15 tiene divisores 3 y 5; los otros números solo tienen dos divisores."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre el moho es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Oler siempre detecta bacterias"
+        },
+        {
+          "id": "b",
+          "label": "No probar comida dudosa"
+        },
+        {
+          "id": "c",
+          "label": "Refrigerar perecederos"
+        },
+        {
+          "id": "d",
+          "label": "Desechar comida blanda mohosa"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "El olor no permite detectar todos los patógenos que pueden causar enfermedad."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es parte del aparato digestivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Esófago"
+        },
+        {
+          "id": "b",
+          "label": "Corazón"
+        },
+        {
+          "id": "c",
+          "label": "Estómago"
+        },
+        {
+          "id": "d",
+          "label": "Intestino delgado"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "El corazón pertenece al sistema circulatorio, no al aparato digestivo."
+    }
+  ],
+  "challengeId": "2026-12-15",
+  "number": 53,
+  "title": "Reto Exprés #053"
+}

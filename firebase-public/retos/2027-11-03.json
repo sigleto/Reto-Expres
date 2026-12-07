@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-11-03",
+  "number": 376,
+  "title": "Reto Exprés #376",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ellas"
+        },
+        {
+          "id": "b",
+          "label": "se"
+        },
+        {
+          "id": "c",
+          "label": "te"
+        },
+        {
+          "id": "d",
+          "label": "ni"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«ni» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "La Paz"
+        },
+        {
+          "id": "b",
+          "label": "Riad"
+        },
+        {
+          "id": "c",
+          "label": "Yaundé"
+        },
+        {
+          "id": "d",
+          "label": "Melbourne"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Melbourne no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 135?",
+      "options": [
+        {
+          "id": "a",
+          "label": "156 − 21"
+        },
+        {
+          "id": "b",
+          "label": "675 ÷ 5"
+        },
+        {
+          "id": "c",
+          "label": "3 × 45"
+        },
+        {
+          "id": "d",
+          "label": "132 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 135; «132 × 1» equivale a 132."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 72 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "7200 ml"
+        },
+        {
+          "id": "b",
+          "label": "720 dl"
+        },
+        {
+          "id": "c",
+          "label": "72000 ml"
+        },
+        {
+          "id": "d",
+          "label": "7200 cl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "7200 ml no equivale a 72 litros; representa 7,2 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "caja"
+        },
+        {
+          "id": "b",
+          "label": "cuervo"
+        },
+        {
+          "id": "c",
+          "label": "golondrina"
+        },
+        {
+          "id": "d",
+          "label": "avestruz"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«caja» no es ave; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-14",
+  "number": 295,
+  "title": "Reto Exprés #295",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "yo"
+        },
+        {
+          "id": "b",
+          "label": "durante"
+        },
+        {
+          "id": "c",
+          "label": "vosotras"
+        },
+        {
+          "id": "d",
+          "label": "ella"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«durante» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Katmandú"
+        },
+        {
+          "id": "b",
+          "label": "Cusco"
+        },
+        {
+          "id": "c",
+          "label": "Maputo"
+        },
+        {
+          "id": "d",
+          "label": "La Paz"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Cusco no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 106?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2 × 53"
+        },
+        {
+          "id": "b",
+          "label": "32 + 74"
+        },
+        {
+          "id": "c",
+          "label": "129 − 23"
+        },
+        {
+          "id": "d",
+          "label": "107 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 106; «107 × 1» equivale a 107."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 104 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "104000 ml"
+        },
+        {
+          "id": "b",
+          "label": "10400 cl"
+        },
+        {
+          "id": "c",
+          "label": "1040 dl"
+        },
+        {
+          "id": "d",
+          "label": "10400 ml"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "10400 ml no equivale a 104 litros; representa 10,4 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un reptil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "varano"
+        },
+        {
+          "id": "b",
+          "label": "Europa"
+        },
+        {
+          "id": "c",
+          "label": "lagarto"
+        },
+        {
+          "id": "d",
+          "label": "caimán"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Europa» no es reptil; las otras tres sí."
+    }
+  ]
+}

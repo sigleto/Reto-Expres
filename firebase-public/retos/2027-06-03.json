@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-03",
+  "number": 223,
+  "title": "Reto Exprés #223",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "cómodo"
+        },
+        {
+          "id": "b",
+          "label": "silencioso"
+        },
+        {
+          "id": "c",
+          "label": "dulce"
+        },
+        {
+          "id": "d",
+          "label": "durante"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«durante» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Lyon"
+        },
+        {
+          "id": "b",
+          "label": "Kinshasa"
+        },
+        {
+          "id": "c",
+          "label": "Teherán"
+        },
+        {
+          "id": "d",
+          "label": "Moscú"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Lyon no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 129?",
+      "options": [
+        {
+          "id": "a",
+          "label": "130 × 1"
+        },
+        {
+          "id": "b",
+          "label": "774 ÷ 6"
+        },
+        {
+          "id": "c",
+          "label": "1032 ÷ 8"
+        },
+        {
+          "id": "d",
+          "label": "54 + 75"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 129; «130 × 1» equivale a 130."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 126 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1260 cm"
+        },
+        {
+          "id": "b",
+          "label": "0,126 km"
+        },
+        {
+          "id": "c",
+          "label": "12600 cm"
+        },
+        {
+          "id": "d",
+          "label": "126000 mm"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "1260 cm no equivale a 126 metros; representa 12,6 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "bacalao"
+        },
+        {
+          "id": "b",
+          "label": "trombón"
+        },
+        {
+          "id": "c",
+          "label": "armónica"
+        },
+        {
+          "id": "d",
+          "label": "saxofón"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«bacalao» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

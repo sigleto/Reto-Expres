@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-12",
+  "number": 262,
+  "title": "Reto Exprés #262",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "capaz"
+        },
+        {
+          "id": "b",
+          "label": "fácil"
+        },
+        {
+          "id": "c",
+          "label": "difícil"
+        },
+        {
+          "id": "d",
+          "label": "con"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«con» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Brazzaville"
+        },
+        {
+          "id": "b",
+          "label": "Busan"
+        },
+        {
+          "id": "c",
+          "label": "Trípoli"
+        },
+        {
+          "id": "d",
+          "label": "Varsovia"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Busan no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 113?",
+      "options": [
+        {
+          "id": "a",
+          "label": "56 + 57"
+        },
+        {
+          "id": "b",
+          "label": "140 − 27"
+        },
+        {
+          "id": "c",
+          "label": "38 + 75"
+        },
+        {
+          "id": "d",
+          "label": "115 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 113; «115 × 1» equivale a 115."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 197 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,197 km"
+        },
+        {
+          "id": "b",
+          "label": "19700 cm"
+        },
+        {
+          "id": "c",
+          "label": "1970 cm"
+        },
+        {
+          "id": "d",
+          "label": "197000 mm"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "1970 cm no equivale a 197 metros; representa 19,7 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un océano?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ártico"
+        },
+        {
+          "id": "b",
+          "label": "Índico"
+        },
+        {
+          "id": "c",
+          "label": "Atlántico"
+        },
+        {
+          "id": "d",
+          "label": "violín"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«violín» no es océano; las otras tres sí."
+    }
+  ]
+}

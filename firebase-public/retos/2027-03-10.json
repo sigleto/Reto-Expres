@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-10",
+  "number": 138,
+  "title": "Reto Exprés #138",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "bajo"
+        },
+        {
+          "id": "b",
+          "label": "pero"
+        },
+        {
+          "id": "c",
+          "label": "ante"
+        },
+        {
+          "id": "d",
+          "label": "por"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«pero» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nassau"
+        },
+        {
+          "id": "b",
+          "label": "Kabul"
+        },
+        {
+          "id": "c",
+          "label": "Luxemburgo"
+        },
+        {
+          "id": "d",
+          "label": "Toronto"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Toronto no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 29?",
+      "options": [
+        {
+          "id": "a",
+          "label": "290 ÷ 10"
+        },
+        {
+          "id": "b",
+          "label": "30 × 1"
+        },
+        {
+          "id": "c",
+          "label": "45 − 16"
+        },
+        {
+          "id": "d",
+          "label": "34 − 5"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 29; «30 × 1» equivale a 30."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 163 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "163000 mm"
+        },
+        {
+          "id": "b",
+          "label": "0,163 km"
+        },
+        {
+          "id": "c",
+          "label": "1630 cm"
+        },
+        {
+          "id": "d",
+          "label": "16300 cm"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "1630 cm no equivale a 163 metros; representa 16,3 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Asia"
+        },
+        {
+          "id": "b",
+          "label": "salmón"
+        },
+        {
+          "id": "c",
+          "label": "Europa"
+        },
+        {
+          "id": "d",
+          "label": "América"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«salmón» no es continente; las otras tres sí."
+    }
+  ]
+}

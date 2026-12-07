@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-31",
+  "number": 100,
+  "title": "Reto Exprés #100",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "seguir"
+        },
+        {
+          "id": "b",
+          "label": "recordar"
+        },
+        {
+          "id": "c",
+          "label": "estudiar"
+        },
+        {
+          "id": "d",
+          "label": "cocina"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«cocina» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Niamey"
+        },
+        {
+          "id": "b",
+          "label": "Abu Dabi"
+        },
+        {
+          "id": "c",
+          "label": "Lahore"
+        },
+        {
+          "id": "d",
+          "label": "Jartum"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Lahore no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 156?",
+      "options": [
+        {
+          "id": "a",
+          "label": "312 ÷ 2"
+        },
+        {
+          "id": "b",
+          "label": "158 × 1"
+        },
+        {
+          "id": "c",
+          "label": "170 − 14"
+        },
+        {
+          "id": "d",
+          "label": "169 − 13"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 156; «158 × 1» equivale a 158."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 7 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "700 ml"
+        },
+        {
+          "id": "b",
+          "label": "70 dl"
+        },
+        {
+          "id": "c",
+          "label": "7000 ml"
+        },
+        {
+          "id": "d",
+          "label": "700 cl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "700 ml no equivale a 7 litros; representa 0,7 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "banjo"
+        },
+        {
+          "id": "b",
+          "label": "contrabajo"
+        },
+        {
+          "id": "c",
+          "label": "violonchelo"
+        },
+        {
+          "id": "d",
+          "label": "Atlántico"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Atlántico» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

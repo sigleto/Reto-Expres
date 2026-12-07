@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-13",
+  "number": 233,
+  "title": "Reto Exprés #233",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "aunque"
+        },
+        {
+          "id": "b",
+          "label": "y"
+        },
+        {
+          "id": "c",
+          "label": "sino"
+        },
+        {
+          "id": "d",
+          "label": "sobre"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«sobre» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Niamey"
+        },
+        {
+          "id": "b",
+          "label": "Gjirokastra"
+        },
+        {
+          "id": "c",
+          "label": "Malabo"
+        },
+        {
+          "id": "d",
+          "label": "Brazzaville"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Gjirokastra no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 32?",
+      "options": [
+        {
+          "id": "a",
+          "label": "4 × 8"
+        },
+        {
+          "id": "b",
+          "label": "4 + 28"
+        },
+        {
+          "id": "c",
+          "label": "31 × 1"
+        },
+        {
+          "id": "d",
+          "label": "256 ÷ 8"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 32; «31 × 1» equivale a 31."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 99 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "9900 ml"
+        },
+        {
+          "id": "b",
+          "label": "9900 cl"
+        },
+        {
+          "id": "c",
+          "label": "99000 ml"
+        },
+        {
+          "id": "d",
+          "label": "990 dl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "9900 ml no equivale a 99 litros; representa 9,9 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un anfibio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "gallipato"
+        },
+        {
+          "id": "b",
+          "label": "salamandra"
+        },
+        {
+          "id": "c",
+          "label": "sapo"
+        },
+        {
+          "id": "d",
+          "label": "bacalao"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«bacalao» no es anfibio; las otras tres sí."
+    }
+  ]
+}

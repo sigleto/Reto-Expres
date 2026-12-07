@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-09-07",
+  "number": 319,
+  "title": "Reto Exprés #319",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "en"
+        },
+        {
+          "id": "b",
+          "label": "cuando"
+        },
+        {
+          "id": "c",
+          "label": "y"
+        },
+        {
+          "id": "d",
+          "label": "mientras"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«en» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Lyon"
+        },
+        {
+          "id": "b",
+          "label": "Bakú"
+        },
+        {
+          "id": "c",
+          "label": "Dakar"
+        },
+        {
+          "id": "d",
+          "label": "Asmara"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Lyon no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 80?",
+      "options": [
+        {
+          "id": "a",
+          "label": "34 + 46"
+        },
+        {
+          "id": "b",
+          "label": "25 + 55"
+        },
+        {
+          "id": "c",
+          "label": "77 × 1"
+        },
+        {
+          "id": "d",
+          "label": "320 ÷ 4"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 80; «77 × 1» equivale a 77."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 42 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "151200 segundos"
+        },
+        {
+          "id": "b",
+          "label": "2520 minutos"
+        },
+        {
+          "id": "c",
+          "label": "4200 minutos"
+        },
+        {
+          "id": "d",
+          "label": "42 × 60 minutos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "4200 minutos no equivale a 42 horas; representa 70,0 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "búho"
+        },
+        {
+          "id": "b",
+          "label": "canario"
+        },
+        {
+          "id": "c",
+          "label": "flamenco"
+        },
+        {
+          "id": "d",
+          "label": "lagarto"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«lagarto» no es ave; las otras tres sí."
+    }
+  ]
+}

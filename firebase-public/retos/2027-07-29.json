@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-29",
+  "number": 279,
+  "title": "Reto Exprés #279",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "leer"
+        },
+        {
+          "id": "b",
+          "label": "viajar"
+        },
+        {
+          "id": "c",
+          "label": "cabello"
+        },
+        {
+          "id": "d",
+          "label": "imaginar"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«cabello» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "A"
+        },
+        {
+          "id": "b",
+          "label": "Varsovia"
+        },
+        {
+          "id": "c",
+          "label": "Skopie"
+        },
+        {
+          "id": "d",
+          "label": "Ciudad de Guatemala"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "A no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 118?",
+      "options": [
+        {
+          "id": "a",
+          "label": "148 − 30"
+        },
+        {
+          "id": "b",
+          "label": "2 × 59"
+        },
+        {
+          "id": "c",
+          "label": "147 − 29"
+        },
+        {
+          "id": "d",
+          "label": "117 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 118; «117 × 1» equivale a 117."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 61 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "6100 cl"
+        },
+        {
+          "id": "b",
+          "label": "610 dl"
+        },
+        {
+          "id": "c",
+          "label": "6100 ml"
+        },
+        {
+          "id": "d",
+          "label": "61000 ml"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "6100 ml no equivale a 61 litros; representa 6,1 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un reptil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "lagarto"
+        },
+        {
+          "id": "b",
+          "label": "triángulo"
+        },
+        {
+          "id": "c",
+          "label": "tortuga"
+        },
+        {
+          "id": "d",
+          "label": "iguana"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«triángulo» no es reptil; las otras tres sí."
+    }
+  ]
+}

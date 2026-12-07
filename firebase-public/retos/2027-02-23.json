@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-02-23",
+  "number": 123,
+  "title": "Reto Exprés #123",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "frío"
+        },
+        {
+          "id": "b",
+          "label": "nuevo"
+        },
+        {
+          "id": "c",
+          "label": "decir"
+        },
+        {
+          "id": "d",
+          "label": "flexible"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«decir» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bakú"
+        },
+        {
+          "id": "b",
+          "label": "Durrës"
+        },
+        {
+          "id": "c",
+          "label": "Asmara"
+        },
+        {
+          "id": "d",
+          "label": "Taskent"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Durrës no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 133?",
+      "options": [
+        {
+          "id": "a",
+          "label": "135 × 1"
+        },
+        {
+          "id": "b",
+          "label": "140 − 7"
+        },
+        {
+          "id": "c",
+          "label": "7 × 19"
+        },
+        {
+          "id": "d",
+          "label": "29 + 104"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 133; «135 × 1» equivale a 135."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 44 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "4400 g"
+        },
+        {
+          "id": "b",
+          "label": "440 hg"
+        },
+        {
+          "id": "c",
+          "label": "44000 g"
+        },
+        {
+          "id": "d",
+          "label": "4400 dag"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "4400 g no equivale a 44 kilogramos; representa 4,4 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "guitarra"
+        },
+        {
+          "id": "b",
+          "label": "oro"
+        },
+        {
+          "id": "c",
+          "label": "banjo"
+        },
+        {
+          "id": "d",
+          "label": "violín"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«oro» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

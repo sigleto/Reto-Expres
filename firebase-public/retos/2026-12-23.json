@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es esdrújula?",
+      "options": [
+        {
+          "id": "a",
+          "label": "música"
+        },
+        {
+          "id": "b",
+          "label": "papel"
+        },
+        {
+          "id": "c",
+          "label": "brújula"
+        },
+        {
+          "id": "d",
+          "label": "teléfono"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Papel» es aguda y no lleva tilde; las otras palabras son esdrújulas."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres países están en Centroamérica. ¿Cuál es sudamericano?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Guatemala"
+        },
+        {
+          "id": "b",
+          "label": "Honduras"
+        },
+        {
+          "id": "c",
+          "label": "Colombia"
+        },
+        {
+          "id": "d",
+          "label": "Costa Rica"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Colombia está en Sudamérica; los otros países están en Centroamérica."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es múltiplo de ocho?",
+      "options": [
+        {
+          "id": "a",
+          "label": "16"
+        },
+        {
+          "id": "b",
+          "label": "24"
+        },
+        {
+          "id": "c",
+          "label": "40"
+        },
+        {
+          "id": "d",
+          "label": "30"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "30 no es divisible entre ocho; los otros números sí."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre una quemadura leve es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Poner hielo directo sobre la piel"
+        },
+        {
+          "id": "b",
+          "label": "Enfriar con agua corriente"
+        },
+        {
+          "id": "c",
+          "label": "Retirar joyas no adheridas"
+        },
+        {
+          "id": "d",
+          "label": "Cubrir sin apretar"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "El hielo puede dañar la piel; se recomienda agua corriente fresca."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es uno de los sentidos tradicionales?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Oído"
+        },
+        {
+          "id": "b",
+          "label": "Digestión"
+        },
+        {
+          "id": "c",
+          "label": "Olfato"
+        },
+        {
+          "id": "d",
+          "label": "Gusto"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "La digestión es un proceso corporal, no uno de los sentidos tradicionales."
+    }
+  ],
+  "challengeId": "2026-12-23",
+  "number": 61,
+  "title": "Reto Exprés #061"
+}

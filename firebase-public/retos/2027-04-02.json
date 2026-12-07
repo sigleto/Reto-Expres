@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-04-02",
+  "number": 161,
+  "title": "Reto Exprés #161",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "la"
+        },
+        {
+          "id": "b",
+          "label": "entre"
+        },
+        {
+          "id": "c",
+          "label": "les"
+        },
+        {
+          "id": "d",
+          "label": "lo"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«entre» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Argel"
+        },
+        {
+          "id": "b",
+          "label": "Astaná"
+        },
+        {
+          "id": "c",
+          "label": "Bangalore"
+        },
+        {
+          "id": "d",
+          "label": "Canberra"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Bangalore no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 141?",
+      "options": [
+        {
+          "id": "a",
+          "label": "143 × 1"
+        },
+        {
+          "id": "b",
+          "label": "423 ÷ 3"
+        },
+        {
+          "id": "c",
+          "label": "3 × 47"
+        },
+        {
+          "id": "d",
+          "label": "41 + 100"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 141; «143 × 1» equivale a 143."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 112 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "11200 minutos"
+        },
+        {
+          "id": "b",
+          "label": "403200 segundos"
+        },
+        {
+          "id": "c",
+          "label": "112 × 60 minutos"
+        },
+        {
+          "id": "d",
+          "label": "6720 minutos"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "11200 minutos no equivale a 112 horas; representa 186,66666666666666 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de percusión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "pandereta"
+        },
+        {
+          "id": "b",
+          "label": "tambor"
+        },
+        {
+          "id": "c",
+          "label": "bombo"
+        },
+        {
+          "id": "d",
+          "label": "pez payaso"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«pez payaso» no es instrumento de percusión; las otras tres sí."
+    }
+  ]
+}

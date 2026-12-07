@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un color?",
+      "options": [
+        {
+          "id": "a",
+          "label": "rojo"
+        },
+        {
+          "id": "b",
+          "label": "triángulo"
+        },
+        {
+          "id": "c",
+          "label": "azul"
+        },
+        {
+          "id": "d",
+          "label": "violeta"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Triángulo» nombra una figura geométrica; las otras palabras son colores."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son ciudades españolas. ¿Cuál está en Portugal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sevilla"
+        },
+        {
+          "id": "b",
+          "label": "Valencia"
+        },
+        {
+          "id": "c",
+          "label": "Coímbra"
+        },
+        {
+          "id": "d",
+          "label": "Granada"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Coímbra está en Portugal; las otras tres ciudades están en España."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es divisible entre tres?",
+      "options": [
+        {
+          "id": "a",
+          "label": "27"
+        },
+        {
+          "id": "b",
+          "label": "45"
+        },
+        {
+          "id": "c",
+          "label": "63"
+        },
+        {
+          "id": "d",
+          "label": "52"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "La suma de cifras de 52 no es múltiplo de tres; las otras sí."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál acción con aceite usado es incorrecta?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Verterlo por el fregadero"
+        },
+        {
+          "id": "b",
+          "label": "Dejarlo enfriar"
+        },
+        {
+          "id": "c",
+          "label": "Guardarlo en una botella"
+        },
+        {
+          "id": "d",
+          "label": "Llevarlo a recogida"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "El aceite puede atascar tuberías y debe llevarse a un punto de recogida."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál es una estrella y no un planeta?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Marte"
+        },
+        {
+          "id": "b",
+          "label": "Sirio"
+        },
+        {
+          "id": "c",
+          "label": "Júpiter"
+        },
+        {
+          "id": "d",
+          "label": "Saturno"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Sirio es una estrella; Marte, Júpiter y Saturno son planetas."
+    }
+  ],
+  "challengeId": "2026-12-19",
+  "number": 57,
+  "title": "Reto Exprés #057"
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-13",
+  "number": 294,
+  "title": "Reto Exprés #294",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ni"
+        },
+        {
+          "id": "b",
+          "label": "como"
+        },
+        {
+          "id": "c",
+          "label": "entre"
+        },
+        {
+          "id": "d",
+          "label": "o"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«entre» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bakú"
+        },
+        {
+          "id": "b",
+          "label": "Katmandú"
+        },
+        {
+          "id": "c",
+          "label": "Teherán"
+        },
+        {
+          "id": "d",
+          "label": "Tel Aviv"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Tel Aviv no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 85?",
+      "options": [
+        {
+          "id": "a",
+          "label": "87 − 2"
+        },
+        {
+          "id": "b",
+          "label": "5 × 17"
+        },
+        {
+          "id": "c",
+          "label": "35 + 50"
+        },
+        {
+          "id": "d",
+          "label": "84 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 85; «84 × 1» equivale a 84."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 100 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "360000 segundos"
+        },
+        {
+          "id": "b",
+          "label": "100 × 60 minutos"
+        },
+        {
+          "id": "c",
+          "label": "10000 minutos"
+        },
+        {
+          "id": "d",
+          "label": "6000 minutos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "10000 minutos no equivale a 100 horas; representa 166,66666666666666 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "paloma"
+        },
+        {
+          "id": "b",
+          "label": "hierro"
+        },
+        {
+          "id": "c",
+          "label": "pingüino"
+        },
+        {
+          "id": "d",
+          "label": "pelícano"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«hierro» no es ave; las otras tres sí."
+    }
+  ]
+}

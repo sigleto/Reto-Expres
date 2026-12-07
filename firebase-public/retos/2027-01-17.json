@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-17",
+  "number": 86,
+  "title": "Reto Exprés #086",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mientras"
+        },
+        {
+          "id": "b",
+          "label": "como"
+        },
+        {
+          "id": "c",
+          "label": "cabello"
+        },
+        {
+          "id": "d",
+          "label": "porque"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«cabello» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Yokohama"
+        },
+        {
+          "id": "b",
+          "label": "Monrovia"
+        },
+        {
+          "id": "c",
+          "label": "Brasilia"
+        },
+        {
+          "id": "d",
+          "label": "Managua"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Yokohama no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 75?",
+      "options": [
+        {
+          "id": "a",
+          "label": "97 − 22"
+        },
+        {
+          "id": "b",
+          "label": "76 × 1"
+        },
+        {
+          "id": "c",
+          "label": "450 ÷ 6"
+        },
+        {
+          "id": "d",
+          "label": "375 ÷ 5"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 75; «76 × 1» equivale a 76."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 65 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "6500 cl"
+        },
+        {
+          "id": "b",
+          "label": "6500 ml"
+        },
+        {
+          "id": "c",
+          "label": "65000 ml"
+        },
+        {
+          "id": "d",
+          "label": "650 dl"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "6500 ml no equivale a 65 litros; representa 6,5 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Saturno"
+        },
+        {
+          "id": "b",
+          "label": "Neptuno"
+        },
+        {
+          "id": "c",
+          "label": "Pacífico"
+        },
+        {
+          "id": "d",
+          "label": "Venus"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Pacífico» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

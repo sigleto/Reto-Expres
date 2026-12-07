@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-04-11",
+  "number": 170,
+  "title": "Reto Exprés #170",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "reducir"
+        },
+        {
+          "id": "b",
+          "label": "pero"
+        },
+        {
+          "id": "c",
+          "label": "descubrir"
+        },
+        {
+          "id": "d",
+          "label": "escuchar"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«pero» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Viena"
+        },
+        {
+          "id": "b",
+          "label": "Lagos"
+        },
+        {
+          "id": "c",
+          "label": "Beirut"
+        },
+        {
+          "id": "d",
+          "label": "Ammán"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Lagos no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 147?",
+      "options": [
+        {
+          "id": "a",
+          "label": "166 − 19"
+        },
+        {
+          "id": "b",
+          "label": "150 × 1"
+        },
+        {
+          "id": "c",
+          "label": "3 × 49"
+        },
+        {
+          "id": "d",
+          "label": "172 − 25"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 147; «150 × 1» equivale a 150."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 137 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,137 km"
+        },
+        {
+          "id": "b",
+          "label": "1370 cm"
+        },
+        {
+          "id": "c",
+          "label": "13700 cm"
+        },
+        {
+          "id": "d",
+          "label": "137000 mm"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "1370 cm no equivale a 137 metros; representa 13,7 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un anfibio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "fagot"
+        },
+        {
+          "id": "b",
+          "label": "tritón"
+        },
+        {
+          "id": "c",
+          "label": "ajolote"
+        },
+        {
+          "id": "d",
+          "label": "sapo"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«fagot» no es anfibio; las otras tres sí."
+    }
+  ]
+}

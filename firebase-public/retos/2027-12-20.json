@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-20",
+  "number": 423,
+  "title": "Reto Exprés #423",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "nos"
+        },
+        {
+          "id": "b",
+          "label": "cercano"
+        },
+        {
+          "id": "c",
+          "label": "pesado"
+        },
+        {
+          "id": "d",
+          "label": "firme"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«nos» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Astaná"
+        },
+        {
+          "id": "b",
+          "label": "Odesa"
+        },
+        {
+          "id": "c",
+          "label": "Helsinki"
+        },
+        {
+          "id": "d",
+          "label": "San Marino"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Odesa no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 109?",
+      "options": [
+        {
+          "id": "a",
+          "label": "112 − 3"
+        },
+        {
+          "id": "b",
+          "label": "112 × 1"
+        },
+        {
+          "id": "c",
+          "label": "654 ÷ 6"
+        },
+        {
+          "id": "d",
+          "label": "109 × 1"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 109; «112 × 1» equivale a 112."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 126 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "126000 g"
+        },
+        {
+          "id": "b",
+          "label": "1260 hg"
+        },
+        {
+          "id": "c",
+          "label": "12600 dag"
+        },
+        {
+          "id": "d",
+          "label": "12600 g"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "12600 g no equivale a 126 kilogramos; representa 12,6 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de percusión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "castañuelas"
+        },
+        {
+          "id": "b",
+          "label": "pandereta"
+        },
+        {
+          "id": "c",
+          "label": "sardina"
+        },
+        {
+          "id": "d",
+          "label": "bombo"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«sardina» no es instrumento de percusión; las otras tres sí."
+    }
+  ]
+}

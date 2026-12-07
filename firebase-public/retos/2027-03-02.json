@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-02",
+  "number": 130,
+  "title": "Reto Exprés #130",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "responder"
+        },
+        {
+          "id": "b",
+          "label": "también"
+        },
+        {
+          "id": "c",
+          "label": "debajo"
+        },
+        {
+          "id": "d",
+          "label": "bastante"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«responder» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Biskek"
+        },
+        {
+          "id": "b",
+          "label": "Katmandú"
+        },
+        {
+          "id": "c",
+          "label": "Bombay"
+        },
+        {
+          "id": "d",
+          "label": "Vaduz"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Bombay no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 87?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3 × 29"
+        },
+        {
+          "id": "b",
+          "label": "86 × 1"
+        },
+        {
+          "id": "c",
+          "label": "94 − 7"
+        },
+        {
+          "id": "d",
+          "label": "15 + 72"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 87; «86 × 1» equivale a 86."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 2 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2000 mm"
+        },
+        {
+          "id": "b",
+          "label": "20 cm"
+        },
+        {
+          "id": "c",
+          "label": "0,002 km"
+        },
+        {
+          "id": "d",
+          "label": "200 cm"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "20 cm no equivale a 2 metros; representa 0,2 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "flauta"
+        },
+        {
+          "id": "b",
+          "label": "aluminio"
+        },
+        {
+          "id": "c",
+          "label": "zinc"
+        },
+        {
+          "id": "d",
+          "label": "cobre"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«flauta» no es metal; las otras tres sí."
+    }
+  ]
+}

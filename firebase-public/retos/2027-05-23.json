@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-23",
+  "number": 212,
+  "title": "Reto Exprés #212",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "formar"
+        },
+        {
+          "id": "b",
+          "label": "con"
+        },
+        {
+          "id": "c",
+          "label": "pagar"
+        },
+        {
+          "id": "d",
+          "label": "jugar"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«con» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Leópolis"
+        },
+        {
+          "id": "b",
+          "label": "Ámsterdam"
+        },
+        {
+          "id": "c",
+          "label": "Kigali"
+        },
+        {
+          "id": "d",
+          "label": "Vaduz"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Leópolis no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 161?",
+      "options": [
+        {
+          "id": "a",
+          "label": "159 × 1"
+        },
+        {
+          "id": "b",
+          "label": "7 × 23"
+        },
+        {
+          "id": "c",
+          "label": "172 − 11"
+        },
+        {
+          "id": "d",
+          "label": "189 − 28"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 161; «159 × 1» equivale a 159."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 185 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "18500 ml"
+        },
+        {
+          "id": "b",
+          "label": "185000 ml"
+        },
+        {
+          "id": "c",
+          "label": "1850 dl"
+        },
+        {
+          "id": "d",
+          "label": "18500 cl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "18500 ml no equivale a 185 litros; representa 18,5 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un mamífero?",
+      "options": [
+        {
+          "id": "a",
+          "label": "armónica"
+        },
+        {
+          "id": "b",
+          "label": "oso"
+        },
+        {
+          "id": "c",
+          "label": "castor"
+        },
+        {
+          "id": "d",
+          "label": "gato"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«armónica» no es mamífero; las otras tres sí."
+    }
+  ]
+}

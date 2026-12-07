@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-11-15",
+  "number": 388,
+  "title": "Reto Exprés #388",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "encima"
+        },
+        {
+          "id": "b",
+          "label": "mañana"
+        },
+        {
+          "id": "c",
+          "label": "ayer"
+        },
+        {
+          "id": "d",
+          "label": "balcón"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«balcón» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cuenca"
+        },
+        {
+          "id": "b",
+          "label": "Conakri"
+        },
+        {
+          "id": "c",
+          "label": "Dushanbé"
+        },
+        {
+          "id": "d",
+          "label": "Lima"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Cuenca no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 25?",
+      "options": [
+        {
+          "id": "a",
+          "label": "27 − 2"
+        },
+        {
+          "id": "b",
+          "label": "28 × 1"
+        },
+        {
+          "id": "c",
+          "label": "11 + 14"
+        },
+        {
+          "id": "d",
+          "label": "1 + 24"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 25; «28 × 1» equivale a 28."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 122 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1220 dl"
+        },
+        {
+          "id": "b",
+          "label": "12200 ml"
+        },
+        {
+          "id": "c",
+          "label": "12200 cl"
+        },
+        {
+          "id": "d",
+          "label": "122000 ml"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "12200 ml no equivale a 122 litros; representa 12,2 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de percusión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "castañuelas"
+        },
+        {
+          "id": "b",
+          "label": "flauta"
+        },
+        {
+          "id": "c",
+          "label": "xilófono"
+        },
+        {
+          "id": "d",
+          "label": "timbal"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«flauta» no es instrumento de percusión; las otras tres sí."
+    }
+  ]
+}

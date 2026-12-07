@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-12",
+  "number": 415,
+  "title": "Reto Exprés #415",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "montaña"
+        },
+        {
+          "id": "b",
+          "label": "ante"
+        },
+        {
+          "id": "c",
+          "label": "desde"
+        },
+        {
+          "id": "d",
+          "label": "tras"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«montaña» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Karachi"
+        },
+        {
+          "id": "b",
+          "label": "Oslo"
+        },
+        {
+          "id": "c",
+          "label": "Santiago"
+        },
+        {
+          "id": "d",
+          "label": "Tegucigalpa"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Karachi no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 80?",
+      "options": [
+        {
+          "id": "a",
+          "label": "24 + 56"
+        },
+        {
+          "id": "b",
+          "label": "480 ÷ 6"
+        },
+        {
+          "id": "c",
+          "label": "79 × 1"
+        },
+        {
+          "id": "d",
+          "label": "160 ÷ 2"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 80; «79 × 1» equivale a 79."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 35 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "35 × 60 minutos"
+        },
+        {
+          "id": "b",
+          "label": "3500 minutos"
+        },
+        {
+          "id": "c",
+          "label": "126000 segundos"
+        },
+        {
+          "id": "d",
+          "label": "2100 minutos"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "3500 minutos no equivale a 35 horas; representa 58,333333333333336 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un mamífero?",
+      "options": [
+        {
+          "id": "a",
+          "label": "violonchelo"
+        },
+        {
+          "id": "b",
+          "label": "perro"
+        },
+        {
+          "id": "c",
+          "label": "canguro"
+        },
+        {
+          "id": "d",
+          "label": "elefante"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«violonchelo» no es mamífero; las otras tres sí."
+    }
+  ]
+}

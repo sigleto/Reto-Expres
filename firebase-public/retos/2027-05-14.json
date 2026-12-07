@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-14",
+  "number": 203,
+  "title": "Reto Exprés #203",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "desde"
+        },
+        {
+          "id": "b",
+          "label": "con"
+        },
+        {
+          "id": "c",
+          "label": "mediante"
+        },
+        {
+          "id": "d",
+          "label": "nosotros"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«nosotros» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Belmopán"
+        },
+        {
+          "id": "b",
+          "label": "Manama"
+        },
+        {
+          "id": "c",
+          "label": "Lusaka"
+        },
+        {
+          "id": "d",
+          "label": "Vancouver"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Vancouver no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 68?",
+      "options": [
+        {
+          "id": "a",
+          "label": "87 − 19"
+        },
+        {
+          "id": "b",
+          "label": "136 ÷ 2"
+        },
+        {
+          "id": "c",
+          "label": "66 × 1"
+        },
+        {
+          "id": "d",
+          "label": "16 + 52"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 68; «66 × 1» equivale a 66."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 33 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "330 hg"
+        },
+        {
+          "id": "b",
+          "label": "3300 dag"
+        },
+        {
+          "id": "c",
+          "label": "33000 g"
+        },
+        {
+          "id": "d",
+          "label": "3300 g"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "3300 g no equivale a 33 kilogramos; representa 3,3 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tuba"
+        },
+        {
+          "id": "b",
+          "label": "fagot"
+        },
+        {
+          "id": "c",
+          "label": "búho"
+        },
+        {
+          "id": "d",
+          "label": "armónica"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«búho» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

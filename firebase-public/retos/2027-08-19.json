@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-19",
+  "number": 300,
+  "title": "Reto Exprés #300",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "estudiar"
+        },
+        {
+          "id": "b",
+          "label": "pues"
+        },
+        {
+          "id": "c",
+          "label": "porque"
+        },
+        {
+          "id": "d",
+          "label": "pero"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«estudiar» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Argel"
+        },
+        {
+          "id": "b",
+          "label": "Hamburgo"
+        },
+        {
+          "id": "c",
+          "label": "Vaduz"
+        },
+        {
+          "id": "d",
+          "label": "El Cairo"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Hamburgo no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 120?",
+      "options": [
+        {
+          "id": "a",
+          "label": "134 − 14"
+        },
+        {
+          "id": "b",
+          "label": "119 × 1"
+        },
+        {
+          "id": "c",
+          "label": "8 × 15"
+        },
+        {
+          "id": "d",
+          "label": "28 + 92"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 120; «119 × 1» equivale a 119."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 48 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "48000 g"
+        },
+        {
+          "id": "b",
+          "label": "4800 dag"
+        },
+        {
+          "id": "c",
+          "label": "4800 g"
+        },
+        {
+          "id": "d",
+          "label": "480 hg"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "4800 g no equivale a 48 kilogramos; representa 4,8 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "golondrina"
+        },
+        {
+          "id": "b",
+          "label": "pelícano"
+        },
+        {
+          "id": "c",
+          "label": "pingüino"
+        },
+        {
+          "id": "d",
+          "label": "Asia"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Asia» no es ave; las otras tres sí."
+    }
+  ]
+}

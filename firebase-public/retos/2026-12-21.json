@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no está en plural?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mesas"
+        },
+        {
+          "id": "b",
+          "label": "barcos"
+        },
+        {
+          "id": "c",
+          "label": "canciones"
+        },
+        {
+          "id": "d",
+          "label": "nube"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Nube» está en singular; las otras palabras están en plural."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son estrechos. ¿Cuál es un mar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Adriático"
+        },
+        {
+          "id": "b",
+          "label": "Gibraltar"
+        },
+        {
+          "id": "c",
+          "label": "Bósforo"
+        },
+        {
+          "id": "d",
+          "label": "Ormuz"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "El Adriático es un mar; Gibraltar, Bósforo y Ormuz son estrechos."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es múltiplo de siete?",
+      "options": [
+        {
+          "id": "a",
+          "label": "14"
+        },
+        {
+          "id": "b",
+          "label": "32"
+        },
+        {
+          "id": "c",
+          "label": "21"
+        },
+        {
+          "id": "d",
+          "label": "35"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "32 no es divisible entre siete; los otros números sí son múltiplos."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre el refrigerador es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tapar las sobras"
+        },
+        {
+          "id": "b",
+          "label": "Separar crudo y listo"
+        },
+        {
+          "id": "c",
+          "label": "Poner carne cruda sobre comida lista"
+        },
+        {
+          "id": "d",
+          "label": "Mantenerlo frío"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "La carne cruda debe guardarse debajo para evitar goteos sobre comida lista."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no mide el tiempo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Reloj"
+        },
+        {
+          "id": "b",
+          "label": "Reloj de sol"
+        },
+        {
+          "id": "c",
+          "label": "Reloj de arena"
+        },
+        {
+          "id": "d",
+          "label": "Microscopio"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "El microscopio amplía objetos; los otros instrumentos indican el paso del tiempo."
+    }
+  ],
+  "challengeId": "2026-12-21",
+  "number": 59,
+  "title": "Reto Exprés #059"
+}

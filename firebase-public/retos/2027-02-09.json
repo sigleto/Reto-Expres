@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-02-09",
+  "number": 109,
+  "title": "Reto Exprés #109",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tren"
+        },
+        {
+          "id": "b",
+          "label": "teclado"
+        },
+        {
+          "id": "c",
+          "label": "porque"
+        },
+        {
+          "id": "d",
+          "label": "familia"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«porque» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Dushanbé"
+        },
+        {
+          "id": "b",
+          "label": "Asmara"
+        },
+        {
+          "id": "c",
+          "label": "Porto Novo"
+        },
+        {
+          "id": "d",
+          "label": "Lyon"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Lyon no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 45?",
+      "options": [
+        {
+          "id": "a",
+          "label": "225 ÷ 5"
+        },
+        {
+          "id": "b",
+          "label": "48 × 1"
+        },
+        {
+          "id": "c",
+          "label": "72 − 27"
+        },
+        {
+          "id": "d",
+          "label": "47 − 2"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 45; «48 × 1» equivale a 48."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 200 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "20000 g"
+        },
+        {
+          "id": "b",
+          "label": "200000 g"
+        },
+        {
+          "id": "c",
+          "label": "20000 dag"
+        },
+        {
+          "id": "d",
+          "label": "2000 hg"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "20000 g no equivale a 200 kilogramos; representa 20,0 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "caballito de mar"
+        },
+        {
+          "id": "b",
+          "label": "oboe"
+        },
+        {
+          "id": "c",
+          "label": "trompeta"
+        },
+        {
+          "id": "d",
+          "label": "tuba"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«caballito de mar» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

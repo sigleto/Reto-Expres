@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-28",
+  "number": 248,
+  "title": "Reto Exprés #248",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "seguir"
+        },
+        {
+          "id": "b",
+          "label": "elegir"
+        },
+        {
+          "id": "c",
+          "label": "bien"
+        },
+        {
+          "id": "d",
+          "label": "reunir"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«bien» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Beirut"
+        },
+        {
+          "id": "b",
+          "label": "Yokohama"
+        },
+        {
+          "id": "c",
+          "label": "Tiflis"
+        },
+        {
+          "id": "d",
+          "label": "Kiev"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Yokohama no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 162?",
+      "options": [
+        {
+          "id": "a",
+          "label": "486 ÷ 3"
+        },
+        {
+          "id": "b",
+          "label": "161 × 1"
+        },
+        {
+          "id": "c",
+          "label": "1296 ÷ 8"
+        },
+        {
+          "id": "d",
+          "label": "3 × 54"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 162; «161 × 1» equivale a 161."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 150 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "150000 g"
+        },
+        {
+          "id": "b",
+          "label": "15000 g"
+        },
+        {
+          "id": "c",
+          "label": "1500 hg"
+        },
+        {
+          "id": "d",
+          "label": "15000 dag"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "15000 g no equivale a 150 kilogramos; representa 15,0 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Europa"
+        },
+        {
+          "id": "b",
+          "label": "Antártida"
+        },
+        {
+          "id": "c",
+          "label": "Oceanía"
+        },
+        {
+          "id": "d",
+          "label": "armónica"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«armónica» no es continente; las otras tres sí."
+    }
+  ]
+}

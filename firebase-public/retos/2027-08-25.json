@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-25",
+  "number": 306,
+  "title": "Reto Exprés #306",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "pensar"
+        },
+        {
+          "id": "b",
+          "label": "producir"
+        },
+        {
+          "id": "c",
+          "label": "oscuro"
+        },
+        {
+          "id": "d",
+          "label": "decidir"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«oscuro» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bangkok"
+        },
+        {
+          "id": "b",
+          "label": "Podgorica"
+        },
+        {
+          "id": "c",
+          "label": "Lomé"
+        },
+        {
+          "id": "d",
+          "label": "Génova"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Génova no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 31?",
+      "options": [
+        {
+          "id": "a",
+          "label": "30 × 1"
+        },
+        {
+          "id": "b",
+          "label": "47 − 16"
+        },
+        {
+          "id": "c",
+          "label": "15 + 16"
+        },
+        {
+          "id": "d",
+          "label": "60 − 29"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 31; «30 × 1» equivale a 30."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 120 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "12000 dag"
+        },
+        {
+          "id": "b",
+          "label": "120000 g"
+        },
+        {
+          "id": "c",
+          "label": "12000 g"
+        },
+        {
+          "id": "d",
+          "label": "1200 hg"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "12000 g no equivale a 120 kilogramos; representa 12,0 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tiburón"
+        },
+        {
+          "id": "b",
+          "label": "guitarra"
+        },
+        {
+          "id": "c",
+          "label": "atún"
+        },
+        {
+          "id": "d",
+          "label": "caballito de mar"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«guitarra» no es pez; las otras tres sí."
+    }
+  ]
+}

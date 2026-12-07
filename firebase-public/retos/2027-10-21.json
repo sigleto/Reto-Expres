@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-21",
+  "number": 363,
+  "title": "Reto Exprés #363",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "decir"
+        },
+        {
+          "id": "b",
+          "label": "ordenar"
+        },
+        {
+          "id": "c",
+          "label": "hablar"
+        },
+        {
+          "id": "d",
+          "label": "cocina"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«cocina» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kano"
+        },
+        {
+          "id": "b",
+          "label": "Berna"
+        },
+        {
+          "id": "c",
+          "label": "Luxemburgo"
+        },
+        {
+          "id": "d",
+          "label": "Reikiavik"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Kano no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 142?",
+      "options": [
+        {
+          "id": "a",
+          "label": "155 − 13"
+        },
+        {
+          "id": "b",
+          "label": "145 × 1"
+        },
+        {
+          "id": "c",
+          "label": "852 ÷ 6"
+        },
+        {
+          "id": "d",
+          "label": "2 × 71"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 142; «145 × 1» equivale a 145."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 169 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "10140 minutos"
+        },
+        {
+          "id": "b",
+          "label": "608400 segundos"
+        },
+        {
+          "id": "c",
+          "label": "169 × 60 minutos"
+        },
+        {
+          "id": "d",
+          "label": "16900 minutos"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "16900 minutos no equivale a 169 horas; representa 281,6666666666667 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "salmón"
+        },
+        {
+          "id": "b",
+          "label": "trucha"
+        },
+        {
+          "id": "c",
+          "label": "marimba"
+        },
+        {
+          "id": "d",
+          "label": "mero"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«marimba» no es pez; las otras tres sí."
+    }
+  ]
+}

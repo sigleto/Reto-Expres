@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-05",
+  "number": 347,
+  "title": "Reto Exprés #347",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "aquí"
+        },
+        {
+          "id": "b",
+          "label": "dentro"
+        },
+        {
+          "id": "c",
+          "label": "fuera"
+        },
+        {
+          "id": "d",
+          "label": "le"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«le» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sarajevo"
+        },
+        {
+          "id": "b",
+          "label": "Tel Aviv"
+        },
+        {
+          "id": "c",
+          "label": "Conakri"
+        },
+        {
+          "id": "d",
+          "label": "Nueva Delhi"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Tel Aviv no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 162?",
+      "options": [
+        {
+          "id": "a",
+          "label": "165 − 3"
+        },
+        {
+          "id": "b",
+          "label": "55 + 107"
+        },
+        {
+          "id": "c",
+          "label": "6 × 27"
+        },
+        {
+          "id": "d",
+          "label": "163 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 162; «163 × 1» equivale a 163."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 170 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,17 km"
+        },
+        {
+          "id": "b",
+          "label": "17000 cm"
+        },
+        {
+          "id": "c",
+          "label": "170000 mm"
+        },
+        {
+          "id": "d",
+          "label": "1700 cm"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "1700 cm no equivale a 170 metros; representa 17,0 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "aluminio"
+        },
+        {
+          "id": "b",
+          "label": "Atlántico"
+        },
+        {
+          "id": "c",
+          "label": "estaño"
+        },
+        {
+          "id": "d",
+          "label": "oro"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Atlántico» no es metal; las otras tres sí."
+    }
+  ]
+}

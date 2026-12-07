@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-20",
+  "number": 89,
+  "title": "Reto Exprés #089",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "seguir"
+        },
+        {
+          "id": "b",
+          "label": "yo"
+        },
+        {
+          "id": "c",
+          "label": "reunir"
+        },
+        {
+          "id": "d",
+          "label": "sonreír"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«yo» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Phuket"
+        },
+        {
+          "id": "b",
+          "label": "Santiago"
+        },
+        {
+          "id": "c",
+          "label": "Asmara"
+        },
+        {
+          "id": "d",
+          "label": "Monrovia"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Phuket no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 63?",
+      "options": [
+        {
+          "id": "a",
+          "label": "9 × 7"
+        },
+        {
+          "id": "b",
+          "label": "68 − 5"
+        },
+        {
+          "id": "c",
+          "label": "64 × 1"
+        },
+        {
+          "id": "d",
+          "label": "7 + 56"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 63; «64 × 1» equivale a 64."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 192 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,192 km"
+        },
+        {
+          "id": "b",
+          "label": "1920 cm"
+        },
+        {
+          "id": "c",
+          "label": "192000 mm"
+        },
+        {
+          "id": "d",
+          "label": "19200 cm"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "1920 cm no equivale a 192 metros; representa 19,2 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "iguana"
+        },
+        {
+          "id": "b",
+          "label": "estaño"
+        },
+        {
+          "id": "c",
+          "label": "plata"
+        },
+        {
+          "id": "d",
+          "label": "níquel"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«iguana» no es metal; las otras tres sí."
+    }
+  ]
+}

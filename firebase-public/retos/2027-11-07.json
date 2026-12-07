@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-11-07",
+  "number": 380,
+  "title": "Reto Exprés #380",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "teléfono"
+        },
+        {
+          "id": "b",
+          "label": "me"
+        },
+        {
+          "id": "c",
+          "label": "balcón"
+        },
+        {
+          "id": "d",
+          "label": "bicicleta"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«me» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ereván"
+        },
+        {
+          "id": "b",
+          "label": "Yakarta"
+        },
+        {
+          "id": "c",
+          "label": "Kabul"
+        },
+        {
+          "id": "d",
+          "label": "Turín"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Turín no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 135?",
+      "options": [
+        {
+          "id": "a",
+          "label": "143 − 8"
+        },
+        {
+          "id": "b",
+          "label": "137 × 1"
+        },
+        {
+          "id": "c",
+          "label": "158 − 23"
+        },
+        {
+          "id": "d",
+          "label": "9 × 15"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 135; «137 × 1» equivale a 137."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 84 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8400 dag"
+        },
+        {
+          "id": "b",
+          "label": "84000 g"
+        },
+        {
+          "id": "c",
+          "label": "8400 g"
+        },
+        {
+          "id": "d",
+          "label": "840 hg"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "8400 g no equivale a 84 kilogramos; representa 8,4 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un reptil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "iguana"
+        },
+        {
+          "id": "b",
+          "label": "cocodrilo"
+        },
+        {
+          "id": "c",
+          "label": "serpiente"
+        },
+        {
+          "id": "d",
+          "label": "Antártida"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Antártida» no es reptil; las otras tres sí."
+    }
+  ]
+}

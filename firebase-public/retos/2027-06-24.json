@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-24",
+  "number": 244,
+  "title": "Reto Exprés #244",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "dulce"
+        },
+        {
+          "id": "b",
+          "label": "maravilloso"
+        },
+        {
+          "id": "c",
+          "label": "curioso"
+        },
+        {
+          "id": "d",
+          "label": "hasta"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«hasta» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Budapest"
+        },
+        {
+          "id": "b",
+          "label": "Podgorica"
+        },
+        {
+          "id": "c",
+          "label": "Bratislava"
+        },
+        {
+          "id": "d",
+          "label": "Granada"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Granada no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 129?",
+      "options": [
+        {
+          "id": "a",
+          "label": "132 × 1"
+        },
+        {
+          "id": "b",
+          "label": "774 ÷ 6"
+        },
+        {
+          "id": "c",
+          "label": "135 − 6"
+        },
+        {
+          "id": "d",
+          "label": "156 − 27"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 129; «132 × 1» equivale a 132."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 199 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1990 cm"
+        },
+        {
+          "id": "b",
+          "label": "19900 cm"
+        },
+        {
+          "id": "c",
+          "label": "199000 mm"
+        },
+        {
+          "id": "d",
+          "label": "0,199 km"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "1990 cm no equivale a 199 metros; representa 19,9 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "trucha"
+        },
+        {
+          "id": "b",
+          "label": "titanio"
+        },
+        {
+          "id": "c",
+          "label": "atún"
+        },
+        {
+          "id": "d",
+          "label": "caballito de mar"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«titanio» no es pez; las otras tres sí."
+    }
+  ]
+}

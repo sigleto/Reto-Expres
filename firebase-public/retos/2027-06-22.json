@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-22",
+  "number": 242,
+  "title": "Reto Exprés #242",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "en"
+        },
+        {
+          "id": "b",
+          "label": "sobre"
+        },
+        {
+          "id": "c",
+          "label": "mediante"
+        },
+        {
+          "id": "d",
+          "label": "cuando"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«cuando» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Dakar"
+        },
+        {
+          "id": "b",
+          "label": "Mónaco"
+        },
+        {
+          "id": "c",
+          "label": "Incheon"
+        },
+        {
+          "id": "d",
+          "label": "Brasilia"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Incheon no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 50?",
+      "options": [
+        {
+          "id": "a",
+          "label": "10 + 40"
+        },
+        {
+          "id": "b",
+          "label": "19 + 31"
+        },
+        {
+          "id": "c",
+          "label": "54 − 4"
+        },
+        {
+          "id": "d",
+          "label": "53 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 50; «53 × 1» equivale a 53."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 36 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3600 cm"
+        },
+        {
+          "id": "b",
+          "label": "0,036 km"
+        },
+        {
+          "id": "c",
+          "label": "36000 mm"
+        },
+        {
+          "id": "d",
+          "label": "360 cm"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "360 cm no equivale a 36 metros; representa 3,6 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un océano?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ártico"
+        },
+        {
+          "id": "b",
+          "label": "Antártico"
+        },
+        {
+          "id": "c",
+          "label": "tiburón"
+        },
+        {
+          "id": "d",
+          "label": "Pacífico"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«tiburón» no es océano; las otras tres sí."
+    }
+  ]
+}

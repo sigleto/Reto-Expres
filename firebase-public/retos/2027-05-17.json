@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-17",
+  "number": 206,
+  "title": "Reto Exprés #206",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "os"
+        },
+        {
+          "id": "b",
+          "label": "contra"
+        },
+        {
+          "id": "c",
+          "label": "usted"
+        },
+        {
+          "id": "d",
+          "label": "nos"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«contra» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Biskek"
+        },
+        {
+          "id": "b",
+          "label": "Los Ángeles"
+        },
+        {
+          "id": "c",
+          "label": "Georgetown"
+        },
+        {
+          "id": "d",
+          "label": "Ankara"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Los Ángeles no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 57?",
+      "options": [
+        {
+          "id": "a",
+          "label": "54 × 1"
+        },
+        {
+          "id": "b",
+          "label": "3 × 19"
+        },
+        {
+          "id": "c",
+          "label": "12 + 45"
+        },
+        {
+          "id": "d",
+          "label": "22 + 35"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 57; «54 × 1» equivale a 54."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 75 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "7500 g"
+        },
+        {
+          "id": "b",
+          "label": "7500 dag"
+        },
+        {
+          "id": "c",
+          "label": "75000 g"
+        },
+        {
+          "id": "d",
+          "label": "750 hg"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "7500 g no equivale a 75 kilogramos; representa 7,5 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Antártida"
+        },
+        {
+          "id": "b",
+          "label": "caimán"
+        },
+        {
+          "id": "c",
+          "label": "América"
+        },
+        {
+          "id": "d",
+          "label": "Oceanía"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«caimán» no es continente; las otras tres sí."
+    }
+  ]
+}

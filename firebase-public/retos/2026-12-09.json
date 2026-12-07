@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no está en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "correr"
+        },
+        {
+          "id": "b",
+          "label": "saltar"
+        },
+        {
+          "id": "c",
+          "label": "dormir"
+        },
+        {
+          "id": "d",
+          "label": "cansado"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Cansado» es un adjetivo; los otros tres son infinitivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son países sudamericanos. ¿Cuál queda fuera?",
+      "options": [
+        {
+          "id": "a",
+          "label": "México"
+        },
+        {
+          "id": "b",
+          "label": "Colombia"
+        },
+        {
+          "id": "c",
+          "label": "Chile"
+        },
+        {
+          "id": "d",
+          "label": "Perú"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "México está en América del Norte; los otros países están en Sudamérica."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es un número par?",
+      "options": [
+        {
+          "id": "a",
+          "label": "12"
+        },
+        {
+          "id": "b",
+          "label": "15"
+        },
+        {
+          "id": "c",
+          "label": "24"
+        },
+        {
+          "id": "d",
+          "label": "40"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "15 es impar; los otros tres números son pares."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre las sobras es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Refrigerarlas pronto"
+        },
+        {
+          "id": "b",
+          "label": "Usar recipientes bajos"
+        },
+        {
+          "id": "c",
+          "label": "Dejar la olla seis horas fuera es seguro"
+        },
+        {
+          "id": "d",
+          "label": "Mantener la nevera fría"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las sobras perecederas no deben quedarse horas a temperatura ambiente."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no produce luz propia?",
+      "options": [
+        {
+          "id": "a",
+          "label": "El Sol"
+        },
+        {
+          "id": "b",
+          "label": "Sirio"
+        },
+        {
+          "id": "c",
+          "label": "Una vela encendida"
+        },
+        {
+          "id": "d",
+          "label": "La Luna"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "La Luna refleja luz solar; no produce luz propia como una estrella o llama."
+    }
+  ],
+  "challengeId": "2026-12-09",
+  "number": 47,
+  "title": "Reto Exprés #047"
+}

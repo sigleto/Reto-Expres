@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-09-16",
+  "number": 328,
+  "title": "Reto Exprés #328",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mientras"
+        },
+        {
+          "id": "b",
+          "label": "fuera"
+        },
+        {
+          "id": "c",
+          "label": "mal"
+        },
+        {
+          "id": "d",
+          "label": "enfrente"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«mientras» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Yokohama"
+        },
+        {
+          "id": "b",
+          "label": "Islamabad"
+        },
+        {
+          "id": "c",
+          "label": "Lima"
+        },
+        {
+          "id": "d",
+          "label": "Skopie"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Yokohama no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 144?",
+      "options": [
+        {
+          "id": "a",
+          "label": "155 − 11"
+        },
+        {
+          "id": "b",
+          "label": "147 × 1"
+        },
+        {
+          "id": "c",
+          "label": "48 + 96"
+        },
+        {
+          "id": "d",
+          "label": "1440 ÷ 10"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 144; «147 × 1» equivale a 147."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 152 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1520 hg"
+        },
+        {
+          "id": "b",
+          "label": "15200 dag"
+        },
+        {
+          "id": "c",
+          "label": "152000 g"
+        },
+        {
+          "id": "d",
+          "label": "15200 g"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "15200 g no equivale a 152 kilogramos; representa 15,2 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mandolina"
+        },
+        {
+          "id": "b",
+          "label": "laúd"
+        },
+        {
+          "id": "c",
+          "label": "ukelele"
+        },
+        {
+          "id": "d",
+          "label": "ballena"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«ballena» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

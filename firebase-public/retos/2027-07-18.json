@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-18",
+  "number": 268,
+  "title": "Reto Exprés #268",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ella"
+        },
+        {
+          "id": "b",
+          "label": "cercano"
+        },
+        {
+          "id": "c",
+          "label": "silencioso"
+        },
+        {
+          "id": "d",
+          "label": "flexible"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«ella» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Seúl"
+        },
+        {
+          "id": "b",
+          "label": "Luanda"
+        },
+        {
+          "id": "c",
+          "label": "Madrid"
+        },
+        {
+          "id": "d",
+          "label": "Gjirokastra"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Gjirokastra no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 148?",
+      "options": [
+        {
+          "id": "a",
+          "label": "177 − 29"
+        },
+        {
+          "id": "b",
+          "label": "156 − 8"
+        },
+        {
+          "id": "c",
+          "label": "149 × 1"
+        },
+        {
+          "id": "d",
+          "label": "4 × 37"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 148; «149 × 1» equivale a 149."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 39 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3900 cl"
+        },
+        {
+          "id": "b",
+          "label": "39000 ml"
+        },
+        {
+          "id": "c",
+          "label": "3900 ml"
+        },
+        {
+          "id": "d",
+          "label": "390 dl"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "3900 ml no equivale a 39 litros; representa 3,9 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Oceanía"
+        },
+        {
+          "id": "b",
+          "label": "Asia"
+        },
+        {
+          "id": "c",
+          "label": "África"
+        },
+        {
+          "id": "d",
+          "label": "plata"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«plata» no es continente; las otras tres sí."
+    }
+  ]
+}

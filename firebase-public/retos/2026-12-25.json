@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no está en singular?",
+      "options": [
+        {
+          "id": "a",
+          "label": "flor"
+        },
+        {
+          "id": "b",
+          "label": "papel"
+        },
+        {
+          "id": "c",
+          "label": "reloj"
+        },
+        {
+          "id": "d",
+          "label": "mujeres"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Mujeres» está en plural; las otras tres palabras están en singular."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres países tienen costa atlántica. ¿Cuál no tiene mar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Suiza"
+        },
+        {
+          "id": "b",
+          "label": "Portugal"
+        },
+        {
+          "id": "c",
+          "label": "Marruecos"
+        },
+        {
+          "id": "d",
+          "label": "España"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Suiza no tiene costa; Portugal, Marruecos y España sí tienen costa atlántica."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no equivale a un tercio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2/6"
+        },
+        {
+          "id": "b",
+          "label": "2/5"
+        },
+        {
+          "id": "c",
+          "label": "3/9"
+        },
+        {
+          "id": "d",
+          "label": "4/12"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "2/5 equivale a 0,4; las otras fracciones se simplifican a un tercio."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre una quemadura leve es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Enfriar con agua corriente"
+        },
+        {
+          "id": "b",
+          "label": "Cubrir con material limpio"
+        },
+        {
+          "id": "c",
+          "label": "Aplicar hielo directamente"
+        },
+        {
+          "id": "d",
+          "label": "Retirar anillos no pegados"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "El hielo directo puede lesionar la piel; enfría con agua corriente fresca."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es una constelación?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Orión"
+        },
+        {
+          "id": "b",
+          "label": "Osa Mayor"
+        },
+        {
+          "id": "c",
+          "label": "Casiopea"
+        },
+        {
+          "id": "d",
+          "label": "Marte"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Marte es un planeta; Orión, Casiopea y Osa Mayor son constelaciones."
+    }
+  ],
+  "challengeId": "2026-12-25",
+  "number": 63,
+  "title": "Reto Exprés #063"
+}

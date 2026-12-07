@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-20",
+  "number": 362,
+  "title": "Reto Exprés #362",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "contra"
+        },
+        {
+          "id": "b",
+          "label": "para"
+        },
+        {
+          "id": "c",
+          "label": "desde"
+        },
+        {
+          "id": "d",
+          "label": "nos"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«nos» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Timbu"
+        },
+        {
+          "id": "b",
+          "label": "Monrovia"
+        },
+        {
+          "id": "c",
+          "label": "Nuakchot"
+        },
+        {
+          "id": "d",
+          "label": "Venecia"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Venecia no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 129?",
+      "options": [
+        {
+          "id": "a",
+          "label": "37 + 92"
+        },
+        {
+          "id": "b",
+          "label": "137 − 8"
+        },
+        {
+          "id": "c",
+          "label": "126 × 1"
+        },
+        {
+          "id": "d",
+          "label": "147 − 18"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 129; «126 × 1» equivale a 126."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 44 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "44 × 60 minutos"
+        },
+        {
+          "id": "b",
+          "label": "2640 minutos"
+        },
+        {
+          "id": "c",
+          "label": "4400 minutos"
+        },
+        {
+          "id": "d",
+          "label": "158400 segundos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "4400 minutos no equivale a 44 horas; representa 73,33333333333333 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "águila"
+        },
+        {
+          "id": "b",
+          "label": "paloma"
+        },
+        {
+          "id": "c",
+          "label": "fagot"
+        },
+        {
+          "id": "d",
+          "label": "avestruz"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«fagot» no es ave; las otras tres sí."
+    }
+  ]
+}

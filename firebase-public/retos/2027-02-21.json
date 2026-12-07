@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-02-21",
+  "number": 121,
+  "title": "Reto Exprés #121",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "frío"
+        },
+        {
+          "id": "b",
+          "label": "sencillo"
+        },
+        {
+          "id": "c",
+          "label": "aunque"
+        },
+        {
+          "id": "d",
+          "label": "distinto"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«aunque» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nassau"
+        },
+        {
+          "id": "b",
+          "label": "Hamburgo"
+        },
+        {
+          "id": "c",
+          "label": "Podgorica"
+        },
+        {
+          "id": "d",
+          "label": "Belgrado"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Hamburgo no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 160?",
+      "options": [
+        {
+          "id": "a",
+          "label": "174 − 14"
+        },
+        {
+          "id": "b",
+          "label": "44 + 116"
+        },
+        {
+          "id": "c",
+          "label": "189 − 29"
+        },
+        {
+          "id": "d",
+          "label": "162 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 160; «162 × 1» equivale a 162."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 171 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1710 dl"
+        },
+        {
+          "id": "b",
+          "label": "171000 ml"
+        },
+        {
+          "id": "c",
+          "label": "17100 cl"
+        },
+        {
+          "id": "d",
+          "label": "17100 ml"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "17100 ml no equivale a 171 litros; representa 17,1 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "estaño"
+        },
+        {
+          "id": "b",
+          "label": "zinc"
+        },
+        {
+          "id": "c",
+          "label": "oro"
+        },
+        {
+          "id": "d",
+          "label": "arpa"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«arpa» no es metal; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-12",
+  "number": 81,
+  "title": "Reto Exprés #081",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "nosotros"
+        },
+        {
+          "id": "b",
+          "label": "les"
+        },
+        {
+          "id": "c",
+          "label": "claro"
+        },
+        {
+          "id": "d",
+          "label": "usted"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«claro» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kampala"
+        },
+        {
+          "id": "b",
+          "label": "Brasilia"
+        },
+        {
+          "id": "c",
+          "label": "Luanda"
+        },
+        {
+          "id": "d",
+          "label": "Coruña"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Coruña no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 83?",
+      "options": [
+        {
+          "id": "a",
+          "label": "664 ÷ 8"
+        },
+        {
+          "id": "b",
+          "label": "498 ÷ 6"
+        },
+        {
+          "id": "c",
+          "label": "82 × 1"
+        },
+        {
+          "id": "d",
+          "label": "83 × 1"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 83; «82 × 1» equivale a 82."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 122 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "12200 g"
+        },
+        {
+          "id": "b",
+          "label": "12200 dag"
+        },
+        {
+          "id": "c",
+          "label": "122000 g"
+        },
+        {
+          "id": "d",
+          "label": "1220 hg"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "12200 g no equivale a 122 kilogramos; representa 12,2 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "bacalao"
+        },
+        {
+          "id": "b",
+          "label": "pez payaso"
+        },
+        {
+          "id": "c",
+          "label": "mero"
+        },
+        {
+          "id": "d",
+          "label": "viola"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«viola» no es pez; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-09",
+  "number": 290,
+  "title": "Reto Exprés #290",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "brillante"
+        },
+        {
+          "id": "b",
+          "label": "fácil"
+        },
+        {
+          "id": "c",
+          "label": "feliz"
+        },
+        {
+          "id": "d",
+          "label": "canción"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«canción» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bissau"
+        },
+        {
+          "id": "b",
+          "label": "Dakar"
+        },
+        {
+          "id": "c",
+          "label": "La Paz"
+        },
+        {
+          "id": "d",
+          "label": "Mombasa"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Mombasa no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 17?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2 + 15"
+        },
+        {
+          "id": "b",
+          "label": "23 − 6"
+        },
+        {
+          "id": "c",
+          "label": "20 × 1"
+        },
+        {
+          "id": "d",
+          "label": "7 + 10"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 17; «20 × 1» equivale a 20."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 99 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "990 hg"
+        },
+        {
+          "id": "b",
+          "label": "9900 dag"
+        },
+        {
+          "id": "c",
+          "label": "9900 g"
+        },
+        {
+          "id": "d",
+          "label": "99000 g"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "9900 g no equivale a 99 kilogramos; representa 9,9 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "camaleón"
+        },
+        {
+          "id": "b",
+          "label": "flauta"
+        },
+        {
+          "id": "c",
+          "label": "trombón"
+        },
+        {
+          "id": "d",
+          "label": "trompeta"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«camaleón» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

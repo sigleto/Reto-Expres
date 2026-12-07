@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-22",
+  "number": 425,
+  "title": "Reto Exprés #425",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "querer"
+        },
+        {
+          "id": "b",
+          "label": "o"
+        },
+        {
+          "id": "c",
+          "label": "como"
+        },
+        {
+          "id": "d",
+          "label": "sino"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«querer» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Georgetown"
+        },
+        {
+          "id": "b",
+          "label": "Osaka"
+        },
+        {
+          "id": "c",
+          "label": "Wellington"
+        },
+        {
+          "id": "d",
+          "label": "Washington"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Osaka no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 13?",
+      "options": [
+        {
+          "id": "a",
+          "label": "39 ÷ 3"
+        },
+        {
+          "id": "b",
+          "label": "13 × 1"
+        },
+        {
+          "id": "c",
+          "label": "14 × 1"
+        },
+        {
+          "id": "d",
+          "label": "29 − 16"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 13; «14 × 1» equivale a 14."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 139 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,139 km"
+        },
+        {
+          "id": "b",
+          "label": "13900 cm"
+        },
+        {
+          "id": "c",
+          "label": "139000 mm"
+        },
+        {
+          "id": "d",
+          "label": "1390 cm"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "1390 cm no equivale a 139 metros; representa 13,9 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mero"
+        },
+        {
+          "id": "b",
+          "label": "gecko"
+        },
+        {
+          "id": "c",
+          "label": "atún"
+        },
+        {
+          "id": "d",
+          "label": "pez payaso"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«gecko» no es pez; las otras tres sí."
+    }
+  ]
+}

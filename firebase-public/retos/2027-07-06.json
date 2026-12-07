@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-06",
+  "number": 256,
+  "title": "Reto Exprés #256",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mediante"
+        },
+        {
+          "id": "b",
+          "label": "hacia"
+        },
+        {
+          "id": "c",
+          "label": "pues"
+        },
+        {
+          "id": "d",
+          "label": "tras"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«pues» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Singapur"
+        },
+        {
+          "id": "b",
+          "label": "Génova"
+        },
+        {
+          "id": "c",
+          "label": "Vilna"
+        },
+        {
+          "id": "d",
+          "label": "Nueva Delhi"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Génova no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 102?",
+      "options": [
+        {
+          "id": "a",
+          "label": "99 × 1"
+        },
+        {
+          "id": "b",
+          "label": "6 × 17"
+        },
+        {
+          "id": "c",
+          "label": "1020 ÷ 10"
+        },
+        {
+          "id": "d",
+          "label": "21 + 81"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 102; «99 × 1» equivale a 99."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 45 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "45 × 60 minutos"
+        },
+        {
+          "id": "b",
+          "label": "162000 segundos"
+        },
+        {
+          "id": "c",
+          "label": "2700 minutos"
+        },
+        {
+          "id": "d",
+          "label": "4500 minutos"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "4500 minutos no equivale a 45 horas; representa 75,0 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Saturno"
+        },
+        {
+          "id": "b",
+          "label": "Urano"
+        },
+        {
+          "id": "c",
+          "label": "mero"
+        },
+        {
+          "id": "d",
+          "label": "Tierra"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«mero» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

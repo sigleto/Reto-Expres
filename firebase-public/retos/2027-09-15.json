@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-09-15",
+  "number": 327,
+  "title": "Reto Exprés #327",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "y"
+        },
+        {
+          "id": "b",
+          "label": "pues"
+        },
+        {
+          "id": "c",
+          "label": "ahora"
+        },
+        {
+          "id": "d",
+          "label": "o"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«ahora» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Copenhague"
+        },
+        {
+          "id": "b",
+          "label": "Malé"
+        },
+        {
+          "id": "c",
+          "label": "Tel Aviv"
+        },
+        {
+          "id": "d",
+          "label": "Dakar"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Tel Aviv no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 130?",
+      "options": [
+        {
+          "id": "a",
+          "label": "60 + 70"
+        },
+        {
+          "id": "b",
+          "label": "139 − 9"
+        },
+        {
+          "id": "c",
+          "label": "1 + 129"
+        },
+        {
+          "id": "d",
+          "label": "131 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 130; «131 × 1» equivale a 131."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 189 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,189 km"
+        },
+        {
+          "id": "b",
+          "label": "1890 cm"
+        },
+        {
+          "id": "c",
+          "label": "189000 mm"
+        },
+        {
+          "id": "d",
+          "label": "18900 cm"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "1890 cm no equivale a 189 metros; representa 18,9 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "flauta"
+        },
+        {
+          "id": "b",
+          "label": "trompeta"
+        },
+        {
+          "id": "c",
+          "label": "mandolina"
+        },
+        {
+          "id": "d",
+          "label": "trombón"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«mandolina» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

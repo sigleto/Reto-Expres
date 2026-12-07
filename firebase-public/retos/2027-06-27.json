@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-27",
+  "number": 247,
+  "title": "Reto Exprés #247",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "cabello"
+        },
+        {
+          "id": "b",
+          "label": "la"
+        },
+        {
+          "id": "c",
+          "label": "les"
+        },
+        {
+          "id": "d",
+          "label": "él"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«cabello» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Praga"
+        },
+        {
+          "id": "b",
+          "label": "Managua"
+        },
+        {
+          "id": "c",
+          "label": "Vaduz"
+        },
+        {
+          "id": "d",
+          "label": "São Paulo"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "São Paulo no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 99?",
+      "options": [
+        {
+          "id": "a",
+          "label": "46 + 53"
+        },
+        {
+          "id": "b",
+          "label": "6 + 93"
+        },
+        {
+          "id": "c",
+          "label": "96 × 1"
+        },
+        {
+          "id": "d",
+          "label": "4 + 95"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 99; «96 × 1» equivale a 96."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 62 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "62 × 60 minutos"
+        },
+        {
+          "id": "b",
+          "label": "3720 minutos"
+        },
+        {
+          "id": "c",
+          "label": "223200 segundos"
+        },
+        {
+          "id": "d",
+          "label": "6200 minutos"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "6200 minutos no equivale a 62 horas; representa 103,33333333333333 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "gaviota"
+        },
+        {
+          "id": "b",
+          "label": "avestruz"
+        },
+        {
+          "id": "c",
+          "label": "águila"
+        },
+        {
+          "id": "d",
+          "label": "tiburón"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«tiburón» no es ave; las otras tres sí."
+    }
+  ]
+}

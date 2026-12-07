@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-19",
+  "number": 269,
+  "title": "Reto Exprés #269",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ni"
+        },
+        {
+          "id": "b",
+          "label": "hasta"
+        },
+        {
+          "id": "c",
+          "label": "con"
+        },
+        {
+          "id": "d",
+          "label": "según"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«ni» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "La Valeta"
+        },
+        {
+          "id": "b",
+          "label": "Burdeos"
+        },
+        {
+          "id": "c",
+          "label": "Trípoli"
+        },
+        {
+          "id": "d",
+          "label": "Asmara"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Burdeos no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 40?",
+      "options": [
+        {
+          "id": "a",
+          "label": "160 ÷ 4"
+        },
+        {
+          "id": "b",
+          "label": "44 − 4"
+        },
+        {
+          "id": "c",
+          "label": "14 + 26"
+        },
+        {
+          "id": "d",
+          "label": "42 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 40; «42 × 1» equivale a 42."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 183 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "183000 mm"
+        },
+        {
+          "id": "b",
+          "label": "18300 cm"
+        },
+        {
+          "id": "c",
+          "label": "1830 cm"
+        },
+        {
+          "id": "d",
+          "label": "0,183 km"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "1830 cm no equivale a 183 metros; representa 18,3 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de percusión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "castañuelas"
+        },
+        {
+          "id": "b",
+          "label": "Antártico"
+        },
+        {
+          "id": "c",
+          "label": "timbal"
+        },
+        {
+          "id": "d",
+          "label": "caja"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Antártico» no es instrumento de percusión; las otras tres sí."
+    }
+  ]
+}

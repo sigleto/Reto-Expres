@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-22",
+  "number": 303,
+  "title": "Reto Exprés #303",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "le"
+        },
+        {
+          "id": "b",
+          "label": "desde"
+        },
+        {
+          "id": "c",
+          "label": "ella"
+        },
+        {
+          "id": "d",
+          "label": "se"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«desde» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Conakri"
+        },
+        {
+          "id": "b",
+          "label": "Ámsterdam"
+        },
+        {
+          "id": "c",
+          "label": "Liubliana"
+        },
+        {
+          "id": "d",
+          "label": "Ginebra"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Ginebra no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 24?",
+      "options": [
+        {
+          "id": "a",
+          "label": "31 − 7"
+        },
+        {
+          "id": "b",
+          "label": "2 + 22"
+        },
+        {
+          "id": "c",
+          "label": "21 × 1"
+        },
+        {
+          "id": "d",
+          "label": "2 × 12"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 24; «21 × 1» equivale a 21."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 76 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "76000 mm"
+        },
+        {
+          "id": "b",
+          "label": "760 cm"
+        },
+        {
+          "id": "c",
+          "label": "0,076 km"
+        },
+        {
+          "id": "d",
+          "label": "7600 cm"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "760 cm no equivale a 76 metros; representa 7,6 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de percusión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tambor"
+        },
+        {
+          "id": "b",
+          "label": "triángulo"
+        },
+        {
+          "id": "c",
+          "label": "timbal"
+        },
+        {
+          "id": "d",
+          "label": "Pacífico"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Pacífico» no es instrumento de percusión; las otras tres sí."
+    }
+  ]
+}

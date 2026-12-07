@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-02-20",
+  "number": 120,
+  "title": "Reto Exprés #120",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "porque"
+        },
+        {
+          "id": "b",
+          "label": "ayer"
+        },
+        {
+          "id": "c",
+          "label": "tarde"
+        },
+        {
+          "id": "d",
+          "label": "ahora"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«porque» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Islamabad"
+        },
+        {
+          "id": "b",
+          "label": "Málaga"
+        },
+        {
+          "id": "c",
+          "label": "Berlín"
+        },
+        {
+          "id": "d",
+          "label": "Bangkok"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Málaga no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 167?",
+      "options": [
+        {
+          "id": "a",
+          "label": "191 − 24"
+        },
+        {
+          "id": "b",
+          "label": "179 − 12"
+        },
+        {
+          "id": "c",
+          "label": "172 − 5"
+        },
+        {
+          "id": "d",
+          "label": "165 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 167; «165 × 1» equivale a 165."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 10 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "100 dl"
+        },
+        {
+          "id": "b",
+          "label": "1000 cl"
+        },
+        {
+          "id": "c",
+          "label": "1000 ml"
+        },
+        {
+          "id": "d",
+          "label": "10000 ml"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "1000 ml no equivale a 10 litros; representa 1,0 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "atún"
+        },
+        {
+          "id": "b",
+          "label": "caballito de mar"
+        },
+        {
+          "id": "c",
+          "label": "Asia"
+        },
+        {
+          "id": "d",
+          "label": "trucha"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Asia» no es pez; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-04",
+  "number": 407,
+  "title": "Reto Exprés #407",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "la"
+        },
+        {
+          "id": "b",
+          "label": "nosotras"
+        },
+        {
+          "id": "c",
+          "label": "lo"
+        },
+        {
+          "id": "d",
+          "label": "azul"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«azul» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Accra"
+        },
+        {
+          "id": "b",
+          "label": "Liubliana"
+        },
+        {
+          "id": "c",
+          "label": "Cali"
+        },
+        {
+          "id": "d",
+          "label": "Belmopán"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Cali no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 117?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3 × 39"
+        },
+        {
+          "id": "b",
+          "label": "1170 ÷ 10"
+        },
+        {
+          "id": "c",
+          "label": "115 × 1"
+        },
+        {
+          "id": "d",
+          "label": "19 + 98"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 117; «115 × 1» equivale a 115."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 61 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "6100 dag"
+        },
+        {
+          "id": "b",
+          "label": "6100 g"
+        },
+        {
+          "id": "c",
+          "label": "61000 g"
+        },
+        {
+          "id": "d",
+          "label": "610 hg"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "6100 g no equivale a 61 kilogramos; representa 6,1 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Europa"
+        },
+        {
+          "id": "b",
+          "label": "cisne"
+        },
+        {
+          "id": "c",
+          "label": "pato"
+        },
+        {
+          "id": "d",
+          "label": "paloma"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Europa» no es ave; las otras tres sí."
+    }
+  ]
+}

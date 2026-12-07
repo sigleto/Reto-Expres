@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio de lugar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "aquí"
+        },
+        {
+          "id": "b",
+          "label": "ayer"
+        },
+        {
+          "id": "c",
+          "label": "allí"
+        },
+        {
+          "id": "d",
+          "label": "cerca"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Ayer» indica tiempo; aquí, allí y cerca pueden indicar lugar."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son mares. ¿Cuál es un estrecho?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Báltico"
+        },
+        {
+          "id": "b",
+          "label": "Adriático"
+        },
+        {
+          "id": "c",
+          "label": "Gibraltar"
+        },
+        {
+          "id": "d",
+          "label": "Mediterráneo"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Gibraltar es un estrecho que conecta el Atlántico con el Mediterráneo."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es múltiplo de nueve?",
+      "options": [
+        {
+          "id": "a",
+          "label": "36"
+        },
+        {
+          "id": "b",
+          "label": "54"
+        },
+        {
+          "id": "c",
+          "label": "72"
+        },
+        {
+          "id": "d",
+          "label": "70"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "70 no es divisible entre nueve; los otros números sí."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre incendios es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Volver por objetos"
+        },
+        {
+          "id": "b",
+          "label": "Mantener salidas libres"
+        },
+        {
+          "id": "c",
+          "label": "Probar alarmas de humo"
+        },
+        {
+          "id": "d",
+          "label": "Planear una ruta de salida"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "No vuelvas a entrar en un edificio en llamas para recuperar pertenencias."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no mide el tiempo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Reloj de arena"
+        },
+        {
+          "id": "b",
+          "label": "Barómetro"
+        },
+        {
+          "id": "c",
+          "label": "Cronómetro"
+        },
+        {
+          "id": "d",
+          "label": "Reloj mecánico"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "El barómetro mide presión atmosférica, no tiempo."
+    }
+  ],
+  "challengeId": "2027-01-04",
+  "number": 73,
+  "title": "Reto Exprés #073"
+}

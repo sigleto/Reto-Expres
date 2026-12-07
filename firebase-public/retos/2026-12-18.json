@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál expresión está escrita con error?",
+      "options": [
+        {
+          "id": "a",
+          "label": "de motu propio"
+        },
+        {
+          "id": "b",
+          "label": "a menudo"
+        },
+        {
+          "id": "c",
+          "label": "de repente"
+        },
+        {
+          "id": "d",
+          "label": "a ciencia cierta"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "La forma latina asentada es «motu proprio», sin «de» ni la segunda «o»."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres países limitan con España. ¿Cuál no?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Portugal"
+        },
+        {
+          "id": "b",
+          "label": "Italia"
+        },
+        {
+          "id": "c",
+          "label": "Francia"
+        },
+        {
+          "id": "d",
+          "label": "Andorra"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "España limita por tierra con Portugal, Francia y Andorra, no con Italia."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es un cuadrado perfecto?",
+      "options": [
+        {
+          "id": "a",
+          "label": "4"
+        },
+        {
+          "id": "b",
+          "label": "9"
+        },
+        {
+          "id": "c",
+          "label": "18"
+        },
+        {
+          "id": "d",
+          "label": "16"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "4, 9 y 16 son cuadrados perfectos; 18 no lo es."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre latas abombadas es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Desecharlas sin probar"
+        },
+        {
+          "id": "b",
+          "label": "No confiar solo en el olor"
+        },
+        {
+          "id": "c",
+          "label": "Seguir las indicaciones"
+        },
+        {
+          "id": "d",
+          "label": "Probarlas si parecen normales"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Una lata abombada puede indicar contaminación; no debe probarse su contenido."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es una unidad de tiempo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Metro"
+        },
+        {
+          "id": "b",
+          "label": "Segundo"
+        },
+        {
+          "id": "c",
+          "label": "Minuto"
+        },
+        {
+          "id": "d",
+          "label": "Hora"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "El metro mide longitud; segundo, minuto y hora miden tiempo."
+    }
+  ],
+  "challengeId": "2026-12-18",
+  "number": 56,
+  "title": "Reto Exprés #056"
+}

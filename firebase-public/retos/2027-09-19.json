@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-09-19",
+  "number": 331,
+  "title": "Reto Exprés #331",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "jugar"
+        },
+        {
+          "id": "b",
+          "label": "elegir"
+        },
+        {
+          "id": "c",
+          "label": "mucho"
+        },
+        {
+          "id": "d",
+          "label": "seguir"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«mucho» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Phuket"
+        },
+        {
+          "id": "b",
+          "label": "La Paz"
+        },
+        {
+          "id": "c",
+          "label": "Ankara"
+        },
+        {
+          "id": "d",
+          "label": "Ciudad de México"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Phuket no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 66?",
+      "options": [
+        {
+          "id": "a",
+          "label": "94 − 28"
+        },
+        {
+          "id": "b",
+          "label": "132 ÷ 2"
+        },
+        {
+          "id": "c",
+          "label": "26 + 40"
+        },
+        {
+          "id": "d",
+          "label": "69 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 66; «69 × 1» equivale a 69."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 100 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "1000 dl"
+        },
+        {
+          "id": "b",
+          "label": "10000 ml"
+        },
+        {
+          "id": "c",
+          "label": "100000 ml"
+        },
+        {
+          "id": "d",
+          "label": "10000 cl"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "10000 ml no equivale a 100 litros; representa 10,0 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un océano?",
+      "options": [
+        {
+          "id": "a",
+          "label": "estaño"
+        },
+        {
+          "id": "b",
+          "label": "Antártico"
+        },
+        {
+          "id": "c",
+          "label": "Pacífico"
+        },
+        {
+          "id": "d",
+          "label": "Índico"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«estaño» no es océano; las otras tres sí."
+    }
+  ]
+}

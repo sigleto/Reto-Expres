@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-18",
+  "number": 146,
+  "title": "Reto Exprés #146",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "pequeño"
+        },
+        {
+          "id": "b",
+          "label": "frío"
+        },
+        {
+          "id": "c",
+          "label": "moderno"
+        },
+        {
+          "id": "d",
+          "label": "proteger"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«proteger» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Vancouver"
+        },
+        {
+          "id": "b",
+          "label": "Ámsterdam"
+        },
+        {
+          "id": "c",
+          "label": "Podgorica"
+        },
+        {
+          "id": "d",
+          "label": "Bucarest"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Vancouver no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 168?",
+      "options": [
+        {
+          "id": "a",
+          "label": "504 ÷ 3"
+        },
+        {
+          "id": "b",
+          "label": "171 × 1"
+        },
+        {
+          "id": "c",
+          "label": "4 × 42"
+        },
+        {
+          "id": "d",
+          "label": "7 × 24"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 168; «171 × 1» equivale a 171."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 115 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "11500 minutos"
+        },
+        {
+          "id": "b",
+          "label": "6900 minutos"
+        },
+        {
+          "id": "c",
+          "label": "115 × 60 minutos"
+        },
+        {
+          "id": "d",
+          "label": "414000 segundos"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "11500 minutos no equivale a 115 horas; representa 191,66666666666666 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "estaño"
+        },
+        {
+          "id": "b",
+          "label": "plata"
+        },
+        {
+          "id": "c",
+          "label": "oro"
+        },
+        {
+          "id": "d",
+          "label": "león"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«león» no es metal; las otras tres sí."
+    }
+  ]
+}

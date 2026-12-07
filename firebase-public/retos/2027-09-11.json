@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-09-11",
+  "number": 323,
+  "title": "Reto Exprés #323",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "pero"
+        },
+        {
+          "id": "b",
+          "label": "ellas"
+        },
+        {
+          "id": "c",
+          "label": "cuando"
+        },
+        {
+          "id": "d",
+          "label": "aunque"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«ellas» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bruselas"
+        },
+        {
+          "id": "b",
+          "label": "Lima"
+        },
+        {
+          "id": "c",
+          "label": "Mónaco"
+        },
+        {
+          "id": "d",
+          "label": "Sevilla"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Sevilla no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 153?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3 × 51"
+        },
+        {
+          "id": "b",
+          "label": "1224 ÷ 8"
+        },
+        {
+          "id": "c",
+          "label": "306 ÷ 2"
+        },
+        {
+          "id": "d",
+          "label": "154 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 153; «154 × 1» equivale a 154."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 70 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "7000 g"
+        },
+        {
+          "id": "b",
+          "label": "7000 dag"
+        },
+        {
+          "id": "c",
+          "label": "70000 g"
+        },
+        {
+          "id": "d",
+          "label": "700 hg"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "7000 g no equivale a 70 kilogramos; representa 7,0 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Venus"
+        },
+        {
+          "id": "b",
+          "label": "bacalao"
+        },
+        {
+          "id": "c",
+          "label": "Mercurio"
+        },
+        {
+          "id": "d",
+          "label": "Urano"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«bacalao» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

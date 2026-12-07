@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-03-13",
+  "number": 141,
+  "title": "Reto Exprés #141",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "pagar"
+        },
+        {
+          "id": "b",
+          "label": "caminar"
+        },
+        {
+          "id": "c",
+          "label": "hacer"
+        },
+        {
+          "id": "d",
+          "label": "útil"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«útil» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bombay"
+        },
+        {
+          "id": "b",
+          "label": "Jartum"
+        },
+        {
+          "id": "c",
+          "label": "Conakri"
+        },
+        {
+          "id": "d",
+          "label": "Bissau"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Bombay no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 100?",
+      "options": [
+        {
+          "id": "a",
+          "label": "200 ÷ 2"
+        },
+        {
+          "id": "b",
+          "label": "9 + 91"
+        },
+        {
+          "id": "c",
+          "label": "47 + 53"
+        },
+        {
+          "id": "d",
+          "label": "103 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 100; «103 × 1» equivale a 103."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 49 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "49000 g"
+        },
+        {
+          "id": "b",
+          "label": "4900 g"
+        },
+        {
+          "id": "c",
+          "label": "490 hg"
+        },
+        {
+          "id": "d",
+          "label": "4900 dag"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "4900 g no equivale a 49 kilogramos; representa 4,9 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Venus"
+        },
+        {
+          "id": "b",
+          "label": "tigre"
+        },
+        {
+          "id": "c",
+          "label": "Júpiter"
+        },
+        {
+          "id": "d",
+          "label": "Saturno"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«tigre» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-03",
+  "number": 345,
+  "title": "Reto Exprés #345",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "papel"
+        },
+        {
+          "id": "b",
+          "label": "según"
+        },
+        {
+          "id": "c",
+          "label": "sobre"
+        },
+        {
+          "id": "d",
+          "label": "mediante"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«papel» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Londres"
+        },
+        {
+          "id": "b",
+          "label": "Casablanca"
+        },
+        {
+          "id": "c",
+          "label": "Buenos Aires"
+        },
+        {
+          "id": "d",
+          "label": "Daca"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Casablanca no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 170?",
+      "options": [
+        {
+          "id": "a",
+          "label": "173 × 1"
+        },
+        {
+          "id": "b",
+          "label": "50 + 120"
+        },
+        {
+          "id": "c",
+          "label": "5 × 34"
+        },
+        {
+          "id": "d",
+          "label": "191 − 21"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 170; «173 × 1» equivale a 173."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 75 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "270000 segundos"
+        },
+        {
+          "id": "b",
+          "label": "4500 minutos"
+        },
+        {
+          "id": "c",
+          "label": "7500 minutos"
+        },
+        {
+          "id": "d",
+          "label": "75 × 60 minutos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "7500 minutos no equivale a 75 horas; representa 125,0 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un reptil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "tortuga"
+        },
+        {
+          "id": "b",
+          "label": "culebra"
+        },
+        {
+          "id": "c",
+          "label": "mandolina"
+        },
+        {
+          "id": "d",
+          "label": "camaleón"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«mandolina» no es reptil; las otras tres sí."
+    }
+  ]
+}

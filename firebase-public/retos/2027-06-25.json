@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-25",
+  "number": 245,
+  "title": "Reto Exprés #245",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "trabajar"
+        },
+        {
+          "id": "b",
+          "label": "a"
+        },
+        {
+          "id": "c",
+          "label": "llevar"
+        },
+        {
+          "id": "d",
+          "label": "vender"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«a» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ámsterdam"
+        },
+        {
+          "id": "b",
+          "label": "Chiang Mai"
+        },
+        {
+          "id": "c",
+          "label": "Lisboa"
+        },
+        {
+          "id": "d",
+          "label": "Yakarta"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Chiang Mai no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 155?",
+      "options": [
+        {
+          "id": "a",
+          "label": "55 + 100"
+        },
+        {
+          "id": "b",
+          "label": "158 × 1"
+        },
+        {
+          "id": "c",
+          "label": "5 × 31"
+        },
+        {
+          "id": "d",
+          "label": "39 + 116"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 155; «158 × 1» equivale a 158."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 155 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "15500 ml"
+        },
+        {
+          "id": "b",
+          "label": "155000 ml"
+        },
+        {
+          "id": "c",
+          "label": "1550 dl"
+        },
+        {
+          "id": "d",
+          "label": "15500 cl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "15500 ml no equivale a 155 litros; representa 15,5 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "oboe"
+        },
+        {
+          "id": "b",
+          "label": "oso"
+        },
+        {
+          "id": "c",
+          "label": "saxofón"
+        },
+        {
+          "id": "d",
+          "label": "trompeta"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«oso» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

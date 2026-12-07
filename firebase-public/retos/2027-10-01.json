@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-01",
+  "number": 343,
+  "title": "Reto Exprés #343",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "generoso"
+        },
+        {
+          "id": "b",
+          "label": "pesado"
+        },
+        {
+          "id": "c",
+          "label": "mañana"
+        },
+        {
+          "id": "d",
+          "label": "feliz"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«mañana» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Zagreb"
+        },
+        {
+          "id": "b",
+          "label": "Georgetown"
+        },
+        {
+          "id": "c",
+          "label": "Viena"
+        },
+        {
+          "id": "d",
+          "label": "Bilbao"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Bilbao no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 45?",
+      "options": [
+        {
+          "id": "a",
+          "label": "63 − 18"
+        },
+        {
+          "id": "b",
+          "label": "60 − 15"
+        },
+        {
+          "id": "c",
+          "label": "48 × 1"
+        },
+        {
+          "id": "d",
+          "label": "3 × 15"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 45; «48 × 1» equivale a 48."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 151 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "151 × 60 minutos"
+        },
+        {
+          "id": "b",
+          "label": "543600 segundos"
+        },
+        {
+          "id": "c",
+          "label": "15100 minutos"
+        },
+        {
+          "id": "d",
+          "label": "9060 minutos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "15100 minutos no equivale a 151 horas; representa 251,66666666666666 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un océano?",
+      "options": [
+        {
+          "id": "a",
+          "label": "África"
+        },
+        {
+          "id": "b",
+          "label": "Ártico"
+        },
+        {
+          "id": "c",
+          "label": "Antártico"
+        },
+        {
+          "id": "d",
+          "label": "Índico"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«África» no es océano; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-27",
+  "number": 96,
+  "title": "Reto Exprés #096",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "traer"
+        },
+        {
+          "id": "b",
+          "label": "vosotros"
+        },
+        {
+          "id": "c",
+          "label": "formar"
+        },
+        {
+          "id": "d",
+          "label": "seguir"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«vosotros» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nueva Delhi"
+        },
+        {
+          "id": "b",
+          "label": "Lusaka"
+        },
+        {
+          "id": "c",
+          "label": "Barcelona"
+        },
+        {
+          "id": "d",
+          "label": "Bogotá"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Barcelona no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 93?",
+      "options": [
+        {
+          "id": "a",
+          "label": "465 ÷ 5"
+        },
+        {
+          "id": "b",
+          "label": "96 × 1"
+        },
+        {
+          "id": "c",
+          "label": "2 + 91"
+        },
+        {
+          "id": "d",
+          "label": "744 ÷ 8"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 93; «96 × 1» equivale a 96."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 33 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3300 minutos"
+        },
+        {
+          "id": "b",
+          "label": "118800 segundos"
+        },
+        {
+          "id": "c",
+          "label": "33 × 60 minutos"
+        },
+        {
+          "id": "d",
+          "label": "1980 minutos"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "3300 minutos no equivale a 33 horas; representa 55,0 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mercurio"
+        },
+        {
+          "id": "b",
+          "label": "oso"
+        },
+        {
+          "id": "c",
+          "label": "Neptuno"
+        },
+        {
+          "id": "d",
+          "label": "Tierra"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«oso» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

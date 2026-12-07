@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-27",
+  "number": 216,
+  "title": "Reto Exprés #216",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "hacer"
+        },
+        {
+          "id": "b",
+          "label": "tener"
+        },
+        {
+          "id": "c",
+          "label": "guardar"
+        },
+        {
+          "id": "d",
+          "label": "pesado"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«pesado» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kano"
+        },
+        {
+          "id": "b",
+          "label": "Trípoli"
+        },
+        {
+          "id": "c",
+          "label": "Ciudad de México"
+        },
+        {
+          "id": "d",
+          "label": "Viena"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Kano no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 179?",
+      "options": [
+        {
+          "id": "a",
+          "label": "716 ÷ 4"
+        },
+        {
+          "id": "b",
+          "label": "179 × 1"
+        },
+        {
+          "id": "c",
+          "label": "178 × 1"
+        },
+        {
+          "id": "d",
+          "label": "51 + 128"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 179; «178 × 1» equivale a 178."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 68 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,068 km"
+        },
+        {
+          "id": "b",
+          "label": "680 cm"
+        },
+        {
+          "id": "c",
+          "label": "68000 mm"
+        },
+        {
+          "id": "d",
+          "label": "6800 cm"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "680 cm no equivale a 68 metros; representa 6,8 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "clarinete"
+        },
+        {
+          "id": "b",
+          "label": "trombón"
+        },
+        {
+          "id": "c",
+          "label": "saxofón"
+        },
+        {
+          "id": "d",
+          "label": "Venus"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Venus» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

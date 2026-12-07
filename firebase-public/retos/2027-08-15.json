@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-15",
+  "number": 296,
+  "title": "Reto Exprés #296",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "rápido"
+        },
+        {
+          "id": "b",
+          "label": "se"
+        },
+        {
+          "id": "c",
+          "label": "sencillo"
+        },
+        {
+          "id": "d",
+          "label": "fácil"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«se» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "La Habana"
+        },
+        {
+          "id": "b",
+          "label": "Kuala Lumpur"
+        },
+        {
+          "id": "c",
+          "label": "Sevilla"
+        },
+        {
+          "id": "d",
+          "label": "Ciudad de Guatemala"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Sevilla no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 144?",
+      "options": [
+        {
+          "id": "a",
+          "label": "49 + 95"
+        },
+        {
+          "id": "b",
+          "label": "145 × 1"
+        },
+        {
+          "id": "c",
+          "label": "157 − 13"
+        },
+        {
+          "id": "d",
+          "label": "12 × 12"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 144; «145 × 1» equivale a 145."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 37 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "3700 g"
+        },
+        {
+          "id": "b",
+          "label": "3700 dag"
+        },
+        {
+          "id": "c",
+          "label": "370 hg"
+        },
+        {
+          "id": "d",
+          "label": "37000 g"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "3700 g no equivale a 37 kilogramos; representa 3,7 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un océano?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pacífico"
+        },
+        {
+          "id": "b",
+          "label": "Antártico"
+        },
+        {
+          "id": "c",
+          "label": "bacalao"
+        },
+        {
+          "id": "d",
+          "label": "Índico"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«bacalao» no es océano; las otras tres sí."
+    }
+  ]
+}

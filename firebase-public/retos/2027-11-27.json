@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-11-27",
+  "number": 400,
+  "title": "Reto Exprés #400",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "correr"
+        },
+        {
+          "id": "b",
+          "label": "nadar"
+        },
+        {
+          "id": "c",
+          "label": "esperar"
+        },
+        {
+          "id": "d",
+          "label": "él"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«él» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Gaborone"
+        },
+        {
+          "id": "b",
+          "label": "Herat"
+        },
+        {
+          "id": "c",
+          "label": "Bruselas"
+        },
+        {
+          "id": "d",
+          "label": "La Valeta"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Herat no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 33?",
+      "options": [
+        {
+          "id": "a",
+          "label": "132 ÷ 4"
+        },
+        {
+          "id": "b",
+          "label": "36 × 1"
+        },
+        {
+          "id": "c",
+          "label": "9 + 24"
+        },
+        {
+          "id": "d",
+          "label": "3 × 11"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 33; «36 × 1» equivale a 36."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 175 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "175000 g"
+        },
+        {
+          "id": "b",
+          "label": "17500 dag"
+        },
+        {
+          "id": "c",
+          "label": "17500 g"
+        },
+        {
+          "id": "d",
+          "label": "1750 hg"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "17500 g no equivale a 175 kilogramos; representa 17,5 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de percusión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "marimba"
+        },
+        {
+          "id": "b",
+          "label": "castañuelas"
+        },
+        {
+          "id": "c",
+          "label": "paloma"
+        },
+        {
+          "id": "d",
+          "label": "caja"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«paloma» no es instrumento de percusión; las otras tres sí."
+    }
+  ]
+}

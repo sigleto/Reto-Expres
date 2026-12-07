@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-05-13",
+  "number": 202,
+  "title": "Reto Exprés #202",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "entre"
+        },
+        {
+          "id": "b",
+          "label": "llegar"
+        },
+        {
+          "id": "c",
+          "label": "trabajar"
+        },
+        {
+          "id": "d",
+          "label": "decir"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«entre» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ereván"
+        },
+        {
+          "id": "b",
+          "label": "Doha"
+        },
+        {
+          "id": "c",
+          "label": "Granada"
+        },
+        {
+          "id": "d",
+          "label": "Riad"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Granada no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 102?",
+      "options": [
+        {
+          "id": "a",
+          "label": "612 ÷ 6"
+        },
+        {
+          "id": "b",
+          "label": "42 + 60"
+        },
+        {
+          "id": "c",
+          "label": "104 × 1"
+        },
+        {
+          "id": "d",
+          "label": "204 ÷ 2"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 102; «104 × 1» equivale a 104."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 41 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "41 × 60 minutos"
+        },
+        {
+          "id": "b",
+          "label": "147600 segundos"
+        },
+        {
+          "id": "c",
+          "label": "2460 minutos"
+        },
+        {
+          "id": "d",
+          "label": "4100 minutos"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "4100 minutos no equivale a 41 horas; representa 68,33333333333333 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un océano?",
+      "options": [
+        {
+          "id": "a",
+          "label": "violín"
+        },
+        {
+          "id": "b",
+          "label": "Índico"
+        },
+        {
+          "id": "c",
+          "label": "Antártico"
+        },
+        {
+          "id": "d",
+          "label": "Ártico"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«violín» no es océano; las otras tres sí."
+    }
+  ]
+}

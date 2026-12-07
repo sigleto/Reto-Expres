@@ -34,7 +34,7 @@ function createChallenge(
     challengeId,
     number,
     title: `Reto exprés #${String(number).padStart(3, '0')}`,
-    timeLimitSec: 60,
+    timeLimitSec: 90,
     maxMistakes: 2,
     rounds,
   };

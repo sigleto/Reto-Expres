@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-11-21",
+  "number": 394,
+  "title": "Reto Exprés #394",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mientras"
+        },
+        {
+          "id": "b",
+          "label": "estrella"
+        },
+        {
+          "id": "c",
+          "label": "abeja"
+        },
+        {
+          "id": "d",
+          "label": "jardín"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«mientras» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Durrës"
+        },
+        {
+          "id": "b",
+          "label": "Quito"
+        },
+        {
+          "id": "c",
+          "label": "Harare"
+        },
+        {
+          "id": "d",
+          "label": "Brasilia"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Durrës no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 111?",
+      "options": [
+        {
+          "id": "a",
+          "label": "110 × 1"
+        },
+        {
+          "id": "b",
+          "label": "133 − 22"
+        },
+        {
+          "id": "c",
+          "label": "3 × 37"
+        },
+        {
+          "id": "d",
+          "label": "15 + 96"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 111; «110 × 1» equivale a 110."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 34 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "34000 ml"
+        },
+        {
+          "id": "b",
+          "label": "3400 ml"
+        },
+        {
+          "id": "c",
+          "label": "3400 cl"
+        },
+        {
+          "id": "d",
+          "label": "340 dl"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "3400 ml no equivale a 34 litros; representa 3,4 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de percusión?",
+      "options": [
+        {
+          "id": "a",
+          "label": "marimba"
+        },
+        {
+          "id": "b",
+          "label": "tambor"
+        },
+        {
+          "id": "c",
+          "label": "castañuelas"
+        },
+        {
+          "id": "d",
+          "label": "oso"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«oso» no es instrumento de percusión; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-22",
+  "number": 272,
+  "title": "Reto Exprés #272",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "bajo"
+        },
+        {
+          "id": "b",
+          "label": "encima"
+        },
+        {
+          "id": "c",
+          "label": "pronto"
+        },
+        {
+          "id": "d",
+          "label": "lejos"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«bajo» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Liubliana"
+        },
+        {
+          "id": "b",
+          "label": "Bangkok"
+        },
+        {
+          "id": "c",
+          "label": "Nueva York"
+        },
+        {
+          "id": "d",
+          "label": "Teherán"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Nueva York no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 108?",
+      "options": [
+        {
+          "id": "a",
+          "label": "131 − 23"
+        },
+        {
+          "id": "b",
+          "label": "110 × 1"
+        },
+        {
+          "id": "c",
+          "label": "4 × 27"
+        },
+        {
+          "id": "d",
+          "label": "6 × 18"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 108; «110 × 1» equivale a 110."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 42 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "4200 cl"
+        },
+        {
+          "id": "b",
+          "label": "420 dl"
+        },
+        {
+          "id": "c",
+          "label": "4200 ml"
+        },
+        {
+          "id": "d",
+          "label": "42000 ml"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "4200 ml no equivale a 42 litros; representa 4,2 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "saxofón"
+        },
+        {
+          "id": "b",
+          "label": "Asia"
+        },
+        {
+          "id": "c",
+          "label": "África"
+        },
+        {
+          "id": "d",
+          "label": "Antártida"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«saxofón» no es continente; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-02-16",
+  "number": 116,
+  "title": "Reto Exprés #116",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "sencillo"
+        },
+        {
+          "id": "b",
+          "label": "reunir"
+        },
+        {
+          "id": "c",
+          "label": "aceptar"
+        },
+        {
+          "id": "d",
+          "label": "reconocer"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«sencillo» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Lima"
+        },
+        {
+          "id": "b",
+          "label": "Buenos Aires"
+        },
+        {
+          "id": "c",
+          "label": "Bursa"
+        },
+        {
+          "id": "d",
+          "label": "Doha"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Bursa no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 12?",
+      "options": [
+        {
+          "id": "a",
+          "label": "35 − 23"
+        },
+        {
+          "id": "b",
+          "label": "3 + 9"
+        },
+        {
+          "id": "c",
+          "label": "13 × 1"
+        },
+        {
+          "id": "d",
+          "label": "96 ÷ 8"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 12; «13 × 1» equivale a 13."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 28 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "2800 g"
+        },
+        {
+          "id": "b",
+          "label": "28000 g"
+        },
+        {
+          "id": "c",
+          "label": "280 hg"
+        },
+        {
+          "id": "d",
+          "label": "2800 dag"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "2800 g no equivale a 28 kilogramos; representa 2,8 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ukelele"
+        },
+        {
+          "id": "b",
+          "label": "raya"
+        },
+        {
+          "id": "c",
+          "label": "tiburón"
+        },
+        {
+          "id": "d",
+          "label": "pez payaso"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«ukelele» no es pez; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-29",
+  "number": 249,
+  "title": "Reto Exprés #249",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "aunque"
+        },
+        {
+          "id": "b",
+          "label": "botella"
+        },
+        {
+          "id": "c",
+          "label": "canción"
+        },
+        {
+          "id": "d",
+          "label": "montaña"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«aunque» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Esmirna"
+        },
+        {
+          "id": "b",
+          "label": "Zagreb"
+        },
+        {
+          "id": "c",
+          "label": "Antananarivo"
+        },
+        {
+          "id": "d",
+          "label": "Vaduz"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Esmirna no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 133?",
+      "options": [
+        {
+          "id": "a",
+          "label": "130 × 1"
+        },
+        {
+          "id": "b",
+          "label": "33 + 100"
+        },
+        {
+          "id": "c",
+          "label": "24 + 109"
+        },
+        {
+          "id": "d",
+          "label": "1064 ÷ 8"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 133; «130 × 1» equivale a 130."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 92 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "0,092 km"
+        },
+        {
+          "id": "b",
+          "label": "92000 mm"
+        },
+        {
+          "id": "c",
+          "label": "920 cm"
+        },
+        {
+          "id": "d",
+          "label": "9200 cm"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "920 cm no equivale a 92 metros; representa 9,2 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un pez?",
+      "options": [
+        {
+          "id": "a",
+          "label": "trucha"
+        },
+        {
+          "id": "b",
+          "label": "pez payaso"
+        },
+        {
+          "id": "c",
+          "label": "Atlántico"
+        },
+        {
+          "id": "d",
+          "label": "atún"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Atlántico» no es pez; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-25",
+  "number": 94,
+  "title": "Reto Exprés #094",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "abeja"
+        },
+        {
+          "id": "b",
+          "label": "balcón"
+        },
+        {
+          "id": "c",
+          "label": "hablar"
+        },
+        {
+          "id": "d",
+          "label": "bicicleta"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«hablar» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Cuenca"
+        },
+        {
+          "id": "b",
+          "label": "Sofía"
+        },
+        {
+          "id": "c",
+          "label": "Bogotá"
+        },
+        {
+          "id": "d",
+          "label": "Daca"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Cuenca no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 133?",
+      "options": [
+        {
+          "id": "a",
+          "label": "7 × 19"
+        },
+        {
+          "id": "b",
+          "label": "798 ÷ 6"
+        },
+        {
+          "id": "c",
+          "label": "132 × 1"
+        },
+        {
+          "id": "d",
+          "label": "57 + 76"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 133; «132 × 1» equivale a 132."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 58 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "5800 ml"
+        },
+        {
+          "id": "b",
+          "label": "58000 ml"
+        },
+        {
+          "id": "c",
+          "label": "580 dl"
+        },
+        {
+          "id": "d",
+          "label": "5800 cl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "5800 ml no equivale a 58 litros; representa 5,8 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "cigüeña"
+        },
+        {
+          "id": "b",
+          "label": "contrabajo"
+        },
+        {
+          "id": "c",
+          "label": "canario"
+        },
+        {
+          "id": "d",
+          "label": "cuervo"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«contrabajo» no es ave; las otras tres sí."
+    }
+  ]
+}

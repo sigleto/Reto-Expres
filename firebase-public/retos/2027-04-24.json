@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-04-24",
+  "number": 183,
+  "title": "Reto Exprés #183",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "enfrente"
+        },
+        {
+          "id": "b",
+          "label": "antes"
+        },
+        {
+          "id": "c",
+          "label": "apenas"
+        },
+        {
+          "id": "d",
+          "label": "salir"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«salir» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Niamey"
+        },
+        {
+          "id": "b",
+          "label": "Bratislava"
+        },
+        {
+          "id": "c",
+          "label": "Luanda"
+        },
+        {
+          "id": "d",
+          "label": "Odesa"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Odesa no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 55?",
+      "options": [
+        {
+          "id": "a",
+          "label": "11 × 5"
+        },
+        {
+          "id": "b",
+          "label": "52 × 1"
+        },
+        {
+          "id": "c",
+          "label": "75 − 20"
+        },
+        {
+          "id": "d",
+          "label": "57 − 2"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 55; «52 × 1» equivale a 52."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 187 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "187000 mm"
+        },
+        {
+          "id": "b",
+          "label": "18700 cm"
+        },
+        {
+          "id": "c",
+          "label": "1870 cm"
+        },
+        {
+          "id": "d",
+          "label": "0,187 km"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "1870 cm no equivale a 187 metros; representa 18,7 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "canguro"
+        },
+        {
+          "id": "b",
+          "label": "flauta"
+        },
+        {
+          "id": "c",
+          "label": "clarinete"
+        },
+        {
+          "id": "d",
+          "label": "trompeta"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«canguro» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

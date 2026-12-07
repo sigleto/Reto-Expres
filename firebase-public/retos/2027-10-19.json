@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-19",
+  "number": 361,
+  "title": "Reto Exprés #361",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adjetivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "usted"
+        },
+        {
+          "id": "b",
+          "label": "dulce"
+        },
+        {
+          "id": "c",
+          "label": "cálido"
+        },
+        {
+          "id": "d",
+          "label": "cómodo"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«usted» pertenece a otra categoría; las otras tres son adjetivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bucarest"
+        },
+        {
+          "id": "b",
+          "label": "Nápoles"
+        },
+        {
+          "id": "c",
+          "label": "Tokio"
+        },
+        {
+          "id": "d",
+          "label": "Asjabad"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Nápoles no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 131?",
+      "options": [
+        {
+          "id": "a",
+          "label": "153 − 22"
+        },
+        {
+          "id": "b",
+          "label": "393 ÷ 3"
+        },
+        {
+          "id": "c",
+          "label": "134 × 1"
+        },
+        {
+          "id": "d",
+          "label": "131 × 1"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 131; «134 × 1» equivale a 134."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 86 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "860 hg"
+        },
+        {
+          "id": "b",
+          "label": "8600 dag"
+        },
+        {
+          "id": "c",
+          "label": "86000 g"
+        },
+        {
+          "id": "d",
+          "label": "8600 g"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "8600 g no equivale a 86 kilogramos; representa 8,6 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Asia"
+        },
+        {
+          "id": "b",
+          "label": "América"
+        },
+        {
+          "id": "c",
+          "label": "Europa"
+        },
+        {
+          "id": "d",
+          "label": "iguana"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«iguana» no es continente; las otras tres sí."
+    }
+  ]
+}

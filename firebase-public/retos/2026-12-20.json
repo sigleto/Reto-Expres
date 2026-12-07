@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "yo"
+        },
+        {
+          "id": "b",
+          "label": "ellas"
+        },
+        {
+          "id": "c",
+          "label": "hermoso"
+        },
+        {
+          "id": "d",
+          "label": "contigo"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Hermoso» es un adjetivo; las otras formas son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son cordilleras. ¿Cuál es un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Andes"
+        },
+        {
+          "id": "b",
+          "label": "Alpes"
+        },
+        {
+          "id": "c",
+          "label": "Himalaya"
+        },
+        {
+          "id": "d",
+          "label": "Perú"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Perú es un país; Andes, Alpes e Himalaya son cordilleras."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no equivale al 75 %?",
+      "options": [
+        {
+          "id": "a",
+          "label": "7/10"
+        },
+        {
+          "id": "b",
+          "label": "3/4"
+        },
+        {
+          "id": "c",
+          "label": "0,75"
+        },
+        {
+          "id": "d",
+          "label": "75 %"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "7/10 equivale al 70 %; las otras opciones equivalen al 75 %."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál práctica con alérgenos es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Leer cada etiqueta"
+        },
+        {
+          "id": "b",
+          "label": "Retirar el fruto seco visible basta"
+        },
+        {
+          "id": "c",
+          "label": "Separar utensilios"
+        },
+        {
+          "id": "d",
+          "label": "Preguntar al restaurante"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Pueden quedar restos del alérgeno aunque se retire la parte visible."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un combustible fósil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Carbón"
+        },
+        {
+          "id": "b",
+          "label": "Gas natural"
+        },
+        {
+          "id": "c",
+          "label": "Viento"
+        },
+        {
+          "id": "d",
+          "label": "Petróleo"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "El viento es renovable; carbón, gas y petróleo son combustibles fósiles."
+    }
+  ],
+  "challengeId": "2026-12-20",
+  "number": 58,
+  "title": "Reto Exprés #058"
+}

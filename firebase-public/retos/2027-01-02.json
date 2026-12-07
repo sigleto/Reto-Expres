@@ -1,0 +1,134 @@
+{
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál palabra no está en plural?",
+      "options": [
+        {
+          "id": "a",
+          "label": "papeles"
+        },
+        {
+          "id": "b",
+          "label": "relojes"
+        },
+        {
+          "id": "c",
+          "label": "mujeres"
+        },
+        {
+          "id": "d",
+          "label": "flor"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Flor» está en singular; las otras palabras están en plural."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "Tres son capitales ibéricas. ¿Cuál está en Argentina?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Buenos Aires"
+        },
+        {
+          "id": "b",
+          "label": "Andorra la Vella"
+        },
+        {
+          "id": "c",
+          "label": "Madrid"
+        },
+        {
+          "id": "d",
+          "label": "Lisboa"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Buenos Aires es la capital de Argentina; las otras ciudades están en Iberia."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál no es divisible entre cinco?",
+      "options": [
+        {
+          "id": "a",
+          "label": "25"
+        },
+        {
+          "id": "b",
+          "label": "42"
+        },
+        {
+          "id": "c",
+          "label": "95"
+        },
+        {
+          "id": "d",
+          "label": "60"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "42 no termina en cero ni en cinco; los otros números sí."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál afirmación sobre el presupuesto es falsa?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Anotar gastos habituales"
+        },
+        {
+          "id": "b",
+          "label": "Revisar suscripciones"
+        },
+        {
+          "id": "c",
+          "label": "Ignorar cargos pequeños mejora el control"
+        },
+        {
+          "id": "d",
+          "label": "Comparar el coste total"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Los cargos pequeños recurrentes también afectan al gasto total."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no transmite sonido?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Aire"
+        },
+        {
+          "id": "b",
+          "label": "Agua"
+        },
+        {
+          "id": "c",
+          "label": "Metal"
+        },
+        {
+          "id": "d",
+          "label": "Vacío"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "El sonido necesita un medio material; no se propaga por el vacío."
+    }
+  ],
+  "challengeId": "2027-01-02",
+  "number": 71,
+  "title": "Reto Exprés #071"
+}

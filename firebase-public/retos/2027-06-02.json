@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-06-02",
+  "number": 222,
+  "title": "Reto Exprés #222",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "quizá"
+        },
+        {
+          "id": "b",
+          "label": "hacia"
+        },
+        {
+          "id": "c",
+          "label": "por"
+        },
+        {
+          "id": "d",
+          "label": "ante"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«quizá» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pekín"
+        },
+        {
+          "id": "b",
+          "label": "Wellington"
+        },
+        {
+          "id": "c",
+          "label": "Antalya"
+        },
+        {
+          "id": "d",
+          "label": "Yibuti"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Antalya no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 67?",
+      "options": [
+        {
+          "id": "a",
+          "label": "23 + 44"
+        },
+        {
+          "id": "b",
+          "label": "66 × 1"
+        },
+        {
+          "id": "c",
+          "label": "84 − 17"
+        },
+        {
+          "id": "d",
+          "label": "81 − 14"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 67; «66 × 1» equivale a 66."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 78 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "780 cm"
+        },
+        {
+          "id": "b",
+          "label": "7800 cm"
+        },
+        {
+          "id": "c",
+          "label": "78000 mm"
+        },
+        {
+          "id": "d",
+          "label": "0,078 km"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "780 cm no equivale a 78 metros; representa 7,8 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "América"
+        },
+        {
+          "id": "b",
+          "label": "África"
+        },
+        {
+          "id": "c",
+          "label": "Ártico"
+        },
+        {
+          "id": "d",
+          "label": "Europa"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«Ártico» no es continente; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-12-08",
+  "number": 411,
+  "title": "Reto Exprés #411",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "estrella"
+        },
+        {
+          "id": "b",
+          "label": "familia"
+        },
+        {
+          "id": "c",
+          "label": "nosotros"
+        },
+        {
+          "id": "d",
+          "label": "tren"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«nosotros» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Oslo"
+        },
+        {
+          "id": "b",
+          "label": "Taskent"
+        },
+        {
+          "id": "c",
+          "label": "San José"
+        },
+        {
+          "id": "d",
+          "label": "Busan"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Busan no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 96?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8 + 88"
+        },
+        {
+          "id": "b",
+          "label": "108 − 12"
+        },
+        {
+          "id": "c",
+          "label": "94 × 1"
+        },
+        {
+          "id": "d",
+          "label": "35 + 61"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 96; «94 × 1» equivale a 94."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 66 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "6600 ml"
+        },
+        {
+          "id": "b",
+          "label": "6600 cl"
+        },
+        {
+          "id": "c",
+          "label": "66000 ml"
+        },
+        {
+          "id": "d",
+          "label": "660 dl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "6600 ml no equivale a 66 litros; representa 6,6 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de viento?",
+      "options": [
+        {
+          "id": "a",
+          "label": "sapo"
+        },
+        {
+          "id": "b",
+          "label": "armónica"
+        },
+        {
+          "id": "c",
+          "label": "trompeta"
+        },
+        {
+          "id": "d",
+          "label": "oboe"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«sapo» no es instrumento de viento; las otras tres sí."
+    }
+  ]
+}

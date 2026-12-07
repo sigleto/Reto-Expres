@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-12",
+  "number": 354,
+  "title": "Reto Exprés #354",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "mañana"
+        },
+        {
+          "id": "b",
+          "label": "proteger"
+        },
+        {
+          "id": "c",
+          "label": "encima"
+        },
+        {
+          "id": "d",
+          "label": "mal"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«proteger» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Odesa"
+        },
+        {
+          "id": "b",
+          "label": "Bissau"
+        },
+        {
+          "id": "c",
+          "label": "Wellington"
+        },
+        {
+          "id": "d",
+          "label": "Harare"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Odesa no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 136?",
+      "options": [
+        {
+          "id": "a",
+          "label": "138 × 1"
+        },
+        {
+          "id": "b",
+          "label": "143 − 7"
+        },
+        {
+          "id": "c",
+          "label": "2 × 68"
+        },
+        {
+          "id": "d",
+          "label": "4 × 34"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 136; «138 × 1» equivale a 138."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 90 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "9000 g"
+        },
+        {
+          "id": "b",
+          "label": "900 hg"
+        },
+        {
+          "id": "c",
+          "label": "9000 dag"
+        },
+        {
+          "id": "d",
+          "label": "90000 g"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "9000 g no equivale a 90 kilogramos; representa 9,0 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un continente?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Asia"
+        },
+        {
+          "id": "b",
+          "label": "Oceanía"
+        },
+        {
+          "id": "c",
+          "label": "Europa"
+        },
+        {
+          "id": "d",
+          "label": "Saturno"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«Saturno» no es continente; las otras tres sí."
+    }
+  ]
+}

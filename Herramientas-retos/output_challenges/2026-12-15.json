@@ -1,5 +1,5 @@
 {
-  "timeLimitSec": 60,
+  "timeLimitSec": 90,
   "maxMistakes": 2,
   "rounds": [
     {

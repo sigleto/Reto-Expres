@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-11",
+  "number": 292,
+  "title": "Reto Exprés #292",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una preposición?",
+      "options": [
+        {
+          "id": "a",
+          "label": "sin"
+        },
+        {
+          "id": "b",
+          "label": "a"
+        },
+        {
+          "id": "c",
+          "label": "nuevo"
+        },
+        {
+          "id": "d",
+          "label": "entre"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«nuevo» pertenece a otra categoría; las otras tres son preposiciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Niza"
+        },
+        {
+          "id": "b",
+          "label": "Malabo"
+        },
+        {
+          "id": "c",
+          "label": "Estocolmo"
+        },
+        {
+          "id": "d",
+          "label": "Taskent"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Niza no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 64?",
+      "options": [
+        {
+          "id": "a",
+          "label": "66 − 2"
+        },
+        {
+          "id": "b",
+          "label": "5 + 59"
+        },
+        {
+          "id": "c",
+          "label": "77 − 13"
+        },
+        {
+          "id": "d",
+          "label": "65 × 1"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Las tres expresiones correctas equivalen a 64; «65 × 1» equivale a 65."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 138 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "138000 ml"
+        },
+        {
+          "id": "b",
+          "label": "13800 cl"
+        },
+        {
+          "id": "c",
+          "label": "13800 ml"
+        },
+        {
+          "id": "d",
+          "label": "1380 dl"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "13800 ml no equivale a 138 litros; representa 13,8 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un planeta del sistema solar?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Neptuno"
+        },
+        {
+          "id": "b",
+          "label": "Marte"
+        },
+        {
+          "id": "c",
+          "label": "pelícano"
+        },
+        {
+          "id": "d",
+          "label": "Mercurio"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«pelícano» no es planeta del sistema solar; las otras tres sí."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-08",
+  "number": 289,
+  "title": "Reto Exprés #289",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ellas"
+        },
+        {
+          "id": "b",
+          "label": "limpiar"
+        },
+        {
+          "id": "c",
+          "label": "caminar"
+        },
+        {
+          "id": "d",
+          "label": "mantener"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«ellas» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nueva Delhi"
+        },
+        {
+          "id": "b",
+          "label": "Vigo"
+        },
+        {
+          "id": "c",
+          "label": "Tiflis"
+        },
+        {
+          "id": "d",
+          "label": "Managua"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Vigo no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 95?",
+      "options": [
+        {
+          "id": "a",
+          "label": "950 ÷ 10"
+        },
+        {
+          "id": "b",
+          "label": "93 × 1"
+        },
+        {
+          "id": "c",
+          "label": "22 + 73"
+        },
+        {
+          "id": "d",
+          "label": "13 + 82"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 95; «93 × 1» equivale a 93."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 73 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "73 × 60 minutos"
+        },
+        {
+          "id": "b",
+          "label": "7300 minutos"
+        },
+        {
+          "id": "c",
+          "label": "4380 minutos"
+        },
+        {
+          "id": "d",
+          "label": "262800 segundos"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "7300 minutos no equivale a 73 horas; representa 121,66666666666667 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un mamífero?",
+      "options": [
+        {
+          "id": "a",
+          "label": "perro"
+        },
+        {
+          "id": "b",
+          "label": "caballo"
+        },
+        {
+          "id": "c",
+          "label": "triángulo"
+        },
+        {
+          "id": "d",
+          "label": "canguro"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«triángulo» no es mamífero; las otras tres sí."
+    }
+  ]
+}

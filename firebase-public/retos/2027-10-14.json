@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-10-14",
+  "number": 356,
+  "title": "Reto Exprés #356",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un verbo en infinitivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "recordar"
+        },
+        {
+          "id": "b",
+          "label": "viajar"
+        },
+        {
+          "id": "c",
+          "label": "aprender"
+        },
+        {
+          "id": "d",
+          "label": "teclado"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«teclado» pertenece a otra categoría; las otras tres son verbos en infinitivo."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Yuba"
+        },
+        {
+          "id": "b",
+          "label": "Lisboa"
+        },
+        {
+          "id": "c",
+          "label": "Ciudad de México"
+        },
+        {
+          "id": "d",
+          "label": "Génova"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Génova no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 60?",
+      "options": [
+        {
+          "id": "a",
+          "label": "22 + 38"
+        },
+        {
+          "id": "b",
+          "label": "59 × 1"
+        },
+        {
+          "id": "c",
+          "label": "16 + 44"
+        },
+        {
+          "id": "d",
+          "label": "240 ÷ 4"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Las tres expresiones correctas equivalen a 60; «59 × 1» equivale a 59."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 94 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "9400 ml"
+        },
+        {
+          "id": "b",
+          "label": "9400 cl"
+        },
+        {
+          "id": "c",
+          "label": "94000 ml"
+        },
+        {
+          "id": "d",
+          "label": "940 dl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "9400 ml no equivale a 94 litros; representa 9,4 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un instrumento de cuerda?",
+      "options": [
+        {
+          "id": "a",
+          "label": "violonchelo"
+        },
+        {
+          "id": "b",
+          "label": "ukelele"
+        },
+        {
+          "id": "c",
+          "label": "castañuelas"
+        },
+        {
+          "id": "d",
+          "label": "laúd"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«castañuelas» no es instrumento de cuerda; las otras tres sí."
+    }
+  ]
+}

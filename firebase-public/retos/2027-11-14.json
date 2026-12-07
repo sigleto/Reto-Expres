@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-11-14",
+  "number": 387,
+  "title": "Reto Exprés #387",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ni"
+        },
+        {
+          "id": "b",
+          "label": "os"
+        },
+        {
+          "id": "c",
+          "label": "la"
+        },
+        {
+          "id": "d",
+          "label": "nos"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«ni» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nairobi"
+        },
+        {
+          "id": "b",
+          "label": "Podgorica"
+        },
+        {
+          "id": "c",
+          "label": "Astaná"
+        },
+        {
+          "id": "d",
+          "label": "Bombay"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Bombay no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 30?",
+      "options": [
+        {
+          "id": "a",
+          "label": "27 × 1"
+        },
+        {
+          "id": "b",
+          "label": "180 ÷ 6"
+        },
+        {
+          "id": "c",
+          "label": "14 + 16"
+        },
+        {
+          "id": "d",
+          "label": "51 − 21"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 30; «27 × 1» equivale a 27."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 198 kilogramos?",
+      "options": [
+        {
+          "id": "a",
+          "label": "19800 dag"
+        },
+        {
+          "id": "b",
+          "label": "1980 hg"
+        },
+        {
+          "id": "c",
+          "label": "198000 g"
+        },
+        {
+          "id": "d",
+          "label": "19800 g"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "19800 g no equivale a 198 kilogramos; representa 19,8 kilogramos."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "plata"
+        },
+        {
+          "id": "b",
+          "label": "zinc"
+        },
+        {
+          "id": "c",
+          "label": "estaño"
+        },
+        {
+          "id": "d",
+          "label": "marimba"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«marimba» no es metal; las otras tres sí."
+    }
+  ]
+}

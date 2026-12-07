@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-05",
+  "number": 286,
+  "title": "Reto Exprés #286",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un adverbio?",
+      "options": [
+        {
+          "id": "a",
+          "label": "enfrente"
+        },
+        {
+          "id": "b",
+          "label": "menos"
+        },
+        {
+          "id": "c",
+          "label": "perder"
+        },
+        {
+          "id": "d",
+          "label": "bastante"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«perder» pertenece a otra categoría; las otras tres son adverbios."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Copenhague"
+        },
+        {
+          "id": "b",
+          "label": "Nom Penh"
+        },
+        {
+          "id": "c",
+          "label": "Peshawar"
+        },
+        {
+          "id": "d",
+          "label": "Bogotá"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Peshawar no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 13?",
+      "options": [
+        {
+          "id": "a",
+          "label": "22 − 9"
+        },
+        {
+          "id": "b",
+          "label": "13 × 1"
+        },
+        {
+          "id": "c",
+          "label": "11 × 1"
+        },
+        {
+          "id": "d",
+          "label": "78 ÷ 6"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 13; «11 × 1» equivale a 11."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 173 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "17300 cl"
+        },
+        {
+          "id": "b",
+          "label": "1730 dl"
+        },
+        {
+          "id": "c",
+          "label": "173000 ml"
+        },
+        {
+          "id": "d",
+          "label": "17300 ml"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "17300 ml no equivale a 173 litros; representa 17,3 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un reptil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "caimán"
+        },
+        {
+          "id": "b",
+          "label": "cabra"
+        },
+        {
+          "id": "c",
+          "label": "varano"
+        },
+        {
+          "id": "d",
+          "label": "tortuga"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«cabra» no es reptil; las otras tres sí."
+    }
+  ]
+}

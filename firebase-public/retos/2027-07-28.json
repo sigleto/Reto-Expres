@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-28",
+  "number": 278,
+  "title": "Reto Exprés #278",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "montaña"
+        },
+        {
+          "id": "b",
+          "label": "porque"
+        },
+        {
+          "id": "c",
+          "label": "como"
+        },
+        {
+          "id": "d",
+          "label": "mientras"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«montaña» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kiev"
+        },
+        {
+          "id": "b",
+          "label": "Islamabad"
+        },
+        {
+          "id": "c",
+          "label": "Skopie"
+        },
+        {
+          "id": "d",
+          "label": "Burdeos"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Burdeos no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 96?",
+      "options": [
+        {
+          "id": "a",
+          "label": "97 × 1"
+        },
+        {
+          "id": "b",
+          "label": "8 × 12"
+        },
+        {
+          "id": "c",
+          "label": "122 − 26"
+        },
+        {
+          "id": "d",
+          "label": "2 × 48"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 96; «97 × 1» equivale a 97."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 140 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "8400 minutos"
+        },
+        {
+          "id": "b",
+          "label": "504000 segundos"
+        },
+        {
+          "id": "c",
+          "label": "14000 minutos"
+        },
+        {
+          "id": "d",
+          "label": "140 × 60 minutos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "14000 minutos no equivale a 140 horas; representa 233,33333333333334 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un metal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Índico"
+        },
+        {
+          "id": "b",
+          "label": "estaño"
+        },
+        {
+          "id": "c",
+          "label": "aluminio"
+        },
+        {
+          "id": "d",
+          "label": "oro"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«Índico» no es metal; las otras tres sí."
+    }
+  ]
+}

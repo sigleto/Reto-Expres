@@ -1,12 +1,14 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type {
   DayResult,
+  MedalId,
   RoundOutcome,
   UserProgressState,
 } from '../types/challenge';
 
 const PROGRESS_STORAGE_KEY = '@reto-expres/progress-v1';
 const ROUND_OUTCOMES: RoundOutcome[] = ['ok', 'fail', 'skipped'];
+const MEDAL_IDS: MedalId[] = ['perfect', 'speed', 'streak-7'];
 
 export function createInitialProgressState(): UserProgressState {
   return {
@@ -15,6 +17,7 @@ export function createInitialProgressState(): UserProgressState {
     totalPlayed: 0,
     lastCompletedDate: null,
     resultsByDate: {},
+    unlockedMedals: [],
   };
 }
 
@@ -77,6 +80,11 @@ function isUserProgressState(value: unknown): value is UserProgressState {
     value.totalPlayed >= 0 &&
     (value.lastCompletedDate === null ||
       (typeof value.lastCompletedDate === 'string' && isIsoDate(value.lastCompletedDate))) &&
+    (value.unlockedMedals === undefined ||
+      (Array.isArray(value.unlockedMedals) &&
+        value.unlockedMedals.every(
+          (medal): medal is MedalId => MEDAL_IDS.some((validMedal) => validMedal === medal),
+        ))) &&
     resultsAreValid
   );
 }
@@ -90,7 +98,7 @@ export async function loadProgress(): Promise<UserProgressState> {
 
     const parsed: unknown = JSON.parse(storedProgress);
     if (isUserProgressState(parsed)) {
-      return parsed;
+      return { ...parsed, unlockedMedals: parsed.unlockedMedals ?? [] };
     }
 
     console.warn('El progreso guardado no es válido; se iniciará un progreso limpio.');

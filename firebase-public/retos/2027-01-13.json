@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-01-13",
+  "number": 82,
+  "title": "Reto Exprés #082",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un sustantivo?",
+      "options": [
+        {
+          "id": "a",
+          "label": "ventana"
+        },
+        {
+          "id": "b",
+          "label": "bicicleta"
+        },
+        {
+          "id": "c",
+          "label": "despacio"
+        },
+        {
+          "id": "d",
+          "label": "canción"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«despacio» pertenece a otra categoría; las otras tres son sustantivos."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Marsella"
+        },
+        {
+          "id": "b",
+          "label": "Jartum"
+        },
+        {
+          "id": "c",
+          "label": "Brasilia"
+        },
+        {
+          "id": "d",
+          "label": "Luanda"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Marsella no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 59?",
+      "options": [
+        {
+          "id": "a",
+          "label": "61 × 1"
+        },
+        {
+          "id": "b",
+          "label": "69 − 10"
+        },
+        {
+          "id": "c",
+          "label": "73 − 14"
+        },
+        {
+          "id": "d",
+          "label": "19 + 40"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "Las tres expresiones correctas equivalen a 59; «61 × 1» equivale a 61."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 103 horas?",
+      "options": [
+        {
+          "id": "a",
+          "label": "370800 segundos"
+        },
+        {
+          "id": "b",
+          "label": "6180 minutos"
+        },
+        {
+          "id": "c",
+          "label": "10300 minutos"
+        },
+        {
+          "id": "d",
+          "label": "103 × 60 minutos"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "10300 minutos no equivale a 103 horas; representa 171,66666666666666 horas."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un reptil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "iguana"
+        },
+        {
+          "id": "b",
+          "label": "caimán"
+        },
+        {
+          "id": "c",
+          "label": "caballito de mar"
+        },
+        {
+          "id": "d",
+          "label": "camaleón"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "«caballito de mar» no es reptil; las otras tres sí."
+    }
+  ]
+}

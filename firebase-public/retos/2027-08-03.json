@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-08-03",
+  "number": 284,
+  "title": "Reto Exprés #284",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es una conjunción?",
+      "options": [
+        {
+          "id": "a",
+          "label": "de"
+        },
+        {
+          "id": "b",
+          "label": "pero"
+        },
+        {
+          "id": "c",
+          "label": "mientras"
+        },
+        {
+          "id": "d",
+          "label": "sino"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "«de» pertenece a otra categoría; las otras tres son conjunciones."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sofía"
+        },
+        {
+          "id": "b",
+          "label": "Vilna"
+        },
+        {
+          "id": "c",
+          "label": "Sarajevo"
+        },
+        {
+          "id": "d",
+          "label": "Samarcanda"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "Samarcanda no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 74?",
+      "options": [
+        {
+          "id": "a",
+          "label": "93 − 19"
+        },
+        {
+          "id": "b",
+          "label": "2 × 37"
+        },
+        {
+          "id": "c",
+          "label": "71 × 1"
+        },
+        {
+          "id": "d",
+          "label": "370 ÷ 5"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 74; «71 × 1» equivale a 71."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 90 litros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "9000 ml"
+        },
+        {
+          "id": "b",
+          "label": "90000 ml"
+        },
+        {
+          "id": "c",
+          "label": "9000 cl"
+        },
+        {
+          "id": "d",
+          "label": "900 dl"
+        }
+      ],
+      "intruderId": "a",
+      "explanation": "9000 ml no equivale a 90 litros; representa 9,0 litros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un ave?",
+      "options": [
+        {
+          "id": "a",
+          "label": "golondrina"
+        },
+        {
+          "id": "b",
+          "label": "Atlántico"
+        },
+        {
+          "id": "c",
+          "label": "tucán"
+        },
+        {
+          "id": "d",
+          "label": "canario"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "«Atlántico» no es ave; las otras tres sí."
+    }
+  ]
+}

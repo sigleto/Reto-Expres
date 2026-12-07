@@ -9,6 +9,8 @@ export type ChallengeRound = {
   prompt: string;
   options: ChallengeOption[];
   intruderId: string;
+  mechanic?: 'triple' | 'lightning';
+  correctOptionIds?: string[];
   explanation: string;
 };
 
@@ -17,7 +19,7 @@ export type DailyChallenge = {
   number: number;
   title: string;
   timeLimitSec: number;
-  maxMistakes: number;
+  maxMistakes?: number;
   rounds: ChallengeRound[];
 };
 
@@ -25,6 +27,7 @@ export type RoundOutcome = 'ok' | 'fail' | 'skipped';
 
 export type DayResult = {
   score: number;
+  bonusPoints?: number;
   correctCount: number;
   totalRounds: number;
   timeUsedSec: number;
@@ -33,10 +36,13 @@ export type DayResult = {
   completedAt: string;
 };
 
+export type MedalId = 'perfect' | 'speed' | 'streak-7';
+
 export type UserProgressState = {
   currentStreak: number;
   bestStreak: number;
   totalPlayed: number;
   lastCompletedDate: string | null;
   resultsByDate: Record<string, DayResult>;
+  unlockedMedals: MedalId[];
 };

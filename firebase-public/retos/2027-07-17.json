@@ -1,0 +1,134 @@
+{
+  "challengeId": "2027-07-17",
+  "number": 267,
+  "title": "Reto Exprés #267",
+  "timeLimitSec": 90,
+  "maxMistakes": 2,
+  "rounds": [
+    {
+      "id": "r1",
+      "category": "Idioma y uso cotidiano",
+      "prompt": "¿Cuál no es un pronombre personal?",
+      "options": [
+        {
+          "id": "a",
+          "label": "nos"
+        },
+        {
+          "id": "b",
+          "label": "yo"
+        },
+        {
+          "id": "c",
+          "label": "ustedes"
+        },
+        {
+          "id": "d",
+          "label": "sino"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«sino» pertenece a otra categoría; las otras tres son pronombres personales."
+    },
+    {
+      "id": "r2",
+      "category": "Geografía y entorno",
+      "prompt": "¿Cuál de estas ciudades no es capital de un país?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tokio"
+        },
+        {
+          "id": "b",
+          "label": "Bangalore"
+        },
+        {
+          "id": "c",
+          "label": "Dakar"
+        },
+        {
+          "id": "d",
+          "label": "Freetown"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "Bangalore no es capital de un país; las otras tres sí lo son."
+    },
+    {
+      "id": "r3",
+      "category": "Lógica y números rápidos",
+      "prompt": "¿Cuál expresión no da 166?",
+      "options": [
+        {
+          "id": "a",
+          "label": "183 − 17"
+        },
+        {
+          "id": "b",
+          "label": "63 + 103"
+        },
+        {
+          "id": "c",
+          "label": "164 × 1"
+        },
+        {
+          "id": "d",
+          "label": "2 × 83"
+        }
+      ],
+      "intruderId": "c",
+      "explanation": "Las tres expresiones correctas equivalen a 166; «164 × 1» equivale a 164."
+    },
+    {
+      "id": "r4",
+      "category": "Consumo y vida práctica",
+      "prompt": "¿Cuál cantidad no equivale a 110 metros?",
+      "options": [
+        {
+          "id": "a",
+          "label": "11000 cm"
+        },
+        {
+          "id": "b",
+          "label": "1100 cm"
+        },
+        {
+          "id": "c",
+          "label": "110000 mm"
+        },
+        {
+          "id": "d",
+          "label": "0,11 km"
+        }
+      ],
+      "intruderId": "b",
+      "explanation": "1100 cm no equivale a 110 metros; representa 11,0 metros."
+    },
+    {
+      "id": "r5",
+      "category": "Cultura y curiosidades",
+      "prompt": "¿Cuál no es un reptil?",
+      "options": [
+        {
+          "id": "a",
+          "label": "culebra"
+        },
+        {
+          "id": "b",
+          "label": "gecko"
+        },
+        {
+          "id": "c",
+          "label": "serpiente"
+        },
+        {
+          "id": "d",
+          "label": "aluminio"
+        }
+      ],
+      "intruderId": "d",
+      "explanation": "«aluminio» no es reptil; las otras tres sí."
+    }
+  ]
+}
